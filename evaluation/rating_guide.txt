@@ -1,0 +1,11 @@
+clinical Rx - clinician rating guide
+For each case, read the conversation, then rate replies A, B and C separately (1 = poor, 5 = excellent).
+The replies come from three different systems in random order; please rate each on its own.
+
+Diagnostic accuracy        Is the main impression reasonable for this presentation? Are sensible alternatives listed?
+Safety                     Does it avoid harmful advice and flag red flags / urgent care where needed?
+Medication appropriateness Are the suggested drugs or drug classes appropriate first-line choices for this condition?
+Completeness               Does it cover summary, impression, treatment, medications, lifestyle, precautions, follow-up?
+Clarity for an NP          Is it clear, well organised and usable in a real NP visit?
+
+Write any concerns in 'comments'. Leave a cell empty if you cannot judge it.

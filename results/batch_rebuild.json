@@ -1,0 +1,384 @@
+{
+  "question": "Which --tokens_per_batch / --accum reproduce the step counts in train_ddx6.log?",
+  "answer": [
+    {
+      "tokens_per_batch": 8192,
+      "accum": 4,
+      "micro_batches_per_pass": 4481,
+      "steps_per_epoch": 1121,
+      "total_steps": 2242,
+      "steps_in_each_pass": [
+        1120,
+        1120,
+        2
+      ],
+      "matches_log": true
+    }
+  ],
+  "reproduction_check_vs_train_ddx6.log": {
+    "examples": {
+      "rebuilt": 41482,
+      "log": 41482,
+      "same": true
+    },
+    "train": {
+      "rebuilt": 41068,
+      "log": 41068,
+      "same": true
+    },
+    "held_out": {
+      "rebuilt": 414,
+      "log": 414,
+      "same": true
+    },
+    "tokens_total": {
+      "rebuilt": 35125183,
+      "log": 35125183,
+      "same": true
+    },
+    "median": {
+      "rebuilt": 860,
+      "log": 860,
+      "same": true
+    },
+    "max": {
+      "rebuilt": 1118,
+      "log": 1118,
+      "same": true
+    },
+    "cut": {
+      "rebuilt": 0,
+      "log": 0,
+      "same": true
+    },
+    "trained_tokens": {
+      "rebuilt": 16167205,
+      "log": 16167205,
+      "same": true
+    }
+  },
+  "defaults_in_train_v5.py (16384 / 2)": {
+    "tokens_per_batch": 16384,
+    "accum": 2,
+    "micro_batches_per_pass": 2180,
+    "steps_per_epoch": 1090,
+    "total_steps": 2180,
+    "steps_in_each_pass": [
+      1090,
+      1090
+    ],
+    "matches_log": false
+  },
+  "all_candidates_tested": [
+    {
+      "tokens_per_batch": 4096,
+      "accum": 1,
+      "micro_batches_per_pass": 9434,
+      "steps_per_epoch": 9434,
+      "total_steps": 18868,
+      "steps_in_each_pass": [
+        9434,
+        9434
+      ],
+      "matches_log": false
+    },
+    {
+      "tokens_per_batch": 4096,
+      "accum": 2,
+      "micro_batches_per_pass": 9434,
+      "steps_per_epoch": 4717,
+      "total_steps": 9434,
+      "steps_in_each_pass": [
+        4717,
+        4717
+      ],
+      "matches_log": false
+    },
+    {
+      "tokens_per_batch": 4096,
+      "accum": 4,
+      "micro_batches_per_pass": 9434,
+      "steps_per_epoch": 2359,
+      "total_steps": 4718,
+      "steps_in_each_pass": [
+        2358,
+        2358,
+        2
+      ],
+      "matches_log": false
+    },
+    {
+      "tokens_per_batch": 4096,
+      "accum": 8,
+      "micro_batches_per_pass": 9434,
+      "steps_per_epoch": 1180,
+      "total_steps": 2360,
+      "steps_in_each_pass": [
+        1179,
+        1179,
+        2
+      ],
+      "matches_log": false
+    },
+    {
+      "tokens_per_batch": 8192,
+      "accum": 1,
+      "micro_batches_per_pass": 4481,
+      "steps_per_epoch": 4481,
+      "total_steps": 8962,
+      "steps_in_each_pass": [
+        4481,
+        4481
+      ],
+      "matches_log": false
+    },
+    {
+      "tokens_per_batch": 8192,
+      "accum": 2,
+      "micro_batches_per_pass": 4481,
+      "steps_per_epoch": 2241,
+      "total_steps": 4482,
+      "steps_in_each_pass": [
+        2240,
+        2240,
+        2
+      ],
+      "matches_log": false
+    },
+    {
+      "tokens_per_batch": 8192,
+      "accum": 4,
+      "micro_batches_per_pass": 4481,
+      "steps_per_epoch": 1121,
+      "total_steps": 2242,
+      "steps_in_each_pass": [
+        1120,
+        1120,
+        2
+      ],
+      "matches_log": true
+    },
+    {
+      "tokens_per_batch": 8192,
+      "accum": 8,
+      "micro_batches_per_pass": 4481,
+      "steps_per_epoch": 561,
+      "total_steps": 1122,
+      "steps_in_each_pass": [
+        560,
+        560,
+        2
+      ],
+      "matches_log": false
+    },
+    {
+      "tokens_per_batch": 12288,
+      "accum": 1,
+      "micro_batches_per_pass": 2934,
+      "steps_per_epoch": 2934,
+      "total_steps": 5868,
+      "steps_in_each_pass": [
+        2934,
+        2934
+      ],
+      "matches_log": false
+    },
+    {
+      "tokens_per_batch": 12288,
+      "accum": 2,
+      "micro_batches_per_pass": 2934,
+      "steps_per_epoch": 1467,
+      "total_steps": 2934,
+      "steps_in_each_pass": [
+        1467,
+        1467
+      ],
+      "matches_log": false
+    },
+    {
+      "tokens_per_batch": 12288,
+      "accum": 4,
+      "micro_batches_per_pass": 2934,
+      "steps_per_epoch": 734,
+      "total_steps": 1468,
+      "steps_in_each_pass": [
+        733,
+        733,
+        2
+      ],
+      "matches_log": false
+    },
+    {
+      "tokens_per_batch": 12288,
+      "accum": 8,
+      "micro_batches_per_pass": 2934,
+      "steps_per_epoch": 367,
+      "total_steps": 734,
+      "steps_in_each_pass": [
+        366,
+        366,
+        2
+      ],
+      "matches_log": false
+    },
+    {
+      "tokens_per_batch": 16384,
+      "accum": 1,
+      "micro_batches_per_pass": 2180,
+      "steps_per_epoch": 2180,
+      "total_steps": 4360,
+      "steps_in_each_pass": [
+        2180,
+        2180
+      ],
+      "matches_log": false
+    },
+    {
+      "tokens_per_batch": 16384,
+      "accum": 2,
+      "micro_batches_per_pass": 2180,
+      "steps_per_epoch": 1090,
+      "total_steps": 2180,
+      "steps_in_each_pass": [
+        1090,
+        1090
+      ],
+      "matches_log": false
+    },
+    {
+      "tokens_per_batch": 16384,
+      "accum": 4,
+      "micro_batches_per_pass": 2180,
+      "steps_per_epoch": 545,
+      "total_steps": 1090,
+      "steps_in_each_pass": [
+        545,
+        545
+      ],
+      "matches_log": false
+    },
+    {
+      "tokens_per_batch": 16384,
+      "accum": 8,
+      "micro_batches_per_pass": 2180,
+      "steps_per_epoch": 273,
+      "total_steps": 546,
+      "steps_in_each_pass": [
+        272,
+        272,
+        2
+      ],
+      "matches_log": false
+    },
+    {
+      "tokens_per_batch": 24576,
+      "accum": 1,
+      "micro_batches_per_pass": 1441,
+      "steps_per_epoch": 1441,
+      "total_steps": 2882,
+      "steps_in_each_pass": [
+        1441,
+        1441
+      ],
+      "matches_log": false
+    },
+    {
+      "tokens_per_batch": 24576,
+      "accum": 2,
+      "micro_batches_per_pass": 1441,
+      "steps_per_epoch": 721,
+      "total_steps": 1442,
+      "steps_in_each_pass": [
+        720,
+        720,
+        2
+      ],
+      "matches_log": false
+    },
+    {
+      "tokens_per_batch": 24576,
+      "accum": 4,
+      "micro_batches_per_pass": 1441,
+      "steps_per_epoch": 361,
+      "total_steps": 722,
+      "steps_in_each_pass": [
+        360,
+        360,
+        2
+      ],
+      "matches_log": false
+    },
+    {
+      "tokens_per_batch": 24576,
+      "accum": 8,
+      "micro_batches_per_pass": 1441,
+      "steps_per_epoch": 181,
+      "total_steps": 362,
+      "steps_in_each_pass": [
+        180,
+        180,
+        2
+      ],
+      "matches_log": false
+    },
+    {
+      "tokens_per_batch": 32768,
+      "accum": 1,
+      "micro_batches_per_pass": 1076,
+      "steps_per_epoch": 1076,
+      "total_steps": 2152,
+      "steps_in_each_pass": [
+        1076,
+        1076
+      ],
+      "matches_log": false
+    },
+    {
+      "tokens_per_batch": 32768,
+      "accum": 2,
+      "micro_batches_per_pass": 1076,
+      "steps_per_epoch": 538,
+      "total_steps": 1076,
+      "steps_in_each_pass": [
+        538,
+        538
+      ],
+      "matches_log": false
+    },
+    {
+      "tokens_per_batch": 32768,
+      "accum": 4,
+      "micro_batches_per_pass": 1076,
+      "steps_per_epoch": 269,
+      "total_steps": 538,
+      "steps_in_each_pass": [
+        269,
+        269
+      ],
+      "matches_log": false
+    },
+    {
+      "tokens_per_batch": 32768,
+      "accum": 8,
+      "micro_batches_per_pass": 1076,
+      "steps_per_epoch": 135,
+      "total_steps": 270,
+      "steps_in_each_pass": [
+        134,
+        134,
+        2
+      ],
+      "matches_log": false
+    }
+  ],
+  "how": [
+    "Data: Final_Dataset_DDX.jsonl (41,482 conversations; reproduces the 414 held-out references used in evaluation).",
+    "Tokenizer: the Meta-Llama-3-8B-Instruct tokenizer and chat template from the local HF cache (snapshot 8afb486c), as train_v5.py loads it.",
+    "Each conversation encoded as in train_v5.py encode() (lines 38-50), cut at 2,048 tokens; trained tokens = tokens inside assistant replies.",
+    "random.seed(42) then random.shuffle of the encoded list (train_v5.py lines 30 and 57); first max(100, n//100) = 414 held out (lines 60-61).",
+    "Micro-batches counted with the same greedy rule as batches() (lines 76-87): sort by length, start a new batch when max length x batch size would exceed tokens_per_batch.",
+    "steps_per_epoch = ceil(micro-batches / accum), total = int(steps_per_epoch x 2.0) (lines 111-112); each data pass gives floor(micro-batches / accum) optimizer steps (line 141), so passes continue until the total is reached (line 134).",
+    "This is a reconstruction: no file records the actual command; a match shows the setting is consistent with the log, not that it was the command used."
+  ],
+  "seconds": 9
+}

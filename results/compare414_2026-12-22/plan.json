@@ -1,0 +1,50 @@
+{
+  "written": "2026-12-22, before any model call (revised request: 3 systems, Qwen 72B removed)",
+  "purpose": "Larger version of compare3.py: the same automatic checks on all 414 held-out conversations instead of 30, same 3 systems.",
+  "commitment": "All results will be saved and reported whatever they show. No case, system or check will be dropped after seeing results. Errors are recorded per case and counted, not removed.",
+  "cases": {
+    "source": "~/ClinicalRx_final_Paper/Final_Dataset_DDX.jsonl (the training file train_v5.py/compare3.py call Final_Dataset_combined6.jsonl; read only)",
+    "split": "Same as train_v5.py and compare3.py: random.seed(42), shuffle all 41,482 indices, first max(100, n//100) = 414 are held out (never trained on).",
+    "count": 414,
+    "input": "Each conversation without its last message (the reference report), i.e. up to the point where the final report is due, exactly as compare3.py inputs() does.",
+    "note_on_compare3_filter": "compare3.py also drops held-out cases whose second-to-last message starts with 'Clinical conversation:' (the report-step format). That leaves 348 interview-format cases; the other 66 are report-step cases with a different system prompt. All 414 are run; counts are reported for all 414 and separately for the 348 (compare3.py's filter) and the 66.",
+    "reference_condition": "COND_RE from compare3.py applied to the reference report; found in 414 of 414."
+  },
+  "systems": {
+    "Base": {
+      "server": "127.0.0.1:8012 (existing vLLM, unchanged)",
+      "model": "meta-llama/Meta-Llama-3-8B-Instruct",
+      "system_prompt": "none (the case's system message is removed, as in compare3.py)"
+    },
+    "Prompt-only": {
+      "server": "127.0.0.1:8012",
+      "model": "meta-llama/Meta-Llama-3-8B-Instruct",
+      "system_prompt": "the case's own clinical Rx system prompt"
+    },
+    "Fine-tuned": {
+      "server": "127.0.0.1:8012",
+      "model": "clinical-rx-ddx6 (LoRA adapter ~/ClinicalRx_final_Paper/clinicalrx-adapter-ddx6)",
+      "system_prompt": "the case's own clinical Rx system prompt"
+    }
+  },
+  "settings_all_systems": {
+    "temperature": 0,
+    "max_tokens": 900,
+    "other": "nothing else set, exactly as compare3.py",
+    "concurrency": "16 requests at a time per system, as compare3.py"
+  },
+  "checks_as_in_compare3": {
+    "all_8_sections": "all of PATIENT SUMMARY:, CLINICAL IMPRESSION:, RECOMMENDED TREATMENT:, MEDICATIONS:, WORKOUT AND LIFESTYLE RECOMMENDATIONS:, PRECAUTIONS:, FOLLOW UP:, DISCLAIMER: appear in the reply",
+    "same_condition_as_reference": "the reference condition (COND_RE on the reference report), lower-cased, appears in the lower-cased reply",
+    "asked_another_question_instead": "'PATIENT SUMMARY' not in the upper-cased reply and the reply ends with '?'",
+    "names_medications (extra, also in compare3.py)": "a MEDICATIONS: line exists and does not say 'no specific medication'"
+  },
+  "also_recorded": "finish_reason (to show replies cut at 900 tokens), token counts, per-case errors",
+  "outputs": {
+    "outputs.jsonl": "one line per case and system with input length, reply, check results",
+    "summary.json": "counts out of 414 (and 348 / 66) per system",
+    "compare414.py": "the script used"
+  },
+  "constraints": "No existing file is changed, deleted or overwritten. The 8082 website, the adapter and the training data are not touched. No server is started, stopped or reconfigured. GPU 0 is not used.",
+  "note": "plan.json in this folder is the earlier 4-system plan from the interrupted request; it was left unchanged. This file is the plan for the run actually done."
+}

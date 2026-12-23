@@ -1,0 +1,13 @@
+MedQA test questions: 1273 | PubMedQA labeled questions: 1000
+
+=== Zero-shot results ===
+
+Llama-3-8B-Instruct (base)
+  MedQA    : 786 of 1273 correct (61.7%)   | no valid letter: 0
+  PubMedQA : 760 of 1000 correct (76.0%) | no valid answer: 0 | answers: {'yes': 543, 'no': 403, 'maybe': 54}
+
+clinical Rx (fine-tuned)
+  MedQA    : 748 of 1273 correct (58.8%)   | no valid letter: 0
+  PubMedQA : 726 of 1000 correct (72.6%) | no valid answer: 0 | answers: {'yes': 572, 'maybe': 137, 'no': 291}
+
+Saved: bench_qa_results.json, bench_qa_answers.jsonl

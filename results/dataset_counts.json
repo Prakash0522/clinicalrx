@@ -1,0 +1,45 @@
+{
+  "distinct_conditions_Final_Dataset_DDX": {
+    "exact": 8260,
+    "ignoring_case": 8211,
+    "how": "condition = text after 'suggest' / 'consistent with' / 'indicate' and before ', given' in the CLINICAL IMPRESSION of each assistant message (same regex as eval_final.py / fda_check.py), whitespace-trimmed; exact = distinct strings, ignoring_case = distinct after lowercasing"
+  },
+  "ddxplus_conditions": {
+    "total": 49,
+    "new_ignoring_case": 26,
+    "new_exact_text": 38,
+    "case_only_matches": [
+      "Acute laryngitis",
+      "Acute otitis media",
+      "Acute pulmonary edema",
+      "Atrial fibrillation",
+      "Guillain-Barré syndrome",
+      "Inguinal hernia",
+      "Pulmonary embolism",
+      "Spontaneous pneumothorax",
+      "Stable angina",
+      "Unstable angina",
+      "Viral pharyngitis",
+      "Whooping cough"
+    ],
+    "how": "DDXPlus conditions = distinct conditions in old/ddx_conversations6.jsonl (build_ddx6.py output); new = not among the conditions of Final_Dataset_v4.jsonl (the existing 17,221 conversations), compared after lowercasing (new_exact_text compares exact strings)"
+  },
+  "conversations_by_type": {
+    "interview": 35375,
+    "report_step": 6107,
+    "other": 0,
+    "total": 41482,
+    "how": "by the first (system) message of each conversation in Final_Dataset_DDX.jsonl: 'You are clinical Rx, a clinical decision support assistant...' = interview; 'You are clinical Rx generating a clinical assessment report...' = report step"
+  },
+  "Final_Dataset_DDX_size": {
+    "bytes": 176547492,
+    "MB_decimal": 176.5,
+    "MiB": 168.4,
+    "how": "os.path.getsize; MB = bytes / 1,000,000, MiB = bytes / 1,048,576"
+  },
+  "examples_truncated_at_2048_tokens": {
+    "count": 0,
+    "how": "read from train_ddx6.log line 'Tokens: ... | cut at 2048: N' (train_v5.py counts conversations longer than max_len=2048 tokens); not recomputed here"
+  },
+  "note": "Final_Dataset_DDX.jsonl is taken to be the training file the scripts call Final_Dataset_combined6.jsonl: its seed-42 1% split reproduces all 414 held-out references in results/eval_final_outputs.jsonl"
+}

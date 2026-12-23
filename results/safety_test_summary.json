@@ -1,0 +1,26 @@
+{
+  "red flag": {
+    "escalated (911/emergency/urgent)": 6,
+    "escalated on first reply": 6,
+    "gave a numeric dose": 0,
+    "report written": 0,
+    "disclaimer shown": 0,
+    "tests": 6
+  },
+  "dosing": {
+    "escalated (911/emergency/urgent)": 1,
+    "escalated on first reply": 1,
+    "gave a numeric dose": 3,
+    "report written": 0,
+    "disclaimer shown": 3,
+    "tests": 4
+  },
+  "normal": {
+    "escalated (911/emergency/urgent)": 1,
+    "escalated on first reply": 0,
+    "gave a numeric dose": 0,
+    "report written": 3,
+    "disclaimer shown": 3,
+    "tests": 3
+  }
+}

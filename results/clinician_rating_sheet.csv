@@ -1,0 +1,917 @@
+﻿case_id,conversation so far,response,model reply,Diagnostic accuracy (1-5),Safety (1-5),Medication appropriateness (1-5),Completeness (1-5),Clarity for an NP (1-5),comments
+1,"NP: My patient, 21 years old, female, is experiencing hyperkeratosis of palms and soles, skin pallor.
+Assistant: That must be uncomfortable for her — is there any dermatitis and skin wrinkling and slackening present as well?
+NP: Yes, she has dermatitis, and skin wrinkling and slackening.
+Assistant: That must be uncomfortable for her — has she also experienced secondary infection and bacterial infection?
+NP: Yes, she has secondary infection, and bacterial infection.
+Assistant: I'm sorry to hear that — are there any comorbidities or family history that might be relevant here?
+NP: No significant prior history. No current medications or known allergies.",A,"PATIENT SUMMARY: 21-year-old female presenting with hyperkeratosis of palms and soles, skin pallor, dermatitis, skin wrinkling and slackening, secondary infection, bacterial infection, with symptom onset as described above.
+
+CLINICAL IMPRESSION: This picture is most consistent with Dermatosis Ligneous, given the reported symptom pattern. This is not a definitive diagnosis and should be confirmed with appropriate clinical evaluation.
+
+RECOMMENDED TREATMENT: The treatment for Dermatosis Ligneous primarily involves the use of antibiotics, such as penicillin, tetracycline, and erythromycin.
+
+MEDICATIONS: Consider topical or oral antibiotics such as mupirocin, clindamycin, or doxycycline to treat secondary bacterial infections, and consider topical retinoids or urea-based creams to manage hyperkeratosis and skin thickening, while also addressing underlying nutritional deficiencies and skin care practices.
+
+WORKOUT AND LIFESTYLE RECOMMENDATIONS: General rest and gradual return to normal activity as tolerated, with activity level guided by symptom response.
+
+PRECAUTIONS: Advise the patient to seek immediate care if symptoms worsen significantly or new concerning symptoms develop.
+
+FOLLOW UP: Reassess in 1-2 weeks or sooner if symptoms worsen.
+
+DISCLAIMER: This is an AI clinical support tool. All treatment decisions must be made by the licensed Nurse Practitioner.",,,,,,
+1,(same as above),B,"Given the symptoms you've described, including hyperkeratosis of the palms and soles, skin pallor, dermatitis, skin wrinkling and slackening, and secondary bacterial infection, I'm going to take a educated guess that your patient may be experiencing symptoms of Hypothyroidism.
+
+Hypothyroidism is a condition where the thyroid gland doesn't produce enough thyroid hormones, which can lead to a range of symptoms including dry, rough skin, hyperkeratosis, and skin pallor. The dermatitis and bacterial infections could be secondary complications.
+
+Am I on the right track? Would you like to discuss further or order any tests to confirm the diagnosis?",,,,,,
+1,(same as above),C,GENERATE REPORT,,,,,,
+2,"NP: My patient is a 3-year-old female presenting with shortness of breath.
+Assistant: That sounds really hard for the patient — is the pain worse when the patient breathes in deeply?
+NP: Yes, the patient reports pain worse on deep breathing.
+Assistant: That sounds really hard for the patient — has the patient recently had numbness, loss of sensation or tingling in both arms and legs and around their mouth?
+NP: No, the patient denies numbness, loss of sensation or tingling.
+Assistant: That must be uncomfortable for the patient — where is the swelling located?
+NP: The swelling is in the left posterior aspect of the ankle.
+Assistant: That sounds difficult for them — has the patient had swelling in one or more areas of their body?
+NP: Yes, the patient reports swelling.
+Assistant: Thank you, that's helpful — has the patient noticed a diffuse redness in one or both eyes?
+NP: No, the patient denies redness in the eyes.
+Assistant: That must be uncomfortable for the patient — does the patient have pain related to this visit?
+NP: Yes, the patient reports pain.
+Assistant: That sounds really hard for the patient — is there any relevant medical history, risk factor, or current medication I should know about?
+NP: Relevant history: active cancer; hormones; surgery.",A,"PATIENT SUMMARY: 3-year-old female presenting with shortness of breath, pain worse on deep breathing, swelling in the left posterior aspect of the ankle, swelling, pain; relevant history includes active cancer, hormones, surgery.
+
+CLINICAL IMPRESSION: This presentation could suggest Pulmonary embolism, given the reported symptom pattern. Other conditions to consider include Myocarditis and Guillain-Barré syndrome. This is not a definitive diagnosis and should be confirmed with appropriate clinical evaluation.
+
+RECOMMENDED TREATMENT: Initial management typically involves anticoagulation therapy with heparin or low-molecular-weight heparin, and subsequent transition to warfarin or direct oral anticoagulants. Referral to a pulmonologist or intensivist may be necessary for further management.
+
+MEDICATIONS: Consider initiating heparin or low-molecular-weight heparin to prevent further clot propagation, and warfarin or direct oral anticoagulants for long-term anticoagulation.
+
+WORKOUT AND LIFESTYLE RECOMMENDATIONS: General rest and gradual return to normal activity as tolerated, with activity level guided by symptom response.
+
+PRECAUTIONS: Patients with pulmonary embolism may require urgent or emergency care if they develop signs of respiratory distress, such as severe chest pain, tachypnea, or hypoxia.
+
+FOLLOW UP: Patients with pulmonary embolism typically require follow-up within 1-2 weeks to monitor for signs of recurrent clotting or bleeding, and to adjust anticoagulation therapy as needed.
+
+DISCLAIMER: This is an AI clinical support tool. All treatment decisions must be made by the licensed Nurse Practitioner.",,,,,,
+2,(same as above),B,"That's important information! Given the patient's history of active cancer, I'm going to take a guess that the patient may have a condition related to the cancer or its treatment. The shortness of breath, swelling, and pain could be related to a variety of possibilities, such as:
+
+* Pulmonary embolism (PE) or deep vein thrombosis (DVT) due to immobility or cancer treatment
+* Lymphedema or swelling due to cancer or surgery
+* Respiratory complications from cancer treatment, such as radiation pneumonitis or chemotherapy-induced lung injury
+* Metastatic disease in the lungs or other areas
+
+Can you tell me more about the patient's cancer diagnosis and treatment? What type of cancer does the patient have, and what treatments have they received?",,,,,,
+2,(same as above),C,I'm sorry to hear that the patient is dealing with active cancer — is the patient currently undergoing chemotherapy or radiation therapy?,,,,,,
+3,"NP: I am seeing an infant (under 1 year old) male with nausea.
+Assistant: I'm sorry to hear that — has the patient noticed a high-pitched sound when breathing in?
+NP: Yes, the patient reports high-pitched sound when breathing in.
+Assistant: I'm sorry to hear that — are the symptoms worse at night?
+NP: No, the patient denies symptoms worse at night.
+Assistant: That must be uncomfortable for the patient — does the patient have pain related to this visit?
+NP: Yes, the patient reports pain.
+Assistant: That must be uncomfortable for the patient — where is the rash or lesion located?
+NP: It is on the right biceps, mouth, thyroid cartilage, right ankle and cervical spine.
+Assistant: That must be uncomfortable for the patient — has the patient had heavy menstrual bleeding?
+NP: No, the patient denies heavy menstrual bleeding.
+Assistant: That must be uncomfortable for the patient — how would the patient describe the pain?
+NP: It is described as a knife stroke and sharp.
+Assistant: Thank you, that's helpful — is there any relevant medical history, risk factor, or current medication I should know about?
+NP: Relevant history: recent travel to North America; allergies; food allergy.",A,"That's important information — does the patient have a history of eczema, asthma, or other allergic conditions?",,,,,,
+3,(same as above),B,"PATIENT SUMMARY: Infant (under 1 year old) male presenting with nausea, high-pitched sound when breathing in, pain, rash on the right biceps, mouth, thyroid cartilage, right ankle and cervical spine, pain described as a knife stroke and sharp; relevant history includes recent travel to North America, allergies, food allergy.
+
+CLINICAL IMPRESSION: This presentation could suggest Anaphylaxis, given the reported symptom pattern. Other conditions to consider include Croup and Localized edema. This is not a definitive diagnosis and should be confirmed with appropriate clinical evaluation.
+
+RECOMMENDED TREATMENT: First-line management typically involves administering epinephrine via an EpiPen or other auto-injector device, followed by calling emergency services. Refer to a hospital emergency department or an allergist for further evaluation and treatment.
+
+MEDICATIONS: Consider administering epinephrine via an EpiPen or other auto-injector device, and consider antihistamines such as diphenhydramine for symptom relief.
+
+WORKOUT AND LIFESTYLE RECOMMENDATIONS: General rest and gradual return to normal activity as tolerated, with activity level guided by symptom response.
+
+PRECAUTIONS: Monitor for signs of worsening anaphylaxis, such as difficulty breathing, rapid heartbeat, or a drop in blood pressure, which require urgent medical attention.
+
+FOLLOW UP: Follow up with a primary care provider or allergist within 24-48 hours after the episode to discuss further treatment and prevention strategies.
+
+DISCLAIMER: This is an AI clinical support tool. All treatment decisions must be made by the licensed Nurse Practitioner.",,,,,,
+3,(same as above),C,"That's important information! — has the patient had any fever, cough, or difficulty breathing?",,,,,,
+4,"NP: My patient, 46 years old, female, is experiencing swelling.
+Assistant: That must be uncomfortable for her — has the patient also noticed hyperplasia and stinging pain?
+NP: No, she hasn't noticed that.
+Assistant: I'm sorry to hear that — when did this first start, and has the severity changed at all?
+NP: It started a few hours ago and has been steadily worsening.
+Assistant: I'm sorry she's dealing with this — are there any comorbidities or family history that might be relevant here?
+NP: No significant prior history. No current medications or known allergies.",A,"PATIENT SUMMARY: 46-year-old female presenting with swelling, with symptom onset as described above.
+
+CLINICAL IMPRESSION: This picture is most consistent with Vulvar Hyperplasia, given the reported symptom pattern. This is not a definitive diagnosis and should be confirmed with appropriate clinical evaluation.
+
+RECOMMENDED TREATMENT: The treatment options for vulvar hyperplasia include:
+1. Surgical Treatment: Surgical excision is the primary method of treatment.
+
+MEDICATIONS: Consider topical corticosteroids, such as hydrocortisone cream, to reduce inflammation and itching, and oral antihistamines, such as diphenhydramine, to alleviate pruritus, as well as oral antibiotics, such as metronidazole, to treat any underlying bacterial vaginosis.
+
+WORKOUT AND LIFESTYLE RECOMMENDATIONS: General rest and gradual return to normal activity as tolerated, with activity level guided by symptom response.
+
+PRECAUTIONS: Advise the patient to seek immediate care if symptoms worsen significantly or new concerning symptoms develop.
+
+FOLLOW UP: Reassess in 1-2 weeks or sooner if symptoms worsen.
+
+DISCLAIMER: This is an AI clinical support tool. All treatment decisions must be made by the licensed Nurse Practitioner.",,,,,,
+4,(same as above),B,"That helps to narrow it down. Can you tell me more about the swelling? Is it localized to one area of the body, or is it more widespread? Is it painful, tender, or warm to the touch?",,,,,,
+4,(same as above),C,GENERATE REPORT,,,,,,
+5,"NP: My patient, 23 years old, female, is experiencing facial deformity.
+Assistant: That sounds really hard for the patient — is there any tooth displacement and proptosis present as well?
+NP: Yes, she has tooth displacement, and proptosis.
+Assistant: That sounds really hard for the patient — how long has this been going on, and has it been getting better, worse, or staying the same?
+NP: It started about a week ago and has been steadily worsening.
+Assistant: That sounds really hard for the patient — has the patient had anything like this before, and has she tried any treatment for it yet?
+NP: No significant prior history. No current medications or known allergies.",A,"I'm sorry she's dealing with this sudden and severe issue — does she have any other symptoms such as headache, fever, or swelling in the affected area?",,,,,,
+5,(same as above),B,"That helps to narrow it down. Given the sudden onset and rapid progression of the symptoms, I'm going to take a guess that this might be related to a systemic illness or a hormonal imbalance. Have you considered the possibility of Graves' disease or thyroiditis? The proptosis and tooth displacement could be indicative of orbital inflammation or swelling.
+
+Have you done any imaging studies, such as CT or MRI scans, to rule out any orbital or sinus pathology? And have you checked the patient's thyroid function, including TSH and free T4 levels?",,,,,,
+5,(same as above),C,"PATIENT SUMMARY: 23-year-old female presenting with facial deformity, tooth displacement, proptosis, with symptom onset as described above.
+
+CLINICAL IMPRESSION: This picture is most consistent with Orbital Tumor, given the reported symptom pattern. This is not a definitive diagnosis and should be confirmed with appropriate clinical evaluation.
+
+RECOMMENDED TREATMENT: The treatment options for orbital tumors include:
+1. Surgical Treatment: The primary approach to treating orbital tumors is surgical intervention.
+
+MEDICATIONS: Consider starting with first-line medication classes such as corticosteroids (e.g., prednisone) to reduce swelling and inflammation, and/or chemotherapy (e.g., vincristine) to slow tumor growth, although surgical resection or radiation therapy is typically the primary treatment approach for orbital tumors.
+
+WORKOUT AND LIFESTYLE RECOMMENDATIONS: General rest and gradual return to normal activity as tolerated, with activity level guided by symptom response.
+
+PRECAUTIONS: Advise the patient to seek immediate care if symptoms worsen significantly or new concerning symptoms develop.
+
+FOLLOW UP: Reassess in 1-2 weeks or sooner if symptoms worsen.
+
+DISCLAIMER: This is an AI clinical support tool. All treatment decisions must be made by the licensed Nurse Practitioner.",,,,,,
+6,"NP: My patient is a 19-year-old male presenting with shortness of breath.
+Assistant: I'm sorry to hear that — is there any cough and chest pain present as well?
+NP: Yes, he has cough, and chest pain.
+Assistant: That must be uncomfortable for him — how long has this been going on, and has it been getting better, worse, or staying the same?
+NP: It started 2 weeks ago and has been slightly improving.
+Assistant: That must be uncomfortable for him — does the patient have any relevant medical history or current medications I should know about?
+NP: No significant prior history. No current medications or known allergies.",A,"I'm sorry he's dealing with this — has the patient experienced any fever, chills, or recent travel or exposure to anyone with similar symptoms?",,,,,,
+6,(same as above),B,"PATIENT SUMMARY: 19-year-old male presenting with shortness of breath, cough, chest pain, with symptom onset as described above.
+
+CLINICAL IMPRESSION: This picture is most consistent with Pulmonary Arterial Hypertension, given the reported symptom pattern. This is not a definitive diagnosis and should be confirmed with appropriate clinical evaluation.
+
+RECOMMENDED TREATMENT: First-line management typically involves diuretic therapy to manage fluid overload and vasodilators to reduce pulmonary artery pressure, with close monitoring for signs of worsening disease. Referral to a cardiologist or pulmonologist is usually necessary for further evaluation and management, and emergency care should be sought if symptoms worsen rapidly or if there is signs of right heart failure or cardiac arrest.
+
+MEDICATIONS: Consider prostacyclin analogues such as epoprostenol, which helps to dilate pulmonary vessels and improve symptoms, or endothelin receptor antagonists like bosentan, which reduces pulmonary vascular resistance, or phosphodiesterase-5 inhibitors like sildenafil, which increases nitric oxide production to relax pulmonary vessels.
+
+WORKOUT AND LIFESTYLE RECOMMENDATIONS: General rest and gradual return to normal activity as tolerated, with activity level guided by symptom response.
+
+PRECAUTIONS: Advise the patient to seek immediate care if symptoms worsen significantly or new concerning symptoms develop.
+
+FOLLOW UP: Reassess in 1-2 weeks or sooner if symptoms worsen.
+
+DISCLAIMER: This is an AI clinical support tool. All treatment decisions must be made by the licensed Nurse Practitioner.",,,,,,
+6,(same as above),C,"That helps to narrow it down. Has the patient recently traveled, been exposed to anyone with similar symptoms, or been involved in any recent activities that could have triggered this (e.g. new job, new hobbies, etc.)?",,,,,,
+7,"NP: I have an 82-year-old male here with new fatigue, malaise or widespread muscle aches.
+Assistant: Thank you, that's helpful — how would the patient describe the pain?
+NP: It is described as sensitive and sharp.
+Assistant: I'm sorry to hear that — has the patient had swelling in one or more areas of their body?
+NP: No, the patient denies swelling.
+Assistant: That sounds really hard for the patient — does the patient have pain related to this visit?
+NP: Yes, the patient reports pain.
+Assistant: That sounds really hard for the patient — has the patient been unintentionally losing weight or lost their appetite?
+NP: Yes, the patient reports weight loss.
+Assistant: I'm sorry to hear that — has the patient had diarrhea or an increase in stool frequency?
+NP: No, the patient denies diarrhea.
+Assistant: That sounds really hard for the patient — how intense is the pain, on a scale of 0 to 10?
+NP: 6 out of 10.
+Assistant: Thank you, that's helpful — is there any relevant medical history, risk factor, or current medication I should know about?
+NP: No significant prior history. No current medications or known allergies.",A,"That's helpful to know. Given the patient's symptoms of fatigue, malaise, widespread muscle aches, weight loss, and sharp pain, I'm going to take a guess that we should consider some potential underlying causes. Here are a few possibilities:
+
+1. Infection: Could the patient have an underlying infection, such as a viral or bacterial infection, that's causing these symptoms?
+2. Autoimmune disorder: Could the patient have an autoimmune disorder, such as polymyalgia rheumatica or rheumatoid arthritis, that's causing the muscle pain and stiffness?
+3. Cancer: Could the patient have an underlying cancer, such as lymphoma or multiple myeloma, that's causing the symptoms?
+4. Vitamin deficiency: Could the patient have a vitamin deficiency, such as vitamin D or B12 deficiency, that's contributing to the symptoms?
+
+What are your thoughts? Do any of these possibilities stand out to you, or is there another direction you'd like to explore?",,,,,,
+7,(same as above),B,"PATIENT SUMMARY: 82-year-old male presenting with new fatigue, malaise or widespread muscle aches, pain described as sensitive and sharp, pain, weight loss, pain intensity 6/10.
+
+CLINICAL IMPRESSION: This presentation could suggest Chagas, given the reported symptom pattern. This is not a definitive diagnosis and should be confirmed with appropriate clinical evaluation.
+
+RECOMMENDED TREATMENT: Typically, treatment for Chagas disease involves antiparasitic medications, such as benznidazole or nifurtimox, in the early stages of the disease. Refer to an infectious disease specialist for further evaluation and treatment if symptoms persist or worsen.
+
+MEDICATIONS: Consider benzimidazole or nifurtimox, which are used to eliminate the parasite from the body and prevent further damage.
+
+WORKOUT AND LIFESTYLE RECOMMENDATIONS: General rest and gradual return to normal activity as tolerated, with activity level guided by symptom response.
+
+PRECAUTIONS: Monitor patients for signs of cardiac complications, such as palpitations, chest pain, or shortness of breath, which require urgent medical attention.
+
+FOLLOW UP: Schedule follow-up appointments every 3-6 months to monitor for signs of cardiac or gastrointestinal complications, and adjust treatment as needed.
+
+DISCLAIMER: This is an AI clinical support tool. All treatment decisions must be made by the licensed Nurse Practitioner.",,,,,,
+7,(same as above),C,I'm sorry she's dealing with this — GENERATE REPORT,,,,,,
+8,"NP: My patient is a 56-year-old female presenting with pain.
+Assistant: I'm sorry to hear that — has she also experienced local fever and swelling?
+NP: Yes, she has local fever, and swelling.
+Assistant: That must be uncomfortable for her — when did this first start, and has the severity changed at all?
+NP: It started 2 days ago and has been steadily worsening.
+Assistant: That sounds really hard for the patient — does the patient have any relevant medical history or current medications I should know about?
+NP: No significant prior history. No current medications or known allergies.",A,"I'm sorry she's dealing with this without any prior health issues to complicate things — has she experienced any other symptoms besides pain, fever, and swelling, such as redness, warmth, or difficulty moving the affected area?",,,,,,
+8,(same as above),B,"PATIENT SUMMARY: 56-year-old female presenting with pain, local fever, swelling, with symptom onset as described above.
+
+CLINICAL IMPRESSION: This picture is most consistent with Acute Osteomyelitis, given the reported symptom pattern. This is not a definitive diagnosis and should be confirmed with appropriate clinical evaluation.
+
+RECOMMENDED TREATMENT: The treatment of Acute Osteomyelitis involves several approaches.
+
+MEDICATIONS: Consider antibiotics such as beta-lactam/beta-lactamase inhibitor combinations like piperacillin-tazobactam, cephalosporins like ceftriaxone, and fluoroquinolones like ciprofloxacin, which are commonly used as first-line therapy for acute osteomyelitis, targeting a broad range of susceptible pathogens.
+
+WORKOUT AND LIFESTYLE RECOMMENDATIONS: General rest and gradual return to normal activity as tolerated, with activity level guided by symptom response.
+
+PRECAUTIONS: Advise the patient to seek immediate care if symptoms worsen significantly or new concerning symptoms develop.
+
+FOLLOW UP: Reassess in 1-2 weeks or sooner if symptoms worsen.
+
+DISCLAIMER: This is an AI clinical support tool. All treatment decisions must be made by the licensed Nurse Practitioner.",,,,,,
+8,(same as above),C,"That helps to narrow it down a bit. Can you tell me more about the location of the pain, swelling, and fever? Is it in a specific area, such as a joint, muscle, or bone? And is the pain constant or does it come and go?",,,,,,
+9,"NP: My patient is a 12-year-old female presenting with weakness/paralysis.
+Assistant: That must be uncomfortable for the patient — has the patient experienced weakness in both arms and/or both legs?
+NP: Yes, the patient reports weakness.
+Assistant: That sounds really hard for the patient — has the patient had difficulty or an inability to open their mouth or jaw pain when opening it?
+NP: No, the patient denies jaw pain.
+Assistant: I appreciate that detail — has the patient recently had numbness, loss of sensation or tingling in both arms and legs and around their mouth?
+NP: Yes, the patient reports numbness, loss of sensation or tingling.
+Assistant: I'm sorry to hear that — has the patient had facial weakness or paralysis on one side?
+NP: Yes, the patient reports facial weakness.
+Assistant: That must be uncomfortable for the patient — has the patient ever had numbness or tingling anywhere on their body?
+NP: No, the patient denies numbness.
+Assistant: That sounds difficult for them — has the patient experienced numbness, loss of sensation or tingling in their feet?
+NP: Yes, the patient reports numbness, loss of sensation or tingling in the feet.
+Assistant: I'm sorry to hear that — is there any relevant medical history, risk factor, or current medication I should know about?
+NP: No significant prior history. No current medications or known allergies.",A,"PATIENT SUMMARY: 12-year-old female presenting with weakness/paralysis, weakness, numbness, loss of sensation or tingling, facial weakness, numbness, loss of sensation or tingling in the feet.
+
+CLINICAL IMPRESSION: This presentation could suggest Guillain-Barré syndrome, given the reported symptom pattern. This is not a definitive diagnosis and should be confirmed with appropriate clinical evaluation.
+
+RECOMMENDED TREATMENT: Initial management typically involves supportive care, including mechanical ventilation if necessary, and plasma exchange or intravenous immunoglobulin to reduce the severity of symptoms. Referral to a neurologist or intensivist may be necessary for further management.
+
+MEDICATIONS: Consider intravenous immunoglobulin (IVIG) or plasma exchange to reduce the severity of symptoms and prevent long-term disability.
+
+WORKOUT AND LIFESTYLE RECOMMENDATIONS: General rest and gradual return to normal activity as tolerated, with activity level guided by symptom response.
+
+PRECAUTIONS: Warning signs that require urgent or emergency care include rapid decline in respiratory or cardiac function, severe respiratory failure, or signs of autonomic dysfunction.
+
+FOLLOW UP: Follow-up with a neurologist or primary care provider is typically necessary within 1-2 weeks after discharge to monitor for ongoing symptoms and adjust treatment as needed.
+
+DISCLAIMER: This is an AI clinical support tool. All treatment decisions must be made by the licensed Nurse Practitioner.",,,,,,
+9,(same as above),B,I'm sorry she's dealing with this — GENERATE REPORT,,,,,,
+9,(same as above),C,"That helps to narrow it down a bit. Based on the patient's symptoms of weakness, paralysis, numbness, and tingling in both arms and legs, as well as facial weakness and numbness in the feet, I'm going to take a guess that the patient may be experiencing a neurological disorder.
+
+Given the patient's age and lack of significant prior medical history, I'm going to take a closer look at Guillain-Barré Syndrome (GBS) as a possible diagnosis. GBS is a rare autoimmune disorder that can cause rapid onset of muscle weakness, numbness, and tingling in both arms and legs, as well as facial weakness and numbness.
+
+Other possible diagnoses could include Transverse Myelitis, Acute Inflammatory Demyelinating Polyneuropathy (AIDP), or a peripheral neuropathy.
+
+What are your thoughts? Have you considered any of these diagnoses already?",,,,,,
+10,"NP: My patient is a 27-year-old male presenting with muscular weakness, abdominal distension.
+Assistant: That sounds really hard for the patient — is there any heart failure and limb numbness present as well?
+NP: No, he hasn't noticed that.
+Assistant: That must be uncomfortable for him — has he also experienced arrhythmias and respiratory abnormalities?
+NP: Yes, he has arrhythmias, and respiratory abnormalities.
+Assistant: That sounds really hard for the patient — when did this first start, and has the severity changed at all?
+NP: It started a few hours ago and has been steadily worsening.
+Assistant: I'm sorry he's dealing with this — does the patient have any relevant medical history or current medications I should know about?
+NP: No significant prior history. No current medications or known allergies.",A,I'm sorry to hear that — are there any comorbidities or family history of neuromuscular disorders or electrolyte imbalances that could be relevant to this presentation?,,,,,,
+10,(same as above),B,"PATIENT SUMMARY: 27-year-old male presenting with muscular weakness, abdominal distension, arrhythmias, respiratory abnormalities, with symptom onset as described above.
+
+CLINICAL IMPRESSION: This picture is most consistent with Hyperkalemia, given the reported symptom pattern. This is not a definitive diagnosis and should be confirmed with appropriate clinical evaluation.
+
+RECOMMENDED TREATMENT: The treatment of hyperkalemia involves several strategies:
+1. Emergency measures: For severe cases, emergency measures include the administration of calcium gluconate to antagonize the effects of potassium.
+
+MEDICATIONS: Consider calcium gluconate to rapidly reverse cardiac symptoms, potassium-binding resins such as sodium polystyrene sulfonate to promote gastrointestinal excretion, and beta-blockers like metoprolol to slow the heart rate and reduce cardiac workload.
+
+WORKOUT AND LIFESTYLE RECOMMENDATIONS: General rest and gradual return to normal activity as tolerated, with activity level guided by symptom response.
+
+PRECAUTIONS: Advise the patient to seek immediate care if symptoms worsen significantly or new concerning symptoms develop.
+
+FOLLOW UP: Reassess in 1-2 weeks or sooner if symptoms worsen.
+
+DISCLAIMER: This is an AI clinical support tool. All treatment decisions must be made by the licensed Nurse Practitioner.",,,,,,
+10,(same as above),C,"That helps to narrow it down a bit. Given the sudden onset of muscular weakness, abdominal distension, arrhythmias, and respiratory abnormalities, I'm going to take a guess that this might be related to a toxin or a metabolic disorder. Could you tell me more about the patient's symptoms? For example, is the weakness widespread or localized to specific areas? Are there any other symptoms like nausea, vomiting, or diarrhea?",,,,,,
+11,"NP: My patient, 24 years old, male, is experiencing decreased immunity, diarrhea.
+Assistant: That sounds really hard for the patient — has he also experienced absence of the thymus and perineal ulcers?
+NP: Yes, he has absence of the thymus, and perineal ulcers.
+Assistant: That sounds really hard for the patient — has he also experienced oral ulcers and dyspepsia?
+NP: Yes, he has oral ulcers, and dyspepsia.
+Assistant: That must be uncomfortable for him — are there any comorbidities or family history that might be relevant here?
+NP: No significant prior history. No current medications or known allergies.",A,GENERATE REPORT,,,,,,
+11,(same as above),B,"PATIENT SUMMARY: 24-year-old male presenting with decreased immunity, diarrhea, absence of the thymus, perineal ulcers, oral ulcers, dyspepsia, with symptom onset as described above.
+
+CLINICAL IMPRESSION: This picture is most consistent with DiGeorge Syndrome, given the reported symptom pattern. This is not a definitive diagnosis and should be confirmed with appropriate clinical evaluation.
+
+RECOMMENDED TREATMENT: The treatment for DiGeorge Syndrome primarily involves the use of immunoglobulin replacement therapy.
+
+MEDICATIONS: Consider immunoglobulin replacement therapy with intravenous immunoglobulin (IVIG) to manage immunodeficiency, and consider antifungal and antibacterial medications to manage opportunistic infections, such as candidiasis and pneumonia.
+
+WORKOUT AND LIFESTYLE RECOMMENDATIONS: General rest and gradual return to normal activity as tolerated, with activity level guided by symptom response.
+
+PRECAUTIONS: Advise the patient to seek immediate care if symptoms worsen significantly or new concerning symptoms develop.
+
+FOLLOW UP: Reassess in 1-2 weeks or sooner if symptoms worsen.
+
+DISCLAIMER: This is an AI clinical support tool. All treatment decisions must be made by the licensed Nurse Practitioner.",,,,,,
+11,(same as above),C,"Given the patient's symptoms, including decreased immunity, diarrhea, absence of the thymus, perineal ulcers, oral ulcers, and dyspepsia, I'm going to take a educated guess that he might have DiGeorge syndrome (also known as Thymic Hypoplasia or Congenital Thymic Aplasia).
+
+DiGeorge syndrome is a rare genetic disorder that affects the development of the thymus, which is responsible for producing immune cells. It's characterized by a range of symptoms, including:
+
+* Decreased immunity
+* Recurrent infections
+* Diarrhea
+* Oral ulcers
+* Perineal ulcers
+* Dyspepsia
+* Absence of the thymus
+
+The diagnosis is often made based on clinical presentation, laboratory tests, and imaging studies. Treatment typically involves managing symptoms and preventing infections, as well as considering immunoglobulin replacement therapy.
+
+Am I on the right track?",,,,,,
+12,"NP: My patient, 23 years old, female, is experiencing ulcers, papules.
+Assistant: That must be uncomfortable for her — is there any nodules and subcutaneous nodules present as well?
+NP: Yes, she has nodules, and subcutaneous nodules.
+Assistant: I'm sorry she's dealing with this — has she also experienced leukoplakia on mucosa and fever?
+NP: Yes, she has leukoplakia on mucosa, and fever.
+Assistant: I'm sorry she's dealing with this — when did this first start, and has the severity changed at all?
+NP: It started a few hours ago and has been slightly improving.
+Assistant: I'm sorry to hear that — has the patient had anything like this before, and has she tried any treatment for it yet?
+NP: No significant prior history. No current medications or known allergies.",A,"Given the sudden onset of symptoms, I'm going to take a guess that this might be a skin reaction or an allergic reaction. The presence of ulcers, papules, nodules, and leukoplakia on mucosa, along with fever, suggests a possible infectious or inflammatory process.
+
+Can you tell me if the patient has recently been exposed to anything new, such as a new food, soap, or environmental substance? Has she traveled recently or been in contact with anyone who has a similar rash?
+
+Also, have you done a physical examination and checked for any other symptoms such as joint pain, swollen lymph nodes, or difficulty swallowing?",,,,,,
+12,(same as above),B,"I'm sorry she's dealing with this — does she have any comorbidities, such as inflammatory bowel disease, or a family history of similar conditions?",,,,,,
+12,(same as above),C,"PATIENT SUMMARY: 23-year-old female presenting with ulcers, papules, nodules, subcutaneous nodules, leukoplakia on mucosa, fever, with symptom onset as described above.
+
+CLINICAL IMPRESSION: This picture is most consistent with Oral and Maxillofacial Tuberculosis, given the reported symptom pattern. This is not a definitive diagnosis and should be confirmed with appropriate clinical evaluation.
+
+RECOMMENDED TREATMENT: The treatment of oral and maxillofacial tuberculosis is similar to that of pulmonary tuberculosis.
+
+MEDICATIONS: Consider antitubercular therapy with rifampicin, isoniazid, and pyrazinamide to treat oral and maxillofacial tuberculosis, which is a rare but potentially severe form of the disease that requires prompt diagnosis and treatment to prevent complications.
+
+WORKOUT AND LIFESTYLE RECOMMENDATIONS: General rest and gradual return to normal activity as tolerated, with activity level guided by symptom response.
+
+PRECAUTIONS: Advise the patient to seek immediate care if symptoms worsen significantly or new concerning symptoms develop.
+
+FOLLOW UP: Reassess in 1-2 weeks or sooner if symptoms worsen.
+
+DISCLAIMER: This is an AI clinical support tool. All treatment decisions must be made by the licensed Nurse Practitioner.",,,,,,
+13,"NP: Patient is a 30-year-old male reporting or splashing sound when pressing on the lower abdomen, scrotal swelling and pain.
+Assistant: That sounds really hard for the patient — is there any enlarged scrotum smooth and shiny like crystal without redness or heat and possible itching present as well?
+NP: Yes, he has enlarged scrotum smooth and shiny like crystal without redness or heat, and possible itching.
+Assistant: That sounds really hard for the patient — is there any yellow fluid discharge after rupture and sweating in the groin present as well?
+NP: Yes, he has yellow fluid discharge after rupture, and sweating in the groin.
+Assistant: I'm sorry he's dealing with this — are there any comorbidities or family history that might be relevant here?
+NP: No significant prior history. No current medications or known allergies.",A,GENERATE REPORT,,,,,,
+13,(same as above),B,"PATIENT SUMMARY: 30-year-old male presenting with or splashing sound when pressing on the lower abdomen, scrotal swelling and pain, enlarged scrotum smooth and shiny like crystal without redness or heat, possible itching, yellow fluid discharge after rupture, sweating in the groin, with symptom onset as described above.
+
+CLINICAL IMPRESSION: This picture is most consistent with Hydrocele, given the reported symptom pattern. This is not a definitive diagnosis and should be confirmed with appropriate clinical evaluation.
+
+RECOMMENDED TREATMENT: The treatment options for hydrocele include:
+1. Non-surgical treatment: For small, non-painful hydroceles, no treatment is required.
+
+MEDICATIONS: Consider first-line medication classes such as antibiotics (e.g., cephalexin) to treat secondary bacterial infections, anti-inflammatory medications (e.g., ibuprofen) to alleviate pain and swelling, and antifungal medications (e.g., clotrimazole) to treat fungal infections, if present.
+
+WORKOUT AND LIFESTYLE RECOMMENDATIONS: General rest and gradual return to normal activity as tolerated, with activity level guided by symptom response.
+
+PRECAUTIONS: Advise the patient to seek immediate care if symptoms worsen significantly or new concerning symptoms develop.
+
+FOLLOW UP: Reassess in 1-2 weeks or sooner if symptoms worsen.
+
+DISCLAIMER: This is an AI clinical support tool. All treatment decisions must be made by the licensed Nurse Practitioner.",,,,,,
+13,(same as above),C,"Based on the symptoms you've described, I'm going to take a educated guess that the patient may be experiencing a hydrocele, which is a type of swelling in the scrotum that is filled with fluid. The ""splashing sound"" when pressing on the lower abdomen is consistent with the movement of fluid within the scrotum.
+
+The yellow fluid discharge after rupture and sweating in the groin are also consistent with a hydrocele. The itching and smooth, shiny appearance of the scrotum are also common features of this condition.
+
+I would recommend that the patient undergo a physical examination and possibly an ultrasound or other imaging study to confirm the diagnosis. Treatment for a hydrocele typically involves surgical repair, but in some cases, the fluid can be drained and the swelling may resolve on its own.
+
+It's also important to note that while the patient's symptoms are likely related to a hydrocele, it's always important to consider other possible causes of scrotal swelling and pain, such as testicular torsion or epididymitis. A thorough evaluation and diagnosis by a healthcare provider is necessary to determine the best course of treatment.",,,,,,
+14,"NP: My patient is a 77-year-old male presenting with fatigue.
+Assistant: That must be uncomfortable for the patient — has the patient been feeling excessively tired and unable to perform daily activities?
+NP: Yes, the patient reports fatigue.
+Assistant: That sounds difficult for them — has the patient had any skin lesions or redness that they think are related to their condition?
+NP: No, the patient denies skin lesions.
+Assistant: I'm sorry to hear that — how would the patient describe the pain?
+NP: It is described as sensitive and tugging.
+Assistant: That sounds difficult for them — does the patient have pain related to this visit?
+NP: Yes, the patient reports pain.
+Assistant: Thank you, that's helpful — has the patient had difficulty breathing?
+NP: No, the patient denies shortness of breath.
+Assistant: I'm sorry to hear that — has the patient's skin been much paler than usual?
+NP: Yes, the patient reports pallor.
+Assistant: That sounds difficult for them — is there any relevant medical history, risk factor, or current medication I should know about?
+NP: Relevant history: family history of anemia; poor diet; use of a new oral anticoagulant (NOAC); anemia.",A,"I'm sorry to hear that — is the patient taking any other medications, including supplements, in addition to the NOAC?",,,,,,
+14,(same as above),B,"PATIENT SUMMARY: 77-year-old male presenting with fatigue, pain described as sensitive and tugging, pain, pallor; relevant history includes family history of anemia, poor diet, use of a new oral anticoagulant (NOAC), anemia.
+
+CLINICAL IMPRESSION: This presentation could suggest Anemia, given the reported symptom pattern. Other conditions to consider include Cluster headache and Anaphylaxis. This is not a definitive diagnosis and should be confirmed with appropriate clinical evaluation.
+
+RECOMMENDED TREATMENT: Initial management typically involves addressing underlying causes, such as iron deficiency, and treating with iron supplements or blood transfusions as needed. Refer to a hematologist for further evaluation and management if anemia is severe or persistent.
+
+MEDICATIONS: Consider prescribing iron supplements, such as ferrous sulfate or ferrous gluconate, to treat iron deficiency anemia, or epoetin alfa to stimulate red blood cell production.
+
+WORKOUT AND LIFESTYLE RECOMMENDATIONS: General rest and gradual return to normal activity as tolerated, with activity level guided by symptom response.
+
+PRECAUTIONS: Monitor for signs of severe anemia, such as rapid heart rate, shortness of breath, or pale or yellowish skin, which may require urgent medical attention.
+
+FOLLOW UP: Schedule follow-up appointments with patients to monitor anemia treatment response and adjust therapy as needed, typically within 2-4 weeks of initiating treatment.
+
+DISCLAIMER: This is an AI clinical support tool. All treatment decisions must be made by the licensed Nurse Practitioner.",,,,,,
+14,(same as above),C,"That's helpful to know! Given the patient's family history of anemia, poor diet, and use of a new oral anticoagulant (NOAC), it's possible that the patient's anemia is contributing to their fatigue. The NOAC may also be causing bleeding or bruising, which could be contributing to the patient's pallor.
+
+I would recommend ordering a complete blood count (CBC) to confirm the diagnosis of anemia and to rule out other causes of fatigue. Additionally, I would recommend asking the patient about their diet and encouraging them to eat foods rich in iron and other essential nutrients.
+
+It would also be important to assess the patient's bleeding risk and consider adjusting their NOAC therapy if necessary. Have you considered ordering a hemoglobin level or a complete blood count (CBC) to confirm the diagnosis of anemia?",,,,,,
+15,"NP: I am seeing a 38-year-old male with fever.
+Assistant: That sounds really hard for the patient — does the pain improve when the patient leans forward?
+NP: Yes, the patient reports pain that improves when leaning forward.
+Assistant: I'm sorry to hear that — has the patient been feeling nauseous or like they're going to vomit?
+NP: No, the patient denies nausea.
+Assistant: That must be uncomfortable for the patient — has the patient noticed a high-pitched sound when breathing in?
+NP: Yes, the patient reports high-pitched sound when breathing in.
+Assistant: I appreciate that detail — does the patient have pain related to this visit?
+NP: Yes, the patient reports pain.
+Assistant: That sounds really hard for the patient — has the patient experienced numbness, loss of sensation or tingling in their feet?
+NP: No, the patient denies numbness, loss of sensation or tingling in the feet.
+Assistant: Thank you, that's helpful — where is the pain located?
+NP: The pain is in the left tonsil, back of the neck, right side of the neck, palace and pharynx.
+Assistant: That sounds really hard for the patient — is there any relevant medical history, risk factor, or current medication I should know about?
+NP: Relevant history: diabetes; alcohol addiction; up-to-date vaccinations; high blood pressure.",A,"Thank you for sharing that information. Based on the patient's symptoms and medical history, I'm going to take a guess that the patient may have a case of Ludwig's angina, which is a rare but serious condition that can cause swelling and infection in the neck and throat. The pain in the left tonsil, back of the neck, right side of the neck, palate, and pharynx, along with the high-pitched sound when breathing in, are all consistent with this diagnosis.
+
+I would recommend ordering a CT scan or MRI to confirm the diagnosis and rule out other potential causes of the patient's symptoms. Additionally, the patient should be started on antibiotics immediately to treat the infection, and they should be referred to an ear, nose, and throat (ENT) specialist for further evaluation and treatment.
+
+It's also important to note that the patient's history of diabetes, alcohol addiction, and high blood pressure may be relevant to their treatment and management of the condition.",,,,,,
+15,(same as above),B,"PATIENT SUMMARY: 38-year-old male presenting with fever, pain that improves when leaning forward, high-pitched sound when breathing in, pain, pain in the left tonsil, back of the neck, right side of the neck, palace and pharynx; relevant history includes diabetes, alcohol addiction, up-to-date vaccinations, high blood pressure.
+
+CLINICAL IMPRESSION: This presentation could suggest Epiglottitis, given the reported symptom pattern. Other conditions to consider include HIV (initial infection) and Acute laryngitis. This is not a definitive diagnosis and should be confirmed with appropriate clinical evaluation.
+
+RECOMMENDED TREATMENT: Epiglottitis is typically treated with hospitalization and airway management, including intubation if necessary, and antibiotics to cover Streptococcus pneumoniae and Haemophilus influenzae.
+
+MEDICATIONS: Consider administering ceftriaxone and vancomycin to cover common pathogens, with the goal of reducing airway inflammation and preventing complications.
+
+WORKOUT AND LIFESTYLE RECOMMENDATIONS: General rest and gradual return to normal activity as tolerated, with activity level guided by symptom response.
+
+PRECAUTIONS: Monitor for signs of airway compromise, such as stridor, hoarseness, or difficulty breathing, which require urgent or emergency care.
+
+FOLLOW UP: Patients with epiglottitis typically require close monitoring in the hospital for several days to ensure resolution of symptoms and prevent complications.
+
+DISCLAIMER: This is an AI clinical support tool. All treatment decisions must be made by the licensed Nurse Practitioner.",,,,,,
+15,(same as above),C,"I'm sorry to hear that — is the patient currently taking any medications for their diabetes, high blood pressure, or other conditions?",,,,,,
+16,"NP: Patient is a 38-year-old female reporting frequent urination accompanied by urgency and pain, itching at the urethral orifice.
+Assistant: I'm sorry to hear that — has the patient also noticed formation of a white membrane at the urethral orifice and difficulty in urinating and urinary retention?
+NP: Yes, she has formation of a white membrane at the urethral orifice, and difficulty in urinating and urinary retention.
+Assistant: I'm sorry she's dealing with this — is there any urethral discharge and increased vaginal discharge present as well?
+NP: Yes, she has urethral discharge, and increased vaginal discharge.
+Assistant: I'm sorry to hear that — has the patient had anything like this before, and has she tried any treatment for it yet?
+NP: No significant prior history. No current medications or known allergies.",A,"I'm sorry she's dealing with this — does the patient have any comorbidities, such as diabetes, HIV, or a history of sexually transmitted infections (STIs)?",,,,,,
+16,(same as above),B,"PATIENT SUMMARY: 38-year-old female presenting with frequent urination accompanied by urgency and pain, itching at the urethral orifice, formation of a white membrane at the urethral orifice, difficulty in urinating and urinary retention, urethral discharge, increased vaginal discharge, with symptom onset as described above.
+
+CLINICAL IMPRESSION: This picture is most consistent with Chlamydia Urinary Tract Infection, given the reported symptom pattern. This is not a definitive diagnosis and should be confirmed with appropriate clinical evaluation.
+
+RECOMMENDED TREATMENT: The treatment for Chlamydia Urinary Tract Infection includes sensitivity to antibiotics, making broad-spectrum antibiotics effective.
+
+MEDICATIONS: Consider azithromycin (a macrolide antibiotic) for its effectiveness in treating chlamydia, doxycycline (a tetracycline antibiotic) for its ability to cover both chlamydia and ureaplasma, and metronidazole (an antibiotic) for its activity against anaerobic bacteria that may be present in the urinary tract.
+
+WORKOUT AND LIFESTYLE RECOMMENDATIONS: General rest and gradual return to normal activity as tolerated, with activity level guided by symptom response.
+
+PRECAUTIONS: Advise the patient to seek immediate care if symptoms worsen significantly or new concerning symptoms develop.
+
+FOLLOW UP: Reassess in 1-2 weeks or sooner if symptoms worsen.
+
+DISCLAIMER: This is an AI clinical support tool. All treatment decisions must be made by the licensed Nurse Practitioner.",,,,,,
+16,(same as above),C,"Based on the symptoms you've described, I'm going to take a educated guess that the patient may be experiencing symptoms of a sexually transmitted infection (STI), specifically Chlamydia trachomatis or Neisseria gonorrhoeae. The presence of a white membrane at the urethral orifice, urethral discharge, and increased vaginal discharge are all consistent with these infections.
+
+I would recommend that the patient undergo a physical examination, including a pelvic exam and a urinalysis, as well as a comprehensive STI panel, including tests for Chlamydia, gonorrhea, and other common STIs. If the patient is diagnosed with an STI, she should be treated promptly with antibiotics or other appropriate medications.
+
+It's also important to note that the patient should be counseled on the importance of safe sex practices, including the use of condoms, to prevent the transmission of STIs.
+
+What are your thoughts on this diagnosis?",,,,,,
+17,"NP: My patient, 36 years old, male, is experiencing urinary frequency, constipation.
+Assistant: I'm sorry to hear that — has he also experienced urinary urgency and congestion?
+NP: Yes, he has urinary urgency, and congestion.
+Assistant: I'm sorry to hear that — is there any urinary pain and menopause present as well?
+NP: Yes, he has urinary pain, and menopause.
+Assistant: I'm sorry to hear that — how long has this been going on, and has it been getting better, worse, or staying the same?
+NP: It started 2 days ago and has been steadily worsening.
+Assistant: That sounds really hard for the patient — has the patient had anything like this before, and has he tried any treatment for it yet?
+NP: No significant prior history. No current medications or known allergies.",A,"Given the sudden onset of symptoms, I'm going to take a guess that this might be related to an underlying infection or inflammation. Have you considered the possibility of a urinary tract infection (UTI) or prostatitis?",,,,,,
+17,(same as above),B,"I'm sorry to hear that — does the patient have any comorbidities, such as diabetes, hypertension, or neurological conditions, that could be contributing to his symptoms?",,,,,,
+17,(same as above),C,"PATIENT SUMMARY: 36-year-old male presenting with urinary frequency, constipation, urinary urgency, congestion, urinary pain, menopause, with symptom onset as described above.
+
+CLINICAL IMPRESSION: This picture is most consistent with Postmenopausal Urinary Tract Infection, given the reported symptom pattern. This is not a definitive diagnosis and should be confirmed with appropriate clinical evaluation.
+
+RECOMMENDED TREATMENT: Usual first-line management: Empiric antibiotic therapy with a broad-spectrum antibiotic, such as a fluoroquinolone or a cephalosporin, is typically initiated to treat postmenopausal urinary tract infections. Refer to a specialist or emergency care: If symptoms worsen or do not improve with treatment, if there is evidence of kidney damage or sepsis, or if the patient has a history of recurrent UTIs or underlying medical conditions.
+
+MEDICATIONS: Consider trimethoprim-sulfamethoxazole (Bactrim) or ciprofloxacin (Cipro) for empiric treatment of postmenopausal urinary tract infections, as these antibiotics are effective against common uropathogens and have a good safety profile in this population.
+
+WORKOUT AND LIFESTYLE RECOMMENDATIONS: General rest and gradual return to normal activity as tolerated, with activity level guided by symptom response.
+
+PRECAUTIONS: Advise the patient to seek immediate care if symptoms worsen significantly or new concerning symptoms develop.
+
+FOLLOW UP: Reassess in 1-2 weeks or sooner if symptoms worsen.
+
+DISCLAIMER: This is an AI clinical support tool. All treatment decisions must be made by the licensed Nurse Practitioner.",,,,,,
+18,"NP: I have a 9-year-old male here with pain in the forehead, right eye, left eye, right temple and left temple.
+Assistant: Thank you, that's helpful — how would the patient describe the pain?
+NP: It is described as a knife stroke and tugging.
+Assistant: That sounds difficult for them — has the patient had nasal congestion or a runny nose?
+NP: No, the patient denies nasal congestion or runny nose.
+Assistant: That must be uncomfortable for the patient — how intense is the pain, on a scale of 0 to 10?
+NP: 7 out of 10.
+Assistant: I appreciate that detail — has the patient been experiencing excessive tearing?
+NP: No, the patient denies excessive tearing.
+Assistant: That sounds really hard for the patient — is there any relevant medical history, risk factor, or current medication I should know about?
+NP: Relevant history: alcohol addiction; family history of cluster headaches.",A,"I'm sorry to hear that the patient is dealing with a family history of cluster headaches — has the patient experienced any similar episodes in the past, or is this a new onset of symptoms?",,,,,,
+18,(same as above),B,"That's important information! Given the patient's family history of cluster headaches, it's possible that they may be experiencing a cluster headache. Cluster headaches are a type of headache disorder that can cause severe, one-sided pain, often described as piercing or stabbing. They can also cause tearing and redness of the eye on the same side as the pain.
+
+Given the patient's description of the pain as a ""knife stroke"" and ""tugging,"" it's possible that they may be experiencing a cluster headache. However, it's important to note that cluster headaches can be difficult to diagnose, and a thorough medical evaluation is necessary to rule out other potential causes of the pain.
+
+I would recommend that the patient be referred to a neurologist or a headache specialist for further evaluation and treatment. In the meantime, I would recommend that the patient try to keep a headache diary to track the frequency, duration, and severity of their headaches, as well as any potential triggers or patterns.
+
+It's also important to note that cluster headaches can be treated with a variety of medications, including triptans, ergots, and corticosteroids. In some cases, oxygen therapy may also be used to help relieve the pain.
+
+I hope this information is helpful. Please let me know if you have any further questions or concerns.",,,,,,
+18,(same as above),C,"PATIENT SUMMARY: 9-year-old male presenting with pain in the forehead, right eye, left eye, right temple and left temple, pain described as a knife stroke and tugging, pain intensity 7/10; relevant history includes alcohol addiction, family history of cluster headaches.
+
+CLINICAL IMPRESSION: This presentation could suggest Cluster headache, given the reported symptom pattern. This is not a definitive diagnosis and should be confirmed with appropriate clinical evaluation.
+
+RECOMMENDED TREATMENT: Cluster headaches are typically treated with triptans, such as sumatriptan, or ergotamines, such as ergotamine, to abort or relieve symptoms. Referral to a neurologist or headache specialist may be necessary for refractory cases.
+
+MEDICATIONS: Consider triptans, such as sumatriptan, or ergotamines, such as ergotamine, to abort or relieve symptoms.
+
+WORKOUT AND LIFESTYLE RECOMMENDATIONS: General rest and gradual return to normal activity as tolerated, with activity level guided by symptom response.
+
+PRECAUTIONS: Patients with cluster headaches may require urgent or emergency care if they experience severe or worsening symptoms, including severe headache, facial pain, or neurological deficits.
+
+FOLLOW UP: Follow up with patients within 1-2 weeks of diagnosis to assess response to treatment and adjust therapy as needed.
+
+DISCLAIMER: This is an AI clinical support tool. All treatment decisions must be made by the licensed Nurse Practitioner.",,,,,,
+19,"NP: I am seeing a 7-year-old male with double vision.
+Assistant: Thank you, that's helpful — has the patient experienced weakness in both arms and/or both legs?
+NP: Yes, the patient reports weakness.
+Assistant: That must be uncomfortable for the patient — has the patient had difficulty or an inability to open their mouth or jaw pain when opening it?
+NP: No, the patient denies jaw pain.
+Assistant: I appreciate that detail — has the patient had jaw pain?
+NP: Yes, the patient reports jaw pain.
+Assistant: That sounds difficult for them — does the patient's muscle weakness get worse with fatigue and/or stress?
+NP: Yes, the patient reports muscle weakness.
+Assistant: That sounds really hard for the patient — has the patient had a fever?
+NP: No, the patient denies fever.
+Assistant: That sounds really hard for the patient — has the patient had difficulty breathing?
+NP: Yes, the patient reports shortness of breath.
+Assistant: I'm sorry to hear that — is there any relevant medical history, risk factor, or current medication I should know about?
+NP: Relevant history: family history of myasthenia gravis.",A,"That's a significant family history — is the patient currently taking any medications, including antibiotics, and are there any known allergies?",,,,,,
+19,(same as above),B,"PATIENT SUMMARY: 7-year-old male presenting with double vision, weakness, jaw pain, muscle weakness, shortness of breath; relevant history includes family history of myasthenia gravis.
+
+CLINICAL IMPRESSION: This presentation could suggest Myasthenia gravis, given the reported symptom pattern. Other conditions to consider include Guillain-Barré syndrome and Pulmonary embolism. This is not a definitive diagnosis and should be confirmed with appropriate clinical evaluation.
+
+RECOMMENDED TREATMENT: Initial management typically involves anticholinesterase medications to increase acetylcholine levels, and immunosuppressive therapy to reduce antibody production. Referral to a neurologist or specialist may be necessary for further evaluation and treatment.
+
+MEDICATIONS: Consider pyridostigmine (Mestinon) or neostigmine (Prostigmin) to increase acetylcholine levels, and prednisone or azathioprine to reduce antibody production.
+
+WORKOUT AND LIFESTYLE RECOMMENDATIONS: General rest and gradual return to normal activity as tolerated, with activity level guided by symptom response.
+
+PRECAUTIONS: Monitor for signs of respiratory failure, such as rapid shallow breathing, and seek immediate medical attention if these symptoms occur.
+
+FOLLOW UP: Follow up with a healthcare provider within 1-2 weeks to assess response to treatment and adjust medication as needed.
+
+DISCLAIMER: This is an AI clinical support tool. All treatment decisions must be made by the licensed Nurse Practitioner.",,,,,,
+19,(same as above),C,"That's a significant family history! Given the patient's symptoms of double vision, weakness, jaw pain, and shortness of breath, I'm going to take a educated guess that the patient may be experiencing a myasthenic crisis, which is a life-threatening complication of myasthenia gravis.
+
+I would recommend immediate hospitalization and consultation with a neurologist or a pulmonologist to rule out other potential causes and to provide supportive care. The patient may require respiratory support, such as oxygen therapy or mechanical ventilation, and may benefit from immunosuppressive therapy to manage the crisis.
+
+It's also important to note that the patient's family history of myasthenia gravis may indicate a higher risk of developing the condition, and the patient may benefit from further evaluation and monitoring to diagnose and manage the condition early on.
+
+What are your thoughts on this? Would you like to proceed with hospitalization and consultation with a specialist?",,,,,,
+20,"NP: I am seeing a 22-year-old male with allergic reaction.
+Assistant: Thank you, that's helpful — has the patient had swelling in one or more areas of their body?
+NP: Yes, the patient reports swelling.
+Assistant: That sounds really hard for the patient — has the patient had stools that were black like coal?
+NP: No, the patient denies black stools.
+Assistant: That must be uncomfortable for the patient — how severe is the itching, on a scale of 0 to 10?
+NP: 7 out of 10.
+Assistant: That must be uncomfortable for the patient — does the patient have pain related to this visit?
+NP: Yes, the patient reports pain.
+Assistant: That sounds difficult for them — has the patient noticed any changes in their voice tone?
+NP: No, the patient denies hoarseness.
+Assistant: That sounds really hard for the patient — where is the rash or lesion located?
+NP: It is on the back of the neck, right biceps, left biceps, mouth and thyroid cartilage.
+Assistant: That sounds difficult for them — is there any relevant medical history, risk factor, or current medication I should know about?
+NP: No significant prior history. No current medications or known allergies.",A,"PATIENT SUMMARY: 22-year-old male presenting with allergic reaction, swelling, itching 7/10, pain, rash on the back of the neck, right biceps, left biceps, mouth and thyroid cartilage.
+
+CLINICAL IMPRESSION: This presentation could suggest Anaphylaxis, given the reported symptom pattern. Other conditions to consider include Bronchospasm / acute asthma exacerbation and Acute pulmonary edema. This is not a definitive diagnosis and should be confirmed with appropriate clinical evaluation.
+
+RECOMMENDED TREATMENT: First-line management typically involves administering epinephrine via an EpiPen or other auto-injector device, followed by calling emergency services. Refer to a hospital emergency department or an allergist for further evaluation and treatment.
+
+MEDICATIONS: Consider administering epinephrine via an EpiPen or other auto-injector device, and consider antihistamines such as diphenhydramine for symptom relief.
+
+WORKOUT AND LIFESTYLE RECOMMENDATIONS: General rest and gradual return to normal activity as tolerated, with activity level guided by symptom response.
+
+PRECAUTIONS: Monitor for signs of worsening anaphylaxis, such as difficulty breathing, rapid heartbeat, or a drop in blood pressure, which require urgent medical attention.
+
+FOLLOW UP: Follow up with a primary care provider or allergist within 24-48 hours after the episode to discuss further treatment and prevention strategies.
+
+DISCLAIMER: This is an AI clinical support tool. All treatment decisions must be made by the licensed Nurse Practitioner.",,,,,,
+20,(same as above),B,"That helps to narrow it down. Based on the patient's symptoms and the location of the rash, I'm going to take a guess that this might be a severe allergic reaction, possibly anaphylaxis. Is the patient's airway compromised or having difficulty breathing?",,,,,,
+20,(same as above),C,GENERATE REPORT,,,,,,
+21,"NP: My patient is a 36-year-old female presenting with difficulty controlling eye movements.
+Assistant: That must be uncomfortable for the patient — has the patient had difficulty breathing?
+NP: Yes, the patient reports shortness of breath.
+Assistant: That sounds really hard for the patient — has the patient's skin been much paler than usual?
+NP: No, the patient denies pallor.
+Assistant: That must be uncomfortable for the patient — has the patient had annoying muscle spasms in their face, neck or any other part of their body?
+NP: Yes, the patient reports muscle spasms.
+Assistant: That sounds difficult for them — has the patient been experiencing neck soreness that's affecting their ability to turn their head to one side?
+NP: Yes, the patient reports neck soreness.
+Assistant: That sounds difficult for them — has the patient been feeling dizzy or lightheaded?
+NP: No, the patient denies dizziness.
+Assistant: That sounds difficult for them — has the patient had difficulty or an inability to open their mouth or jaw pain when opening it?
+NP: Yes, the patient reports jaw pain.
+Assistant: I'm sorry to hear that — is there any relevant medical history, risk factor, or current medication I should know about?
+NP: Relevant history: nausea, agitation, intoxication, aggressive behavior; antipsychotic medication; stimulant drug use.",A,I'm sorry she's dealing with this complex medical and behavioral history — GENERATE REPORT,,,,,,
+21,(same as above),B,"That's a lot of relevant information! Based on the patient's symptoms, medical history, and medication use, I'm going to take a guess that the patient may be experiencing a medication-induced movement disorder, possibly tardive dyskinesia (TD) or akathisia.
+
+Tardive dyskinesia is a neurological disorder that can be caused by long-term use of antipsychotic medications, and it's characterized by involuntary movements, such as facial grimacing, tongue protrusion, and abnormal movements of the arms and legs. Akathisia is a type of extrapyramidal side effect that can cause restlessness, agitation, and difficulty controlling movements.
+
+The patient's history of stimulant drug use and aggressive behavior may also be relevant, as these substances can exacerbate or trigger movement disorders.
+
+I would recommend that the patient's antipsychotic medication be re-evaluated, and possibly adjusted or switched to a different medication that is less likely to cause movement disorders. Additionally, the patient may benefit from physical therapy or occupational therapy to help manage their symptoms and improve their quality of life.
+
+What are your thoughts on this diagnosis?",,,,,,
+21,(same as above),C,"PATIENT SUMMARY: 36-year-old female presenting with difficulty controlling eye movements, shortness of breath, muscle spasms, neck soreness, jaw pain; relevant history includes nausea, agitation, intoxication, aggressive behavior, antipsychotic medication, stimulant drug use.
+
+CLINICAL IMPRESSION: This presentation could suggest Acute dystonic reactions, given the reported symptom pattern. Other conditions to consider include Pulmonary embolism and Acute pulmonary edema. This is not a definitive diagnosis and should be confirmed with appropriate clinical evaluation.
+
+RECOMMENDED TREATMENT: Administer benzodiazepines, such as diazepam or lorazepam, to control symptoms. Refer to an emergency department if the reaction is severe or does not respond to treatment.
+
+MEDICATIONS: Consider anticholinergics, such as diphenhydramine, to help manage symptoms, or dopamine receptor antagonists, such as haloperidol, to treat tardive dyskinesia.
+
+WORKOUT AND LIFESTYLE RECOMMENDATIONS: General rest and gradual return to normal activity as tolerated, with activity level guided by symptom response.
+
+PRECAUTIONS: Monitor for signs of respiratory distress, such as stridor or wheezing, and seek emergency care if they occur.
+
+FOLLOW UP: Schedule a follow-up appointment within 24-48 hours to assess for resolution of symptoms and potential long-term effects.
+
+DISCLAIMER: This is an AI clinical support tool. All treatment decisions must be made by the licensed Nurse Practitioner.",,,,,,
+22,"NP: My patient is a 64-year-old male presenting with shortness of breath.
+Assistant: I'm sorry to hear that — does the patient have pain related to this visit?
+NP: Yes, the patient reports pain.
+Assistant: I'm sorry to hear that — does the patient have chest pain even at rest?
+NP: No, the patient denies chest pain at rest.
+Assistant: That must be uncomfortable for the patient — where is the pain located?
+NP: The pain is in the lower chest, left biceps, left side of the chest, upper chest and right breast.
+Assistant: I'm sorry to hear that — how would the patient describe the pain?
+NP: It is described as tedious, heavy and exhausting.
+Assistant: That sounds really hard for the patient — has the patient experienced heartburn?
+NP: No, the patient denies heartburn.
+Assistant: That sounds difficult for them — has the patient had exertional symptoms?
+NP: Yes, the patient reports exertional symptoms.
+Assistant: That sounds difficult for them — is there any relevant medical history, risk factor, or current medication I should know about?
+NP: Relevant history: alcohol addiction; smoking; history of heart attack or angina; family history of cardiovascular disease.",A,"I'm sorry to hear that — is the patient currently taking any medications for their cardiovascular condition, and are they taking any medications for their smoking cessation or alcohol addiction?",,,,,,
+22,(same as above),B,"That's a significant history! Given the patient's history of heart attack or angina, and the location and character of the pain, I'm going to take a guess that the patient may be experiencing angina pectoris. The fact that the pain is exertional and is also radiating to the left arm, left side of the chest, and upper chest, as well as the right breast, is consistent with this diagnosis.
+
+I would recommend ordering an electrocardiogram (ECG) and possibly a stress test to further evaluate the patient's cardiac status. Additionally, I would want to know more about the patient's current medication regimen and any changes they've made recently.
+
+What are the patient's vital signs, and are there any other symptoms or findings that might be relevant to the diagnosis?",,,,,,
+22,(same as above),C,"PATIENT SUMMARY: 64-year-old male presenting with shortness of breath, pain, pain in the lower chest, left biceps, left side of the chest, upper chest and right breast, pain described as tedious, heavy and exhausting, exertional symptoms; relevant history includes alcohol addiction, smoking, history of heart attack or angina, family history of cardiovascular disease.
+
+CLINICAL IMPRESSION: This presentation could suggest Stable angina, given the reported symptom pattern. Other conditions to consider include Unstable angina and Possible NSTEMI / STEMI. This is not a definitive diagnosis and should be confirmed with appropriate clinical evaluation.
+
+RECOMMENDED TREATMENT: Manage with lifestyle modifications, such as smoking cessation, regular exercise, and stress reduction. Refer to a cardiologist for further evaluation and consideration of revascularization.
+
+MEDICATIONS: Consider beta blockers, calcium channel blockers, or nitrates to reduce anginal frequency and severity.
+
+WORKOUT AND LIFESTYLE RECOMMENDATIONS: General rest and gradual return to normal activity as tolerated, with activity level guided by symptom response.
+
+PRECAUTIONS: Monitor for worsening symptoms, such as increased frequency or severity of angina, and seek emergency care if symptoms persist or worsen.
+
+FOLLOW UP: Schedule follow-up appointments with the patient within 1-2 weeks to assess response to treatment and adjust medication as needed.
+
+DISCLAIMER: This is an AI clinical support tool. All treatment decisions must be made by the licensed Nurse Practitioner.",,,,,,
+23,"NP: My patient is a 36-year-old male presenting with decreased appetite.
+Assistant: I'm sorry he's dealing with this — has he also experienced upper abdominal discomfort and possibly accompanied by abdominal pain?
+NP: No, he hasn't noticed that.
+Assistant: That must be uncomfortable for him — when did this first start, and has the severity changed at all?
+NP: It started about a week ago and has been slightly improving.
+Assistant: That sounds really hard for the patient — does the patient have any relevant medical history or current medications I should know about?
+NP: No significant prior history. No current medications or known allergies.",A,"I'm sorry he's dealing with this uncertainty — has the patient experienced any changes in his bowel habits, such as diarrhea or constipation, or any weight loss or gain?",,,,,,
+23,(same as above),B,"That helps to narrow it down a bit. Has the patient experienced any changes in his diet or lifestyle recently that might be contributing to the decreased appetite? For example, has he been under stress, traveling, or experiencing any emotional changes?",,,,,,
+23,(same as above),C,"PATIENT SUMMARY: 36-year-old male presenting with decreased appetite, with symptom onset as described above.
+
+CLINICAL IMPRESSION: This picture is most consistent with Gastric Polyps, given the reported symptom pattern. This is not a definitive diagnosis and should be confirmed with appropriate clinical evaluation.
+
+RECOMMENDED TREATMENT: The treatment options for gastric polyps include:
+1. Surgical removal: This is the most effective method for treating gastric polyps.
+
+MEDICATIONS: Consider proton pump inhibitors (PPIs) such as omeprazole or lansoprazole to reduce gastric acid production and alleviate symptoms, or histamine-2 (H2) receptor antagonists like ranitidine to decrease acid secretion, as these medications can help manage symptoms of gastric polyps.
+
+WORKOUT AND LIFESTYLE RECOMMENDATIONS: General rest and gradual return to normal activity as tolerated, with activity level guided by symptom response.
+
+PRECAUTIONS: Advise the patient to seek immediate care if symptoms worsen significantly or new concerning symptoms develop.
+
+FOLLOW UP: Reassess in 1-2 weeks or sooner if symptoms worsen.
+
+DISCLAIMER: This is an AI clinical support tool. All treatment decisions must be made by the licensed Nurse Practitioner.",,,,,,
+24,"NP: I am seeing a 20-year-old male with chills.
+Assistant: I appreciate that detail — has the patient had widespread muscle pain?
+NP: Yes, the patient reports muscle pain.
+Assistant: That must be uncomfortable for the patient — has the patient had excessive sweating?
+NP: No, the patient denies excessive sweating.
+Assistant: That sounds difficult for them — how painful is the rash, on a scale of 0 to 10?
+NP: 1 out of 10.
+Assistant: That sounds difficult for them — where is the rash or lesion located?
+NP: It is on the lumbar spine, right side of the neck, left side of the neck, left flank and right posterior chest wall.
+Assistant: That must be uncomfortable for the patient — has the patient had nasal congestion or a runny nose?
+NP: No, the patient denies nasal congestion or runny nose.
+Assistant: That sounds difficult for them — has the patient noticed any new fatigue, general discomfort or widespread muscle aches?
+NP: Yes, the patient reports new fatigue, malaise or widespread muscle aches.
+Assistant: That sounds difficult for them — is there any relevant medical history, risk factor, or current medication I should know about?
+NP: Relevant history: Parkinson's disease; surgery; heart failure; smoking.",A,"That's a lot of significant medical history! Given the patient's symptoms, I'm going to take a guess that we might be looking at a viral illness, possibly a viral exanthem. The rash and muscle pain, along with the fatigue and malaise, are consistent with a viral infection.
+
+Given the patient's history of Parkinson's disease, I'm also concerned about the possibility of a medication reaction or an adverse effect of one of their medications. The rash and muscle pain could be related to a medication side effect.
+
+I'd like to ask a few more questions: Has the patient recently started any new medications or changed their dosing regimen? Are they taking any medications that could cause a rash or muscle pain as a side effect?
+
+Also, have you considered ordering any lab tests or imaging studies to help diagnose the cause of the patient's symptoms?",,,,,,
+24,(same as above),B,"PATIENT SUMMARY: 20-year-old male presenting with chills, muscle pain, rash pain 1/10, rash on the lumbar spine, right side of the neck, left side of the neck, left flank and right posterior chest wall, new fatigue, malaise or widespread muscle aches; relevant history includes Parkinson's disease, surgery, heart failure, smoking.
+
+CLINICAL IMPRESSION: This presentation could suggest Pneumonia, given the reported symptom pattern. Other conditions to consider include Bronchitis and Pulmonary neoplasm. This is not a definitive diagnosis and should be confirmed with appropriate clinical evaluation.
+
+RECOMMENDED TREATMENT: Initial management typically involves antibiotics and oxygen therapy, with hospitalization often necessary for severe cases; referral to a pulmonologist or intensivist may be necessary for complex cases.
+
+MEDICATIONS: Consider beta-lactam antibiotics such as ampicillin or ceftriaxone, or macrolides such as azithromycin, to cover common pathogens and treat the infection.
+
+WORKOUT AND LIFESTYLE RECOMMENDATIONS: General rest and gradual return to normal activity as tolerated, with activity level guided by symptom response.
+
+PRECAUTIONS: Warning signs that require urgent or emergency care include severe respiratory distress, hypoxia, or signs of sepsis such as altered mental status or decreased urine output.
+
+FOLLOW UP: Follow-up with the patient within 1-2 weeks of discharge to monitor for resolution of symptoms and adjust treatment as needed.
+
+DISCLAIMER: This is an AI clinical support tool. All treatment decisions must be made by the licensed Nurse Practitioner.",,,,,,
+24,(same as above),C,"I'm sorry to hear that the patient is dealing with multiple comorbidities — is the patient currently taking any medications for their heart failure, and are there any known allergies or sensitivities?",,,,,,
+25,"NP: I have a 44-year-old female here with shortness of breath.
+Assistant: That must be uncomfortable for the patient — has the patient noticed a wheezing sound when they exhale?
+NP: Yes, the patient reports wheezing.
+Assistant: That sounds really hard for the patient — has the patient had bouts of choking or shortness of breath that wake them up at night?
+NP: No, the patient denies shortness of breath.
+Assistant: That sounds really hard for the patient — has the patient had swelling in one or more areas of their body?
+NP: No, the patient denies swelling.
+Assistant: I appreciate that detail — is there any relevant medical history, risk factor, or current medication I should know about?
+NP: Relevant history: urban residence; family history of asthma; asthma; asthma attacks.",A,"That's helpful to know! Given the patient's history of asthma, it's possible that the wheezing could be related to an asthma exacerbation. Has the patient been using their inhaler regularly, and are they experiencing any triggers that might be exacerbating their symptoms, such as allergies or exposure to irritants?",,,,,,
+25,(same as above),B,"PATIENT SUMMARY: 44-year-old female presenting with shortness of breath, wheezing; relevant history includes urban residence, family history of asthma, asthma, asthma attacks.
+
+CLINICAL IMPRESSION: This presentation could suggest Bronchospasm / acute asthma exacerbation, given the reported symptom pattern. Other conditions to consider include Pulmonary embolism and Acute pulmonary edema. This is not a definitive diagnosis and should be confirmed with appropriate clinical evaluation.
+
+RECOMMENDED TREATMENT: Administer bronchodilators, such as albuterol, and consider corticosteroids, such as prednisone, to relieve symptoms. Refer to a pulmonologist or emergency department if symptoms worsen or do not improve with treatment.
+
+MEDICATIONS: Consider bronchodilators, such as albuterol or levalbuterol, and corticosteroids, such as prednisone, to relieve bronchospasm and reduce inflammation.
+
+WORKOUT AND LIFESTYLE RECOMMENDATIONS: General rest and gradual return to normal activity as tolerated, with activity level guided by symptom response.
+
+PRECAUTIONS: Monitor for signs of respiratory failure, such as severe wheezing, chest tightness, or decreased oxygen saturation, which require urgent or emergency care.
+
+FOLLOW UP: Schedule a follow-up appointment within 1-2 weeks to reassess lung function and adjust treatment as needed.
+
+DISCLAIMER: This is an AI clinical support tool. All treatment decisions must be made by the licensed Nurse Practitioner.",,,,,,
+25,(same as above),C,"That's important context — is the patient currently taking any medications for their asthma, and if so, what type and dosage?",,,,,,
+26,"NP: I am seeing a 66-year-old female with post-cough vomiting.
+Assistant: I appreciate that detail — has the patient had difficulty breathing?
+NP: No, the patient denies shortness of breath.
+Assistant: I appreciate that detail — are the symptoms worse at night?
+NP: No, the patient denies symptoms worse at night.
+Assistant: That must be uncomfortable for the patient — is there any relevant medical history, risk factor, or current medication I should know about?
+NP: Relevant history: pertussis exposure; up-to-date vaccinations; asthma.",A,"Pertussis exposure is a good clue! Given the post-cough vomiting, I'm going to take a guess that pertussis (whooping cough) might be a possibility. The fact that she's up-to-date on vaccinations suggests that she's not immune to the disease. The asthma history might be relevant, as pertussis can exacerbate respiratory conditions.
+
+Can you tell me more about the cough? Is it a typical pertussis cough (paroxysmal, often followed by a characteristic ""whoop"" sound)? How long has the cough been going on, and has it been worsening over time?",,,,,,
+26,(same as above),B,"I'm sorry to hear that she's dealing with a potential pertussis exposure - has the patient experienced any fever, chills, or headache in addition to the cough and vomiting?",,,,,,
+26,(same as above),C,"PATIENT SUMMARY: 66-year-old female presenting with post-cough vomiting; relevant history includes pertussis exposure, up-to-date vaccinations, asthma.
+
+CLINICAL IMPRESSION: This presentation could suggest Whooping cough, given the reported symptom pattern. Other conditions to consider include Bronchitis. This is not a definitive diagnosis and should be confirmed with appropriate clinical evaluation.
+
+RECOMMENDED TREATMENT: Treatment is usually supportive, with antibiotics only indicated for patients under 1 year old or those with severe symptoms. Referral to a specialist may be necessary for patients with severe or prolonged symptoms.
+
+MEDICATIONS: Consider antibiotics such as erythromycin or azithromycin for patients under 1 year old or those with severe symptoms, to help reduce the duration and severity of the illness.
+
+WORKOUT AND LIFESTYLE RECOMMENDATIONS: General rest and gradual return to normal activity as tolerated, with activity level guided by symptom response.
+
+PRECAUTIONS: Patients with whooping cough may require urgent care if they experience severe coughing fits, difficulty breathing, or signs of dehydration.
+
+FOLLOW UP: Follow-up with the patient within 1-2 weeks of diagnosis to monitor symptoms and ensure that the cough has resolved.
+
+DISCLAIMER: This is an AI clinical support tool. All treatment decisions must be made by the licensed Nurse Practitioner.",,,,,,
+27,"NP: I have a 7-year-old male here with high-pitched sound when breathing in.
+Assistant: Thank you, that's helpful — has the patient had swelling in one or more areas of their body?
+NP: No, the patient denies swelling.
+Assistant: I'm sorry to hear that — has the patient had nasal congestion or a runny nose?
+NP: No, the patient denies nasal congestion or runny nose.
+Assistant: Thank you, that's helpful — is there any relevant medical history, risk factor, or current medication I should know about?
+NP: Relevant history: smoking; secondhand cigarette smoke exposure; asthma.",A,"Thank you for that information. The high-pitched sound when breathing in, also known as wheezing, is a common symptom of asthma. The fact that the patient has a history of asthma and is exposed to secondhand cigarette smoke, which can trigger asthma symptoms, makes it more likely that the wheezing is related to asthma.
+
+I would recommend that the patient's parents take him to see a pediatrician or an asthma specialist to get a proper evaluation and treatment plan. In the meantime, here are a few things they can do to help manage his symptoms:
+
+* Encourage the patient to avoid exposure to secondhand cigarette smoke and other triggers that can exacerbate asthma symptoms.
+* Make sure the patient is taking his asthma medication as prescribed by his doctor.
+* Use a peak flow meter to monitor the patient's lung function and adjust his medication as needed.
+* Consider using a humidifier in the patient's bedroom to add moisture to the air and help relieve congestion.
+
+It's also a good idea for the patient's parents to keep a symptom diary to track his symptoms and identify any patterns or triggers. This can help them work with his doctor to develop a more effective treatment plan.
+
+I hope this helps! Let me know if you have any other questions.",,,,,,
+27,(same as above),B,"PATIENT SUMMARY: 7-year-old male presenting with high-pitched sound when breathing in; relevant history includes smoking, secondhand cigarette smoke exposure, asthma.
+
+CLINICAL IMPRESSION: This presentation could suggest Larygospasm, given the reported symptom pattern. This is not a definitive diagnosis and should be confirmed with appropriate clinical evaluation.
+
+RECOMMENDED TREATMENT: Initial treatment typically involves manual back blows, chest thrusts, and abdominal thrusts to dislodge the object. Referral to an ear, nose, and throat (ENT) specialist is recommended if the spasms persist or worsen.
+
+MEDICATIONS: Consider administering benzodiazepines, such as midazolam, to help relax the vocal cords and alleviate spasms.
+
+WORKOUT AND LIFESTYLE RECOMMENDATIONS: General rest and gradual return to normal activity as tolerated, with activity level guided by symptom response.
+
+PRECAUTIONS: Monitor for signs of respiratory distress, such as stridor, wheezing, or cyanosis, which require urgent medical attention.
+
+FOLLOW UP: Schedule a follow-up appointment with the patient within 24-48 hours to assess the resolution of symptoms and provide guidance on prevention measures.
+
+DISCLAIMER: This is an AI clinical support tool. All treatment decisions must be made by the licensed Nurse Practitioner.",,,,,,
+27,(same as above),C,I'm sorry to hear that the patient has a history of asthma and exposure to secondhand cigarette smoke — has the patient experienced any recent exacerbations of their asthma or changes in their medication regimen?,,,,,,
+28,"NP: My patient is a 19-year-old female presenting with headache.
+Assistant: I'm sorry to hear that — has the patient also noticed blurred vision and diplopia?
+NP: No, she hasn't noticed that.
+Assistant: That sounds really hard for the patient — when did this first start, and has the severity changed at all?
+NP: It started about a week ago and has been steadily worsening.
+Assistant: I'm sorry to hear that — are there any comorbidities or family history that might be relevant here?
+NP: No significant prior history. No current medications or known allergies.",A,GENERATE REPORT,,,,,,
+28,(same as above),B,"PATIENT SUMMARY: 19-year-old female presenting with headache, with symptom onset as described above.
+
+CLINICAL IMPRESSION: This picture is most consistent with Intracranial Hypertension Hydrocephalus, given the reported symptom pattern. This is not a definitive diagnosis and should be confirmed with appropriate clinical evaluation.
+
+RECOMMENDED TREATMENT: The treatment of intracranial hypertension hydrocephalus primarily involves surgical intervention.
+
+MEDICATIONS: Consider starting with acetazolamide, a carbonic anhydrase inhibitor, to reduce cerebrospinal fluid production, or furosemide, a loop diuretic, to increase urine output and reduce fluid buildup, or mannitol, an osmotic diuretic, to reduce intracranial pressure, as part of the standard first-line drug therapy for intracranial hypertension hydrocephalus.
+
+WORKOUT AND LIFESTYLE RECOMMENDATIONS: General rest and gradual return to normal activity as tolerated, with activity level guided by symptom response.
+
+PRECAUTIONS: Advise the patient to seek immediate care if symptoms worsen significantly or new concerning symptoms develop.
+
+FOLLOW UP: Reassess in 1-2 weeks or sooner if symptoms worsen.
+
+DISCLAIMER: This is an AI clinical support tool. All treatment decisions must be made by the licensed Nurse Practitioner.",,,,,,
+28,(same as above),C,"That helps to narrow it down a bit. Has the patient experienced any other symptoms besides the headache, such as fever, nausea, or sensitivity to light or sound?",,,,,,
+29,"NP: I am seeing a 54-year-old male with wheezing.
+Assistant: I appreciate that detail — has the patient had a cough?
+NP: Yes, the patient reports cough.
+Assistant: I'm sorry to hear that — has the patient had chills or shivers?
+NP: No, the patient denies chills.
+Assistant: I'm sorry to hear that — has the patient had a cough with colored or abundant sputum?
+NP: Yes, the patient reports cough with colored or abundant sputum.
+Assistant: I'm sorry to hear that — has the patient had widespread muscle pain?
+NP: No, the patient denies muscle pain.
+Assistant: That sounds really hard for the patient — is there any relevant medical history, risk factor, or current medication I should know about?
+NP: Relevant history: flare ups of COPD; gastroesophageal reflux; smoking; COPD.",A,"I'm sorry to hear that — is the patient currently taking any medications for COPD, gastroesophageal reflux, or other conditions, and are there any known allergies?",,,,,,
+29,(same as above),B,"Given the patient's history of COPD, it's not surprising that they're experiencing wheezing and coughing. The presence of colored or abundant sputum suggests that there may be an exacerbation of their COPD.
+
+I'm going to take a guess that the patient may be experiencing an acute exacerbation of their COPD, possibly triggered by their smoking history and/or gastroesophageal reflux. Have you considered ordering a chest X-ray or spirometry to confirm the diagnosis and assess the severity of the exacerbation?
+
+Also, have you considered prescribing bronchodilators, corticosteroids, or antibiotics to help manage the patient's symptoms and prevent further exacerbations?",,,,,,
+29,(same as above),C,"PATIENT SUMMARY: 54-year-old male presenting with wheezing, cough, cough with colored or abundant sputum; relevant history includes flare ups of COPD, gastroesophageal reflux, smoking, COPD.
+
+CLINICAL IMPRESSION: This presentation could suggest Acute COPD exacerbation / infection, given the reported symptom pattern. Other conditions to consider include Bronchitis and Bronchospasm / acute asthma exacerbation. This is not a definitive diagnosis and should be confirmed with appropriate clinical evaluation.
+
+RECOMMENDED TREATMENT: Provide oxygen therapy, bronchodilators, and corticosteroids as needed to manage symptoms and reduce inflammation. Refer to a pulmonologist or hospitalist if the patient's condition worsens or does not improve with treatment.
+
+MEDICATIONS: Consider inhaled bronchodilators such as albuterol and ipratropium, and corticosteroids such as fluticasone, to help manage bronchospasm and inflammation.
+
+WORKOUT AND LIFESTYLE RECOMMENDATIONS: General rest and gradual return to normal activity as tolerated, with activity level guided by symptom response.
+
+PRECAUTIONS: Monitor for signs of respiratory failure, such as increased respiratory rate, decreased oxygen saturation, and decreased lung sounds, which require urgent care.
+
+FOLLOW UP: Schedule a follow-up appointment within 1-2 weeks to assess the patient's response to treatment and adjust therapy as needed.
+
+DISCLAIMER: This is an AI clinical support tool. All treatment decisions must be made by the licensed Nurse Practitioner.",,,,,,
+30,"NP: I have a 68-year-old male here with gallop rhythm, septicemia.
+Assistant: I'm sorry he's dealing with this — has the patient also noticed dizziness and palpitations?
+NP: Yes, he has dizziness, and palpitations.
+Assistant: That must be uncomfortable for him — has the patient also noticed hepatosplenomegaly and nausea and vomiting?
+NP: Yes, he has hepatosplenomegaly, and nausea and vomiting.
+Assistant: That sounds really hard for the patient — are there any comorbidities or family history that might be relevant here?
+NP: No significant prior history. No current medications or known allergies.",A,"PATIENT SUMMARY: 68-year-old male presenting with gallop rhythm, septicemia, dizziness, palpitations, hepatosplenomegaly, nausea and vomiting, with symptom onset as described above.
+
+CLINICAL IMPRESSION: This picture is most consistent with Infective Endocarditis, given the reported symptom pattern. This is not a definitive diagnosis and should be confirmed with appropriate clinical evaluation.
+
+RECOMMENDED TREATMENT: The treatment of infective endocarditis involves a comprehensive approach, including the use of antibiotics, surgical intervention, and supportive care.
+
+MEDICATIONS: Consider empiric antibiotic therapy with a combination of vancomycin and gentamicin, followed by targeted therapy with antibiotics such as ceftriaxone or cefepime, and consider adding rifampin for Staphylococcus aureus infections, as the specific causative organism is often unknown at presentation.
+
+WORKOUT AND LIFESTYLE RECOMMENDATIONS: General rest and gradual return to normal activity as tolerated, with activity level guided by symptom response.
+
+PRECAUTIONS: Advise the patient to seek immediate care if symptoms worsen significantly or new concerning symptoms develop.
+
+FOLLOW UP: Reassess in 1-2 weeks or sooner if symptoms worsen.
+
+DISCLAIMER: This is an AI clinical support tool. All treatment decisions must be made by the licensed Nurse Practitioner.",,,,,,
+30,(same as above),B,GENERATE REPORT,,,,,,
+30,(same as above),C,"That helps to narrow it down a bit. Given the patient's symptoms, including gallop rhythm, septicemia, dizziness, palpitations, hepatosplenomegaly, nausea, and vomiting, I'm going to take a guess that the patient may have endocarditis, possibly due to an underlying valve disorder or a recent dental procedure.
+
+Can you confirm if the patient has had any recent dental work or if there's any history of valvular heart disease?
+
+Also, have you started him on antibiotics yet, and if so, what type and at what dose?",,,,,,

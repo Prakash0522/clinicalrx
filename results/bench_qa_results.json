@@ -1,0 +1,32 @@
+{
+  "Llama-3-8B-Instruct (base)": {
+    "MedQA correct": 786,
+    "MedQA total": 1273,
+    "MedQA accuracy %": 61.7,
+    "MedQA no valid letter": 0,
+    "PubMedQA correct": 760,
+    "PubMedQA total": 1000,
+    "PubMedQA accuracy %": 76.0,
+    "PubMedQA no valid answer": 0,
+    "PubMedQA answers given": {
+      "yes": 543,
+      "no": 403,
+      "maybe": 54
+    }
+  },
+  "clinical Rx (fine-tuned)": {
+    "MedQA correct": 748,
+    "MedQA total": 1273,
+    "MedQA accuracy %": 58.8,
+    "MedQA no valid letter": 0,
+    "PubMedQA correct": 726,
+    "PubMedQA total": 1000,
+    "PubMedQA accuracy %": 72.6,
+    "PubMedQA no valid answer": 0,
+    "PubMedQA answers given": {
+      "yes": 572,
+      "maybe": 137,
+      "no": 291
+    }
+  }
+}

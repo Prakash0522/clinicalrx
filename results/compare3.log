@@ -1,0 +1,13 @@
+Cases: 30 held-out conversations (never used for training)
+  running Base ...
+  running Prompt-only ...
+  running Fine-tuned ...
+
+=== Automatic checks on the same 30 cases ===
+  all_8_sections                           Base:   0  Prompt-only:   0   Fine-tuned:  30
+  names_medications                        Base:   0  Prompt-only:   0   Fine-tuned:  30
+  same_condition_as_reference              Base:   8  Prompt-only:   1   Fine-tuned:  19
+  asked_another_question_instead           Base:  26  Prompt-only:  20   Fine-tuned:   0
+
+Saved: clinician_rating_sheet.csv (send to clinician with rating_guide.txt),
+       answer_key_DO_NOT_SHARE.csv (keep private),  compare3_auto.json

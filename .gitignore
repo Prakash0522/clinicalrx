@@ -1,0 +1,8 @@
+.env
+*.env
+users.json
+.clinicalrx_secret
+.ipynb_checkpoints/
+__pycache__/
+*.safetensors
+Final_Dataset*.jsonl

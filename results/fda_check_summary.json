@@ -1,0 +1,16 @@
+{
+  "conditions": 8260,
+  "no_medicine_advised": 89,
+  "class_only": 69,
+  "with_fda_drug": 8102,
+  "label_match": 1224,
+  "drugs_named": 39421,
+  "drugs_in_fda": 36274,
+  "example_names_not_in_fda": 3147,
+  "nf_medicine_type": 1384,
+  "nf_not_a_drug": 570,
+  "nf_other_name": 1193,
+  "fda_export_date": "2026-12-11",
+  "fda_labels": 86342,
+  "data": "Final_Dataset_combined6.jsonl"
+}

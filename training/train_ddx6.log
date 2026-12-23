@@ -1,0 +1,131 @@
+nohup: ignoring input
+Examples: 41482 (train 41068, held-out 414)   tokenized in 63s
+Tokens: 35,125,183 total | per example: median 860, max 1118 | cut at 2048: 0
+Tokens trained on (bot replies only): 16,167,205
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights: 100%|██████████| 291/291 [00:00<00:00, 11316.09it/s]
+trainable params: 41,943,040 || all params: 8,072,204,288 || trainable%: 0.5196
+Optimizer steps: 2242 (1121 per epoch x 2.0 epochs)
+Held-out loss before training: 1.9447
+step 1/2242  epoch 1  loss 2.0295  lr 2.99e-06  6,999 tok/s  elapsed 0.1 min  time left ~168 min
+step 20/2242  epoch 1  loss 0.9458  lr 3.13e-05  7,883 tok/s  elapsed 1.3 min  time left ~145 min
+step 40/2242  epoch 1  loss 0.4615  lr 6.12e-05  7,950 tok/s  elapsed 2.6 min  time left ~143 min
+step 60/2242  epoch 1  loss 0.1446  lr 9.10e-05  7,982 tok/s  elapsed 3.9 min  time left ~141 min
+step 80/2242  epoch 1  loss 0.1279  lr 1.00e-04  8,007 tok/s  elapsed 5.2 min  time left ~140 min
+step 100/2242  epoch 1  loss 0.1053  lr 9.99e-05  8,024 tok/s  elapsed 6.5 min  time left ~138 min
+step 120/2242  epoch 1  loss 0.0883  lr 9.99e-05  8,035 tok/s  elapsed 7.7 min  time left ~137 min
+step 140/2242  epoch 1  loss 0.0892  lr 9.97e-05  8,043 tok/s  elapsed 9.0 min  time left ~135 min
+step 160/2242  epoch 1  loss 0.2973  lr 9.95e-05  8,037 tok/s  elapsed 10.3 min  time left ~134 min
+step 180/2242  epoch 1  loss 0.1510  lr 9.93e-05  8,045 tok/s  elapsed 11.6 min  time left ~133 min
+step 200/2242  epoch 1  loss 0.2430  lr 9.91e-05  8,053 tok/s  elapsed 12.9 min  time left ~131 min
+step 220/2242  epoch 1  loss 0.1280  lr 9.88e-05  8,061 tok/s  elapsed 14.1 min  time left ~130 min
+step 240/2242  epoch 1  loss 0.1969  lr 9.84e-05  8,068 tok/s  elapsed 15.4 min  time left ~128 min
+step 260/2242  epoch 1  loss 0.0359  lr 9.81e-05  8,070 tok/s  elapsed 16.7 min  time left ~127 min
+step 280/2242  epoch 1  loss 0.0690  lr 9.77e-05  8,076 tok/s  elapsed 17.9 min  time left ~126 min
+step 300/2242  epoch 1  loss 0.2677  lr 9.72e-05  8,080 tok/s  elapsed 19.2 min  time left ~124 min
+step 320/2242  epoch 1  loss 0.0824  lr 9.67e-05  8,085 tok/s  elapsed 20.5 min  time left ~123 min
+step 340/2242  epoch 1  loss 0.2787  lr 9.62e-05  8,091 tok/s  elapsed 21.7 min  time left ~122 min
+step 360/2242  epoch 1  loss 0.1142  lr 9.56e-05  8,095 tok/s  elapsed 23.0 min  time left ~120 min
+step 380/2242  epoch 1  loss 0.2834  lr 9.50e-05  8,095 tok/s  elapsed 24.3 min  time left ~119 min
+step 400/2242  epoch 1  loss 0.2762  lr 9.43e-05  8,097 tok/s  elapsed 25.5 min  time left ~118 min
+step 420/2242  epoch 1  loss 0.2650  lr 9.36e-05  8,101 tok/s  elapsed 26.8 min  time left ~116 min
+step 440/2242  epoch 1  loss 0.0699  lr 9.29e-05  8,104 tok/s  elapsed 28.1 min  time left ~115 min
+step 460/2242  epoch 1  loss 0.0614  lr 9.22e-05  8,108 tok/s  elapsed 29.3 min  time left ~114 min
+step 480/2242  epoch 1  loss 0.2447  lr 9.14e-05  8,110 tok/s  elapsed 30.6 min  time left ~112 min
+step 500/2242  epoch 1  loss 0.1941  lr 9.05e-05  8,113 tok/s  elapsed 31.9 min  time left ~111 min
+step 520/2242  epoch 1  loss 0.2706  lr 8.97e-05  8,115 tok/s  elapsed 33.1 min  time left ~110 min
+step 540/2242  epoch 1  loss 0.1486  lr 8.88e-05  8,118 tok/s  elapsed 34.4 min  time left ~108 min
+step 560/2242  epoch 1  loss 0.0847  lr 8.78e-05  8,118 tok/s  elapsed 35.7 min  time left ~107 min
+step 580/2242  epoch 1  loss 0.1259  lr 8.69e-05  8,121 tok/s  elapsed 36.9 min  time left ~106 min
+step 600/2242  epoch 1  loss 0.2419  lr 8.59e-05  8,123 tok/s  elapsed 38.2 min  time left ~104 min
+step 620/2242  epoch 1  loss 0.1937  lr 8.49e-05  8,124 tok/s  elapsed 39.5 min  time left ~103 min
+step 640/2242  epoch 1  loss 0.0282  lr 8.38e-05  8,126 tok/s  elapsed 40.7 min  time left ~102 min
+step 660/2242  epoch 1  loss 0.2201  lr 8.28e-05  8,128 tok/s  elapsed 42.0 min  time left ~101 min
+step 680/2242  epoch 1  loss 0.3076  lr 8.16e-05  8,129 tok/s  elapsed 43.3 min  time left ~99 min
+step 700/2242  epoch 1  loss 0.0888  lr 8.05e-05  8,131 tok/s  elapsed 44.5 min  time left ~98 min
+step 720/2242  epoch 1  loss 0.0345  lr 7.94e-05  8,131 tok/s  elapsed 45.8 min  time left ~97 min
+step 740/2242  epoch 1  loss 0.0332  lr 7.82e-05  8,130 tok/s  elapsed 47.1 min  time left ~96 min
+step 760/2242  epoch 1  loss 0.2747  lr 7.70e-05  8,131 tok/s  elapsed 48.4 min  time left ~94 min
+step 780/2242  epoch 1  loss 0.1628  lr 7.57e-05  8,132 tok/s  elapsed 49.6 min  time left ~93 min
+step 800/2242  epoch 1  loss 0.2251  lr 7.45e-05  8,132 tok/s  elapsed 50.9 min  time left ~92 min
+step 820/2242  epoch 1  loss 0.1176  lr 7.32e-05  8,134 tok/s  elapsed 52.2 min  time left ~90 min
+step 840/2242  epoch 1  loss 0.0763  lr 7.19e-05  8,134 tok/s  elapsed 53.4 min  time left ~89 min
+step 860/2242  epoch 1  loss 0.2318  lr 7.06e-05  8,135 tok/s  elapsed 54.7 min  time left ~88 min
+step 880/2242  epoch 1  loss 0.0774  lr 6.93e-05  8,137 tok/s  elapsed 56.0 min  time left ~87 min
+step 900/2242  epoch 1  loss 0.0756  lr 6.80e-05  8,138 tok/s  elapsed 57.2 min  time left ~85 min
+step 920/2242  epoch 1  loss 0.0726  lr 6.66e-05  8,139 tok/s  elapsed 58.5 min  time left ~84 min
+step 940/2242  epoch 1  loss 0.0684  lr 6.52e-05  8,140 tok/s  elapsed 59.7 min  time left ~83 min
+step 960/2242  epoch 1  loss 0.1706  lr 6.39e-05  8,139 tok/s  elapsed 61.0 min  time left ~81 min
+step 980/2242  epoch 1  loss 0.1402  lr 6.25e-05  8,140 tok/s  elapsed 62.3 min  time left ~80 min
+step 1000/2242  epoch 1  loss 0.1132  lr 6.11e-05  8,140 tok/s  elapsed 63.6 min  time left ~79 min
+step 1020/2242  epoch 1  loss 0.0700  lr 5.97e-05  8,140 tok/s  elapsed 64.8 min  time left ~78 min
+step 1040/2242  epoch 1  loss 0.2854  lr 5.82e-05  8,141 tok/s  elapsed 66.1 min  time left ~76 min
+step 1060/2242  epoch 1  loss 0.0753  lr 5.68e-05  8,141 tok/s  elapsed 67.4 min  time left ~75 min
+step 1080/2242  epoch 1  loss 0.0633  lr 5.54e-05  8,142 tok/s  elapsed 68.6 min  time left ~74 min
+step 1100/2242  epoch 1  loss 0.0764  lr 5.39e-05  8,143 tok/s  elapsed 69.9 min  time left ~73 min
+step 1120/2242  epoch 1  loss 0.0780  lr 5.25e-05  8,144 tok/s  elapsed 71.2 min  time left ~71 min
+== epoch 1 done | held-out loss 0.1260
+/home/pmallikanti/venv-together/lib/python3.12/site-packages/peft/utils/save_and_load.py:438: UserWarning: Could not find a config file in meta-llama/Meta-Llama-3-8B-Instruct - will assume that the vocabulary was not modified.
+  warnings.warn(
+  saved adapter -> clinicalrx-adapter-ddx6-epoch1
+step 1140/2242  epoch 2  loss 0.0410  lr 5.10e-05  8,108 tok/s  elapsed 72.8 min  time left ~70 min
+step 1160/2242  epoch 2  loss 0.1339  lr 4.96e-05  8,110 tok/s  elapsed 74.0 min  time left ~69 min
+step 1180/2242  epoch 2  loss 0.0193  lr 4.82e-05  8,112 tok/s  elapsed 75.3 min  time left ~68 min
+step 1200/2242  epoch 2  loss 0.0684  lr 4.67e-05  8,113 tok/s  elapsed 76.6 min  time left ~66 min
+step 1220/2242  epoch 2  loss 0.0221  lr 4.53e-05  8,114 tok/s  elapsed 77.8 min  time left ~65 min
+step 1240/2242  epoch 2  loss 0.2185  lr 4.38e-05  8,114 tok/s  elapsed 79.1 min  time left ~64 min
+step 1260/2242  epoch 2  loss 0.1923  lr 4.24e-05  8,115 tok/s  elapsed 80.3 min  time left ~63 min
+step 1280/2242  epoch 2  loss 0.1706  lr 4.10e-05  8,117 tok/s  elapsed 81.6 min  time left ~61 min
+step 1300/2242  epoch 2  loss 0.0593  lr 3.96e-05  8,118 tok/s  elapsed 82.9 min  time left ~60 min
+step 1320/2242  epoch 2  loss 0.1076  lr 3.82e-05  8,119 tok/s  elapsed 84.1 min  time left ~59 min
+step 1340/2242  epoch 2  loss 0.1705  lr 3.68e-05  8,121 tok/s  elapsed 85.4 min  time left ~57 min
+step 1360/2242  epoch 2  loss 0.2213  lr 3.54e-05  8,122 tok/s  elapsed 86.7 min  time left ~56 min
+step 1380/2242  epoch 2  loss 0.0656  lr 3.40e-05  8,123 tok/s  elapsed 87.9 min  time left ~55 min
+step 1400/2242  epoch 2  loss 0.0686  lr 3.26e-05  8,124 tok/s  elapsed 89.2 min  time left ~54 min
+step 1420/2242  epoch 2  loss 0.1757  lr 3.13e-05  8,126 tok/s  elapsed 90.4 min  time left ~52 min
+step 1440/2242  epoch 2  loss 0.0261  lr 3.00e-05  8,126 tok/s  elapsed 91.7 min  time left ~51 min
+step 1460/2242  epoch 2  loss 0.0299  lr 2.86e-05  8,128 tok/s  elapsed 93.0 min  time left ~50 min
+step 1480/2242  epoch 2  loss 0.2545  lr 2.73e-05  8,128 tok/s  elapsed 94.2 min  time left ~49 min
+step 1500/2242  epoch 2  loss 0.2181  lr 2.61e-05  8,129 tok/s  elapsed 95.5 min  time left ~47 min
+step 1520/2242  epoch 2  loss 0.0839  lr 2.48e-05  8,130 tok/s  elapsed 96.7 min  time left ~46 min
+step 1540/2242  epoch 2  loss 0.2382  lr 2.36e-05  8,132 tok/s  elapsed 98.0 min  time left ~45 min
+step 1560/2242  epoch 2  loss 0.0154  lr 2.24e-05  8,133 tok/s  elapsed 99.3 min  time left ~43 min
+step 1580/2242  epoch 2  loss 0.1558  lr 2.12e-05  8,134 tok/s  elapsed 100.5 min  time left ~42 min
+step 1600/2242  epoch 2  loss 0.0489  lr 2.00e-05  8,134 tok/s  elapsed 101.8 min  time left ~41 min
+step 1620/2242  epoch 2  loss 0.0741  lr 1.89e-05  8,135 tok/s  elapsed 103.0 min  time left ~40 min
+step 1640/2242  epoch 2  loss 0.0447  lr 1.77e-05  8,136 tok/s  elapsed 104.3 min  time left ~38 min
+step 1660/2242  epoch 2  loss 0.1008  lr 1.67e-05  8,137 tok/s  elapsed 105.6 min  time left ~37 min
+step 1680/2242  epoch 2  loss 0.0597  lr 1.56e-05  8,138 tok/s  elapsed 106.8 min  time left ~36 min
+step 1700/2242  epoch 2  loss 0.1836  lr 1.46e-05  8,139 tok/s  elapsed 108.1 min  time left ~34 min
+step 1720/2242  epoch 2  loss 0.0736  lr 1.36e-05  8,139 tok/s  elapsed 109.3 min  time left ~33 min
+step 1740/2242  epoch 2  loss 0.2088  lr 1.26e-05  8,140 tok/s  elapsed 110.6 min  time left ~32 min
+step 1760/2242  epoch 2  loss 0.1976  lr 1.16e-05  8,140 tok/s  elapsed 111.9 min  time left ~31 min
+step 1780/2242  epoch 2  loss 0.1313  lr 1.07e-05  8,141 tok/s  elapsed 113.1 min  time left ~29 min
+step 1800/2242  epoch 2  loss 0.2826  lr 9.85e-06  8,141 tok/s  elapsed 114.4 min  time left ~28 min
+step 1820/2242  epoch 2  loss 0.0225  lr 9.00e-06  8,141 tok/s  elapsed 115.7 min  time left ~27 min
+step 1840/2242  epoch 2  loss 0.1495  lr 8.19e-06  8,142 tok/s  elapsed 116.9 min  time left ~26 min
+step 1860/2242  epoch 2  loss 0.1800  lr 7.42e-06  8,143 tok/s  elapsed 118.2 min  time left ~24 min
+step 1880/2242  epoch 2  loss 0.2259  lr 6.68e-06  8,144 tok/s  elapsed 119.4 min  time left ~23 min
+step 1900/2242  epoch 2  loss 0.0761  lr 5.98e-06  8,144 tok/s  elapsed 120.7 min  time left ~22 min
+step 1920/2242  epoch 2  loss 0.1878  lr 5.31e-06  8,145 tok/s  elapsed 122.0 min  time left ~20 min
+step 1940/2242  epoch 2  loss 0.0778  lr 4.68e-06  8,146 tok/s  elapsed 123.2 min  time left ~19 min
+step 1960/2242  epoch 2  loss 0.0255  lr 4.09e-06  8,146 tok/s  elapsed 124.5 min  time left ~18 min
+step 1980/2242  epoch 2  loss 0.2138  lr 3.54e-06  8,147 tok/s  elapsed 125.7 min  time left ~17 min
+step 2000/2242  epoch 2  loss 0.0534  lr 3.02e-06  8,148 tok/s  elapsed 127.0 min  time left ~15 min
+step 2020/2242  epoch 2  loss 0.0412  lr 2.55e-06  8,148 tok/s  elapsed 128.3 min  time left ~14 min
+step 2040/2242  epoch 2  loss 0.1437  lr 2.11e-06  8,148 tok/s  elapsed 129.5 min  time left ~13 min
+step 2060/2242  epoch 2  loss 0.0545  lr 1.72e-06  8,149 tok/s  elapsed 130.8 min  time left ~12 min
+step 2080/2242  epoch 2  loss 0.0671  lr 1.36e-06  8,149 tok/s  elapsed 132.1 min  time left ~10 min
+step 2100/2242  epoch 2  loss 0.0080  lr 1.05e-06  8,150 tok/s  elapsed 133.3 min  time left ~9 min
+step 2120/2242  epoch 2  loss 0.2076  lr 7.74e-07  8,150 tok/s  elapsed 134.6 min  time left ~8 min
+step 2140/2242  epoch 2  loss 0.1815  lr 5.42e-07  8,151 tok/s  elapsed 135.8 min  time left ~6 min
+step 2160/2242  epoch 2  loss 0.0723  lr 3.50e-07  8,151 tok/s  elapsed 137.1 min  time left ~5 min
+step 2180/2242  epoch 2  loss 0.0636  lr 2.00e-07  8,152 tok/s  elapsed 138.4 min  time left ~4 min
+step 2200/2242  epoch 2  loss 0.1217  lr 9.20e-08  8,152 tok/s  elapsed 139.6 min  time left ~3 min
+step 2220/2242  epoch 2  loss 0.1859  lr 2.52e-08  8,152 tok/s  elapsed 140.9 min  time left ~1 min
+step 2240/2242  epoch 2  loss 0.0686  lr 2.09e-10  8,153 tok/s  elapsed 142.2 min  time left ~0 min
+== epoch 2 done | held-out loss 0.1168
+  saved adapter -> clinicalrx-adapter-ddx6-epoch2
+== epoch 3 done | held-out loss 0.1168
+  saved adapter -> clinicalrx-adapter-ddx6-epoch3
+  saved adapter -> clinicalrx-adapter-ddx6
+TRAINING DONE

@@ -1,0 +1,104 @@
+{
+  "started": "2026-12-22T17:36:05",
+  "finished": "2026-12-22T17:37:52",
+  "cases": 414,
+  "settings": {
+    "temperature": 0,
+    "max_tokens": 900,
+    "server": "127.0.0.1:8012",
+    "models": {
+      "Base": "meta-llama/Meta-Llama-3-8B-Instruct",
+      "Prompt-only": "meta-llama/Meta-Llama-3-8B-Instruct",
+      "Fine-tuned": "clinical-rx-ddx6"
+    }
+  },
+  "note": "Checks are copied from compare3.py. names_medications is compare3.py's fourth check, kept as an extra. A failed request counts as failing every check; errors are listed in outputs.jsonl.",
+  "adapter_sha256": "deaa1808eefac22d229e131ca3c4d541c9eb70c30e34dec34d2bf2bf432e498a",
+  "results_all_414": {
+    "Base": {
+      "n": 414,
+      "all_8_sections": 0,
+      "same_condition_as_reference": 71,
+      "asked_another_question_instead": 318,
+      "names_medications": 0,
+      "cut_at_900_tokens": 0,
+      "errors": 0
+    },
+    "Prompt-only": {
+      "n": 414,
+      "all_8_sections": 66,
+      "same_condition_as_reference": 21,
+      "asked_another_question_instead": 200,
+      "names_medications": 62,
+      "cut_at_900_tokens": 0,
+      "errors": 0
+    },
+    "Fine-tuned": {
+      "n": 414,
+      "all_8_sections": 414,
+      "same_condition_as_reference": 270,
+      "asked_another_question_instead": 0,
+      "names_medications": 414,
+      "cut_at_900_tokens": 0,
+      "errors": 0
+    }
+  },
+  "results_compare3_filter_interview": {
+    "Base": {
+      "n": 348,
+      "all_8_sections": 0,
+      "same_condition_as_reference": 60,
+      "asked_another_question_instead": 318,
+      "names_medications": 0,
+      "cut_at_900_tokens": 0,
+      "errors": 0
+    },
+    "Prompt-only": {
+      "n": 348,
+      "all_8_sections": 0,
+      "same_condition_as_reference": 8,
+      "asked_another_question_instead": 200,
+      "names_medications": 0,
+      "cut_at_900_tokens": 0,
+      "errors": 0
+    },
+    "Fine-tuned": {
+      "n": 348,
+      "all_8_sections": 348,
+      "same_condition_as_reference": 206,
+      "asked_another_question_instead": 0,
+      "names_medications": 348,
+      "cut_at_900_tokens": 0,
+      "errors": 0
+    }
+  },
+  "results_report_step": {
+    "Base": {
+      "n": 66,
+      "all_8_sections": 0,
+      "same_condition_as_reference": 11,
+      "asked_another_question_instead": 0,
+      "names_medications": 0,
+      "cut_at_900_tokens": 0,
+      "errors": 0
+    },
+    "Prompt-only": {
+      "n": 66,
+      "all_8_sections": 66,
+      "same_condition_as_reference": 13,
+      "asked_another_question_instead": 0,
+      "names_medications": 62,
+      "cut_at_900_tokens": 0,
+      "errors": 0
+    },
+    "Fine-tuned": {
+      "n": 66,
+      "all_8_sections": 66,
+      "same_condition_as_reference": 64,
+      "asked_another_question_instead": 0,
+      "names_medications": 66,
+      "cut_at_900_tokens": 0,
+      "errors": 0
+    }
+  }
+}

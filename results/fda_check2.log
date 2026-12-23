@@ -1,0 +1,16 @@
+FDA index: 86,342 labels, 22,079 drug names (export 2026-12-11)
+Conditions with a medication line: 8,260
+
+================ FDA CHECK ================
+Conditions checked:                          8,260
+  no medicine advised:                       89
+  medicine class only (no drug name):        69
+  named at least one FDA-labelled drug:      8,102
+    ...and a label lists the condition:      1,224
+Drug names written:                          39,421
+  found in FDA labels:                       36,274
+  example names not found in FDA:           3,147
+    medicine types (e.g. "corticosteroids"):  1,384
+    not a drug (therapy, symptom words):     570
+    other names (brands, rare, misspelled):  1,193
+Saved: fda_check_summary.json, fda_check_conditions.csv

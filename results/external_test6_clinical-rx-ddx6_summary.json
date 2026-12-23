@@ -1,0 +1,15 @@
+{
+  "cases": 175,
+  "exact condition": 88,
+  "close condition": 10,
+  "different condition": 77,
+  "no report": 0,
+  "exact or close": 98,
+  "model condition within DDXPlus differential (or exact/close)": 122,
+  "reports written during the interview": 148,
+  "reports after the app report step": 27,
+  "complete reports": 174,
+  "reports naming medications": 175,
+  "average questions asked": 4.8,
+  "DDXPlus conditions also found in training data": "49 of 49"
+}

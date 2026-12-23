@@ -1,0 +1,1188 @@
+{
+ "ev|E_107": {
+  "symptom": "stroke",
+  "question": "has the patient had a stroke?"
+ },
+ "ev|E_10": {
+  "symptom": "medication",
+  "question": "has the patient been taking anti-inflammatory drugs?"
+ },
+ "ev|E_106": {
+  "symptom": "heart failure",
+  "question": "has the patient had heart failure?"
+ },
+ "ev|E_100": {
+  "symptom": "hormones",
+  "question": "has the patient been taking hormones?"
+ },
+ "ev|E_118": {
+  "symptom": "pneumonia",
+  "question": "has the patient ever had pneumonia?"
+ },
+ "ev|E_123": {
+  "symptom": "COPD",
+  "question": "has the patient had a copd?"
+ },
+ "ev|E_109": {
+  "symptom": "DVT",
+  "question": "has the patient ever had a dvt?"
+ },
+ "ev|E_0": {
+  "symptom": "viral infection",
+  "question": "has the patient recently had a viral infection?"
+ },
+ "ev|E_127": {
+  "symptom": "excessive tearing",
+  "question": "has the patient been experiencing excessive tearing?"
+ },
+ "ev|E_108": {
+  "symptom": "poor circulation",
+  "question": "has the patient had issues with circulation?"
+ },
+ "ev|E_113": {
+  "symptom": "chronic kidney failure",
+  "question": "has the patient had chronic kidney failure?"
+ },
+ "ev|E_120": {
+  "symptom": "nasal polyps",
+  "question": "has the patient had nasal polyps?"
+ },
+ "ev|E_12": {
+  "symptom": "food allergy",
+  "question": "has the patient had a known severe food allergy?"
+ },
+ "ev|E_102": {
+  "symptom": "high blood pressure",
+  "question": "has the patient been experiencing high blood pressure?"
+ },
+ "ev|E_103": {
+  "symptom": "loss of sense of smell",
+  "question": "has the patient lost their sense of smell?"
+ },
+ "ev|E_116": {
+  "symptom": "cold",
+  "question": "has the patient had a cold in the last 2 weeks?"
+ },
+ "ev|E_119": {
+  "symptom": "chronic sinusitis",
+  "question": "has the patient been diagnosed with chronic sinusitis?"
+ },
+ "ev|E_1": {
+  "symptom": "ear infection",
+  "question": "has the patient been treated with an oral antibiotic for an ear infection?"
+ },
+ "ev|E_121": {
+  "symptom": "deviated nasal septum",
+  "question": "has the patient a deviated nasal septum?"
+ },
+ "ev|E_126": {
+  "symptom": "liver cirrhosis",
+  "question": "has the patient been diagnosed with liver cirrhosis?"
+ },
+ "ev|E_105": {
+  "symptom": "chest pain",
+  "question": "has the patient had a heart attack or does the patient have angina?"
+ },
+ "ev|E_101": {
+  "symptom": "asthma attack",
+  "question": "has the patient been hospitalized for an asthma attack in the past year?"
+ },
+ "ev|E_125": {
+  "symptom": "gastroesophageal reflux",
+  "question": "has the patient been diagnosed with gastroesophageal reflux?"
+ },
+ "ev|E_114": {
+  "symptom": "mood instability",
+  "question": "has the patient been more irritable or had a very unstable mood recently?"
+ },
+ "ev|E_11": {
+  "symptom": "breastfeeding",
+  "question": "has the patient breastfed one of their children for more than 9 months?"
+ },
+ "ev|E_124": {
+  "symptom": "asthma",
+  "question": "has the patient had asthma or used a bronchodilator in the past?"
+ },
+ "ev|E_104": {
+  "symptom": "high blood pressure",
+  "question": "has the patient had high blood pressure or is the patient taking medication for it?"
+ },
+ "ev|E_115": {
+  "symptom": "multiple sexual partners",
+  "question": "has the patient had unprotected sex with more than one partner in the last 6 months?"
+ },
+ "ev|E_128": {
+  "symptom": "shortness of breath",
+  "question": "has the patient ever felt like they were suffocating for a very short time?"
+ },
+ "ev|E_112": {
+  "symptom": "wheezing",
+  "question": "has the patient wheezed while inhaling or is their breathing noisy after coughing spells?"
+ },
+ "ev|E_111": {
+  "symptom": "feeling of impending doom",
+  "question": "has the patient felt like they were going to die or been afraid they were about to die?"
+ },
+ "ev|E_110": {
+  "symptom": "immobility",
+  "question": "has the patient been unable to move or get up for more than 3 consecutive days within the last 4 weeks?"
+ },
+ "ev|E_132": {
+  "symptom": "rash",
+  "question": "has the rash been swollen?"
+ },
+ "ev|E_131": {
+  "symptom": "lesions",
+  "question": "has the patient's lesions peeled off?"
+ },
+ "ev|E_130": {
+  "symptom": "rash",
+  "question": "has the patient's rash turned any color?"
+ },
+ "ev|E_136": {
+  "symptom": "itching",
+  "question": "has the patient been experiencing itching?"
+ },
+ "ev|E_133": {
+  "symptom": "pain",
+  "question": "has the patient experienced pain in a specific area?"
+ },
+ "ev|E_139": {
+  "symptom": "heart defect",
+  "question": "has the patient had a known heart defect?"
+ },
+ "ev|E_135": {
+  "symptom": "lesion",
+  "question": "has the lesion grown larger than 1cm?"
+ },
+ "ev|E_134": {
+  "symptom": "rash",
+  "question": "has the patient reported any pain associated with the rash?"
+ },
+ "ev|E_142": {
+  "symptom": "asthma",
+  "question": "has the patient's mother had asthma?"
+ },
+ "ev|E_140": {
+  "symptom": "black stools",
+  "question": "has the patient had stools that were black like coal?"
+ },
+ "ev|E_144": {
+  "symptom": "muscle pain",
+  "question": "has the patient had widespread muscle pain?"
+ },
+ "ev|E_145": {
+  "symptom": "heavy menstrual bleeding",
+  "question": "has the patient had heavy menstrual bleeding?"
+ },
+ "ev|E_137": {
+  "symptom": "lymph node removal",
+  "question": "has the patient had surgery to remove lymph nodes?"
+ },
+ "ev|E_138": {
+  "symptom": "fibromyalgia",
+  "question": "has the patient been diagnosed with fibromyalgia?"
+ },
+ "ev|E_14": {
+  "symptom": "chest pain",
+  "question": "has the patient had chest pain even when they're not doing anything?"
+ },
+ "ev|E_129": {
+  "symptom": "skin lesions",
+  "question": "has the patient had any skin lesions or redness that they think are related to their condition?"
+ },
+ "ev|E_141": {
+  "symptom": "menarche",
+  "question": "has the patient had menarche before the age of 12?"
+ },
+ "ev|E_143": {
+  "symptom": "exercise",
+  "question": "has the patient been exercising regularly, 4 times a week or more?"
+ },
+ "ev|E_152": {
+  "symptom": "swelling",
+  "question": "has the patient experienced swelling anywhere on their body?"
+ },
+ "ev|E_146": {
+  "symptom": "medication",
+  "question": "has the patient started taking any new oral anticoagulants?"
+ },
+ "ev|E_153": {
+  "symptom": "osteoporosis",
+  "question": "has the patient been treated for osteoporosis?"
+ },
+ "ev|E_151": {
+  "symptom": "swelling",
+  "question": "has the patient had swelling in one or more areas of their body?"
+ },
+ "ev|E_150": {
+  "symptom": "constipation",
+  "question": "has the patient been able to pass stools or gas since their symptoms increased?"
+ },
+ "ev|E_148": {
+  "symptom": "nausea",
+  "question": "has the patient been feeling nauseous or like they're going to vomit?"
+ },
+ "ev|E_154": {
+  "symptom": "pallor",
+  "question": "has the patient's skin been much paler than usual?"
+ },
+ "ev|E_155": {
+  "symptom": "palpitations",
+  "question": "has the patient experienced any unusual heart rhythms or palpitations?"
+ },
+ "ev|E_13": {
+  "symptom": "shortness of breath",
+  "question": "has the patient's shortness of breath gotten worse over the last 2 weeks and does it take less effort to trigger it?"
+ },
+ "ev|E_156": {
+  "symptom": "facial weakness",
+  "question": "has the patient had facial weakness or paralysis on one side?"
+ },
+ "ev|E_147": {
+  "symptom": "nausea, agitation, intoxication, aggressive behavior",
+  "question": "has the patient been treated in hospital recently and received iv or im medication?"
+ },
+ "ev|E_159": {
+  "symptom": "loss of consciousness",
+  "question": "has the patient lost consciousness?"
+ },
+ "ev|E_15": {
+  "symptom": "antipsychotic medication",
+  "question": "has the patient started or taken any antipsychotic medication within the last 7 days?"
+ },
+ "ev|E_16": {
+  "symptom": "anxiety",
+  "question": "has the patient been feeling anxious?"
+ },
+ "ev|E_161": {
+  "symptom": "loss of appetite",
+  "question": "has the patient had a loss of appetite?"
+ },
+ "ev|E_164": {
+  "symptom": "irregular heartbeat",
+  "question": "has the patient experienced an irregular heartbeat?"
+ },
+ "ev|E_163": {
+  "symptom": "vaginal discharge",
+  "question": "has the patient had any vaginal discharge?"
+ },
+ "ev|E_158": {
+  "symptom": "endocrine disease or hormone dysfunction",
+  "question": "has the patient been diagnosed with endocrine disease or a hormone dysfunction?"
+ },
+ "ev|E_166": {
+  "symptom": "post-cough vomiting",
+  "question": "has the patient vomited after coughing?"
+ },
+ "ev|E_17": {
+  "symptom": "ethnicity",
+  "question": "has the patient identified as being of asian descent?"
+ },
+ "ev|E_160": {
+  "symptom": "premature birth complication",
+  "question": "has the patient been born prematurely or had any complications at birth?"
+ },
+ "ev|E_167": {
+  "symptom": "pregnancy",
+  "question": "has the patient been pregnant or is she currently pregnant?"
+ },
+ "ev|E_173": {
+  "symptom": "heartburn",
+  "question": "has the patient experienced heartburn?"
+ },
+ "ev|E_168": {
+  "symptom": "dysarthria",
+  "question": "has the patient had trouble keeping their tongue in their mouth?"
+ },
+ "ev|E_170": {
+  "symptom": "itching in the eyes",
+  "question": "has the patient had itching in one or both eyes?"
+ },
+ "ev|E_165": {
+  "symptom": "pneumothorax",
+  "question": "has any of your family members ever had a pneumothorax?"
+ },
+ "ev|E_162": {
+  "symptom": "involuntary weight loss",
+  "question": "has the patient had an involuntary weight loss over the last 3 months?"
+ },
+ "ev|E_174": {
+  "symptom": "weight loss",
+  "question": "has the patient been unintentionally losing weight or lost their appetite?"
+ },
+ "ev|E_171": {
+  "symptom": "dissociation",
+  "question": "has the patient reported feeling detached from their body or surroundings?"
+ },
+ "ev|E_172": {
+  "symptom": "ptosis",
+  "question": "has the patient had trouble opening or raising one or both eyelids?"
+ },
+ "ev|E_169": {
+  "symptom": "itchy nose or throat",
+  "question": "has the patient experienced itchiness in their nose or the back of their throat?"
+ },
+ "ev|E_157": {
+  "symptom": "numbness, loss of sensation or tingling",
+  "question": "has the patient recently had numbness, loss of sensation or tingling in both arms and legs and around their mouth?"
+ },
+ "ev|E_18": {
+  "symptom": "cystic fibrosis",
+  "question": "has the patient been diagnosed with cystic fibrosis?"
+ },
+ "ev|E_178": {
+  "symptom": "unusual bleeding or bruising",
+  "question": "has the patient noticed any unusual bleeding or bruising?"
+ },
+ "ev|E_177": {
+  "symptom": "numbness",
+  "question": "has the patient ever had numbness or tingling anywhere on their body?"
+ },
+ "ev|E_176": {
+  "symptom": "weakness/paralysis",
+  "question": "has the patient had any weakness or paralysis in their limbs or face?"
+ },
+ "ev|E_185": {
+  "symptom": "head trauma",
+  "question": "has the patient ever had a head trauma?"
+ },
+ "ev|E_182": {
+  "symptom": "nasal discharge",
+  "question": "has the patient had greenish or yellowish nasal discharge?"
+ },
+ "ev|E_180": {
+  "symptom": "diplopia",
+  "question": "has the patient had trouble controlling the direction of their eyes?"
+ },
+ "ev|E_179": {
+  "symptom": "blood in stool",
+  "question": "has the patient noticed light red blood or blood clots in their stool?"
+ },
+ "ev|E_183": {
+  "symptom": "rural living",
+  "question": "has the patient lived in a rural area?"
+ },
+ "ev|E_149": {
+  "symptom": "take a calcium channel blockers (medication)",
+  "question": "has the patient noticed this: do you take a calcium channel blockers (medication)?"
+ },
+ "ev|E_181": {
+  "symptom": "nasal congestion or runny nose",
+  "question": "has the patient had nasal congestion or a runny nose?"
+ },
+ "ev|E_184": {
+  "symptom": "medication",
+  "question": "has the patient been taking any medication that dilates their blood vessels?"
+ },
+ "ev|E_186": {
+  "symptom": "obstructive sleep apnea",
+  "question": "has the patient ever been diagnosed with obstructive sleep apnea"
+ },
+ "ev|E_191": {
+  "symptom": "smoking history",
+  "question": "has the patient been a former smoker?"
+ },
+ "ev|E_188": {
+  "symptom": "pale stools and dark urine",
+  "question": "has the patient had pale stools and dark urine?"
+ },
+ "ev|E_19": {
+  "symptom": "hyperthyroidism",
+  "question": "has the patient been diagnosed with hyperthyroidism?"
+ },
+ "ev|E_199": {
+  "symptom": "occupation",
+  "question": "has the patient worked in construction?"
+ },
+ "ev|E_190": {
+  "symptom": "excessive salivation",
+  "question": "has the patient noticed they're producing more saliva than usual?"
+ },
+ "ev|E_198": {
+  "symptom": "agricultural exposure",
+  "question": "has the patient worked in agriculture?"
+ },
+ "ev|E_201": {
+  "symptom": "cough",
+  "question": "has the patient had a cough?"
+ },
+ "ev|E_196": {
+  "symptom": "surgery",
+  "question": "has the patient had surgery within the last month?"
+ },
+ "ev|E_187": {
+  "symptom": "reaction",
+  "question": "has the patient eaten dark-fleshed fish such as tuna or swiss cheese before the reaction occurred?"
+ },
+ "ev|E_2": {
+  "symptom": "HIV infection",
+  "question": "has the patient been diagnosed with hiv?"
+ },
+ "ev|E_189": {
+  "symptom": "HIV exposure",
+  "question": "has the patient had sexual intercourse with an hiv-positive partner in the past 12 months?"
+ },
+ "ev|E_194": {
+  "symptom": "high-pitched sound when breathing in",
+  "question": "has the patient noticed a high-pitched sound when breathing in?"
+ },
+ "ev|E_200": {
+  "symptom": "mining sector",
+  "question": "has the patient worked in the mining sector?"
+ },
+ "ev|E_192": {
+  "symptom": "neck soreness",
+  "question": "has the patient been experiencing neck soreness that's affecting their ability to turn their head to one side?"
+ },
+ "ev|E_197": {
+  "symptom": "protein retention",
+  "question": "has the patient had a known kidney problem resulting in an inability to retain proteins?"
+ },
+ "ev|E_208": {
+  "symptom": "underweight",
+  "question": "has the patient been underweight?"
+ },
+ "ev|E_193": {
+  "symptom": "muscle spasms",
+  "question": "has the patient had annoying muscle spasms in their face, neck or any other part of their body?"
+ },
+ "ev|E_202": {
+  "symptom": "whooping cough",
+  "question": "has the patient had a whooping cough?"
+ },
+ "ev|E_20": {
+  "symptom": "Rheumatoid Arthritis",
+  "question": "has the patient been diagnosed with rheumatoid arthritis?"
+ },
+ "ev|E_207": {
+  "symptom": "urban residence",
+  "question": "has the patient lived in a big city?"
+ },
+ "ev|E_209": {
+  "symptom": "vaccinations",
+  "question": "has the patient had all necessary vaccinations?"
+ },
+ "ev|E_203": {
+  "symptom": "coughing fits",
+  "question": "has the patient had intense coughing fits?"
+ },
+ "ev|E_210": {
+  "symptom": "hematemesis",
+  "question": "has the patient had hematemesis?"
+ },
+ "ev|E_204": {
+  "symptom": "travel",
+  "question": "has the patient traveled out of the country in the last 4 weeks?"
+ },
+ "ev|E_21": {
+  "symptom": "pneumothorax",
+  "question": "has the patient ever had a spontaneous pneumothorax?"
+ },
+ "ev|E_206": {
+  "symptom": "mouth ulcers or sores",
+  "question": "has the patient had painful mouth ulcers or sores?"
+ },
+ "ev|E_212": {
+  "symptom": "hoarseness",
+  "question": "has the patient noticed any changes in their voice tone?"
+ },
+ "ev|E_205": {
+  "symptom": "jaw pain",
+  "question": "has the patient had difficulty or an inability to open their mouth or jaw pain when opening it?"
+ },
+ "ev|E_211": {
+  "symptom": "nausea",
+  "question": "has the patient vomited several times or made several efforts to vomit?"
+ },
+ "ev|E_216": {
+  "symptom": "pain",
+  "question": "has the patient's pain increased with movement?"
+ },
+ "ev|E_218": {
+  "symptom": "exertional symptoms",
+  "question": "has the patient had exertional symptoms?"
+ },
+ "ev|E_214": {
+  "symptom": "wheezing",
+  "question": "has the patient noticed a wheezing sound when they exhale?"
+ },
+ "ev|E_215": {
+  "symptom": "postprandial symptom worsening",
+  "question": "has the patient had symptoms that get worse after eating?"
+ },
+ "ev|E_219": {
+  "symptom": "symptoms",
+  "question": "has the patient's symptoms been more noticeable at night?"
+ },
+ "ev|E_213": {
+  "symptom": "medication use",
+  "question": "has the patient recently taken decongestants or other substances that may have stimulant effects?"
+ },
+ "ev|E_220": {
+  "symptom": "chest pain",
+  "question": "has the patient experienced chest pain when taking deep breaths?"
+ },
+ "ev|E_223": {
+  "symptom": "family history",
+  "question": "has the patient had a family history of pancreatic cancer?"
+ },
+ "ev|E_217": {
+  "symptom": "postural symptoms",
+  "question": "has the patient's symptoms worsened when lying down and improved when sitting up?"
+ },
+ "ev|E_22": {
+  "symptom": "heart valve issue",
+  "question": "has the patient had a known issue with one of their heart valves?"
+ },
+ "ev|E_222": {
+  "symptom": "secondhand cigarette smoke exposure",
+  "question": "has the patient been exposed to secondhand cigarette smoke daily?"
+ },
+ "ev|E_226": {
+  "symptom": "allergies",
+  "question": "has the patient had a history of developing allergies?"
+ },
+ "ev|E_225": {
+  "symptom": "family history of cardiovascular disease",
+  "question": "has the patient had a family history of cardiovascular disease?"
+ },
+ "ev|E_227": {
+  "symptom": "immunosuppression",
+  "question": "has the patient been immunosuppressed?"
+ },
+ "ev|E_23": {
+  "symptom": "sleep apnea",
+  "question": "has the patient ever temporarily stopped breathing while asleep?"
+ },
+ "ev|E_195": {
+  "symptom": "live in the suburbs",
+  "question": "has the patient noticed this: do you live in the suburbs?"
+ },
+ "ev|E_24": {
+  "symptom": "anemia",
+  "question": "has the patient ever had a diagnosis of anemia?"
+ },
+ "ev|E_221": {
+  "symptom": "pain",
+  "question": "does the patient's pain get worse when they cough, lift something heavy, or have a bowel movement?"
+ },
+ "ev|E_25": {
+  "symptom": "cluster headaches",
+  "question": "has any of your family members been diagnosed with cluster headaches?"
+ },
+ "ev|E_27": {
+  "symptom": "sexually transmitted infection",
+  "question": "has the patient ever had a sexually transmitted infection?"
+ },
+ "ev|E_29": {
+  "symptom": "family psychiatric illness",
+  "question": "has the patient's immediate family had a psychiatric illness?"
+ },
+ "ev|E_26": {
+  "symptom": "family history of anemia",
+  "question": "has the patient had any family members diagnosed with anemia?"
+ },
+ "ev|E_3": {
+  "symptom": "pericarditis",
+  "question": "has the patient ever had a pericarditis?"
+ },
+ "ev|E_32": {
+  "symptom": "loss of appetite",
+  "question": "has the patient had a decrease in appetite?"
+ },
+ "ev|E_33": {
+  "symptom": "pain",
+  "question": "has the patient's pain improved when they lean forward?"
+ },
+ "ev|E_34": {
+  "symptom": "cancer",
+  "question": "has the patient had a diagnosis of cancer?"
+ },
+ "ev|E_31": {
+  "symptom": "COPD",
+  "question": "has the patient been diagnosed with severe copd?"
+ },
+ "ev|E_30": {
+  "symptom": "abdominal bloating",
+  "question": "has the patient experienced bloating or swelling in their abdomen?"
+ },
+ "ev|E_35": {
+  "symptom": "caffeine intake",
+  "question": "has the patient been regularly drinking coffee or tea?"
+ },
+ "ev|E_38": {
+  "symptom": "jaw pain",
+  "question": "has the patient had jaw pain?"
+ },
+ "ev|E_37": {
+  "symptom": "metastatic cancer",
+  "question": "has the patient been diagnosed with metastatic cancer?"
+ },
+ "ev|E_28": {
+  "symptom": "family history of myasthenia gravis",
+  "question": "has the patient's family had anyone diagnosed with myasthenia gravis?"
+ },
+ "ev|E_39": {
+  "symptom": "confusion",
+  "question": "has the patient felt confused or disorientated lately?"
+ },
+ "ev|E_4": {
+  "symptom": "croup",
+  "question": "has the patient or any family member ever had croup?"
+ },
+ "ev|E_224": {
+  "symptom": "family history of lung cancer",
+  "question": "has the patient had family members with lung cancer?"
+ },
+ "ev|E_43": {
+  "symptom": "seizure",
+  "question": "has the patient had a seizure or absence episode?"
+ },
+ "ev|E_44": {
+  "symptom": "corticosteroids",
+  "question": "has the patient been taking corticosteroids?"
+ },
+ "ev|E_54": {
+  "symptom": "pain",
+  "question": "has the patient experienced pain?"
+ },
+ "ev|E_50": {
+  "symptom": "excessive sweating",
+  "question": "has the patient had excessive sweating?"
+ },
+ "ev|E_40": {
+  "symptom": "pertussis exposure",
+  "question": "has the patient been in contact with someone who has had pertussis?"
+ },
+ "ev|E_45": {
+  "symptom": "coughing up blood",
+  "question": "has the patient been coughing up blood?"
+ },
+ "ev|E_53": {
+  "symptom": "pain",
+  "question": "has the patient experienced any pain?"
+ },
+ "ev|E_49": {
+  "symptom": "daycare",
+  "question": "has the patient attended or worked in a daycare?"
+ },
+ "ev|E_55": {
+  "symptom": "pain",
+  "question": "has the patient experienced any pain?"
+ },
+ "ev|E_42": {
+  "symptom": "allergic reaction",
+  "question": "has the patient been in contact with or eaten something they're allergic to?"
+ },
+ "ev|E_5": {
+  "symptom": "fluid in the lungs",
+  "question": "has the patient ever had fluid in their lungs?"
+ },
+ "ev|E_52": {
+  "symptom": "double vision",
+  "question": "has the patient been experiencing double vision?"
+ },
+ "ev|E_48": {
+  "symptom": "crowding",
+  "question": "has the patient been living with 4 or more people?"
+ },
+ "ev|E_56": {
+  "symptom": "pain",
+  "question": "has the patient been experiencing any pain?"
+ },
+ "ev|E_41": {
+  "symptom": "exposure to similar symptoms",
+  "question": "has the patient been in contact with someone with similar symptoms in the past 2 weeks?"
+ },
+ "ev|E_51": {
+  "symptom": "diarrhea",
+  "question": "has the patient had diarrhea or an increase in stool frequency?"
+ },
+ "ev|E_46": {
+  "symptom": "asthma attacks",
+  "question": "has the patient had 2 or more asthma attacks in the past year?"
+ },
+ "ev|E_59": {
+  "symptom": "pain",
+  "question": "has the pain appeared suddenly or gradually?"
+ },
+ "ev|E_58": {
+  "symptom": "pain",
+  "question": "has the patient reported where the pain is located?"
+ },
+ "ev|E_47": {
+  "symptom": "inflammatory bowel disease",
+  "question": "has the patient been diagnosed with crohn's disease or ulcerative colitis?"
+ },
+ "ev|E_57": {
+  "symptom": "pain",
+  "question": "has the pain spread to another part of the body?"
+ },
+ "ev|E_60": {
+  "symptom": "energy drink consumption",
+  "question": "has the patient been consuming energy drinks regularly?"
+ },
+ "ev|E_6": {
+  "symptom": "chronic pancreatitis",
+  "question": "has the patient had chronic pancreatitis?"
+ },
+ "ev|E_61": {
+  "symptom": "intravenous drug use",
+  "question": "has the patient been using intravenous drugs?"
+ },
+ "ev|E_65": {
+  "symptom": "difficulty swallowing",
+  "question": "has the patient had difficulty swallowing?"
+ },
+ "ev|E_62": {
+  "symptom": "stimulant drug use",
+  "question": "has the patient regularly taken stimulant drugs?"
+ },
+ "ev|E_63": {
+  "symptom": "difficulty speaking",
+  "question": "has the patient had difficulty articulating words/speaking?"
+ },
+ "ev|E_66": {
+  "symptom": "shortness of breath",
+  "question": "has the patient had difficulty breathing?"
+ },
+ "ev|E_69": {
+  "symptom": "diabetes",
+  "question": "has the patient got diabetes?"
+ },
+ "ev|E_64": {
+  "symptom": "shortness of breath",
+  "question": "has the patient had shortness of breath with minimal physical effort?"
+ },
+ "ev|E_7": {
+  "symptom": "poor diet",
+  "question": "has the patient been eating a healthy diet?"
+ },
+ "ev|E_79": {
+  "symptom": "smoking",
+  "question": "has the patient been smoking cigarettes?"
+ },
+ "ev|E_81": {
+  "symptom": "anxiety",
+  "question": "has the patient been experiencing chronic anxiety?"
+ },
+ "ev|E_8": {
+  "symptom": "dialysis",
+  "question": "has the patient been undergoing dialysis?"
+ },
+ "ev|E_76": {
+  "symptom": "dizziness",
+  "question": "has the patient been feeling dizzy or lightheaded?"
+ },
+ "ev|E_80": {
+  "symptom": "depression",
+  "question": "has the patient ever been diagnosed with depression?"
+ },
+ "ev|E_70": {
+  "symptom": "obesity",
+  "question": "has the patient been significantly overweight compared to people of the same height?"
+ },
+ "ev|E_75": {
+  "symptom": "choking",
+  "question": "has the patient felt like they were choking or suffocating?"
+ },
+ "ev|E_71": {
+  "symptom": "high cholesterol",
+  "question": "has the patient had high cholesterol or is the patient taking medication for it?"
+ },
+ "ev|E_67": {
+  "symptom": "shortness of breath",
+  "question": "has the patient had bouts of choking or shortness of breath that wake them up at night?"
+ },
+ "ev|E_74": {
+  "symptom": "redness in the eyes",
+  "question": "has the patient noticed a diffuse redness in one or both eyes?"
+ },
+ "ev|E_82": {
+  "symptom": "dizziness",
+  "question": "has the patient experienced dizziness or feelings of fainting?"
+ },
+ "ev|E_73": {
+  "symptom": "Ebola virus exposure",
+  "question": "has the patient been in contact with anyone infected with the ebola virus?"
+ },
+ "ev|E_78": {
+  "symptom": "alcohol addiction",
+  "question": "has the patient been drinking alcohol excessively or do they have an addiction to it?"
+ },
+ "ev|E_91": {
+  "symptom": "fever",
+  "question": "has the patient had a fever?"
+ },
+ "ev|E_92": {
+  "symptom": "flushing",
+  "question": "has the patient experienced flushing?"
+ },
+ "ev|E_84": {
+  "symptom": "weakness",
+  "question": "has the patient experienced weakness in both arms and/or both legs?"
+ },
+ "ev|E_72": {
+  "symptom": "flare ups of COPD",
+  "question": "has the patient had one or several flare ups of copd in the past year?"
+ },
+ "ev|E_83": {
+  "symptom": "facial weakness",
+  "question": "has the patient noticed weakness in their facial muscles and/or eyes?"
+ },
+ "ev|E_86": {
+  "symptom": "family allergies",
+  "question": "has the patient got any close family members with allergies or similar conditions?"
+ },
+ "ev|E_87": {
+  "symptom": "family history of asthma",
+  "question": "has the patient got any family members with asthma?"
+ },
+ "ev|E_77": {
+  "symptom": "cough with colored or abundant sputum",
+  "question": "has the patient had a cough with colored or abundant sputum?"
+ },
+ "ev|E_88": {
+  "symptom": "fatigue",
+  "question": "has the patient been feeling excessively tired and unable to perform daily activities?"
+ },
+ "ev|E_9": {
+  "symptom": "swollen or painful lymph nodes",
+  "question": "has the patient got swollen or painful lymph nodes?"
+ },
+ "ev|E_90": {
+  "symptom": "muscle weakness",
+  "question": "does the patient's muscle weakness get worse with fatigue and/or stress?"
+ },
+ "ev|E_96": {
+  "symptom": "weight gain",
+  "question": "has the patient gained weight recently?"
+ },
+ "ev|E_94": {
+  "symptom": "chills",
+  "question": "has the patient had chills or shivers?"
+ },
+ "ev|E_89": {
+  "symptom": "fatigue",
+  "question": "has the patient been feeling constantly fatigued or having non-restful sleep?"
+ },
+ "ev|E_97": {
+  "symptom": "sore throat",
+  "question": "has the patient had a sore throat?"
+ },
+ "ev|E_95": {
+  "symptom": "Parkinson's disease",
+  "question": "has the patient been diagnosed with parkinson's disease?"
+ },
+ "ev|E_98": {
+  "symptom": "hiatal hernia",
+  "question": "has the patient had a hiatal hernia?"
+ },
+ "ev|E_99": {
+  "symptom": "migraine",
+  "question": "has the patient or a family member ever had a migraine?"
+ },
+ "ev|E_93": {
+  "symptom": "numbness, loss of sensation or tingling in the feet",
+  "question": "has the patient experienced numbness, loss of sensation or tingling in their feet?"
+ },
+ "ev|E_175": {
+  "symptom": "any new fatigue, generalized and vague discomfort, diffuse (widespread) muscle aches or a change in your general well-being related to your consultation today",
+  "question": "has the patient noticed this: have you noticed any new fatigue, generalized and vague discomfort, diffuse (widespread) muscle aches or a change in your general well-being related to your consultation today?"
+ },
+ "cond|Localized edema": {
+  "treatment": "Typically, localized edema is managed with elevation of the affected limb, compression stockings or wraps, and avoidance of strenuous activities. Referral to a specialist is recommended if the edema persists or worsens despite conservative management.",
+  "medications": "Consider diuretics such as furosemide or hydrochlorothiazide to reduce fluid buildup, and consider beta-blockers such as metoprolol to reduce blood pressure.",
+  "precautions": "Urgent care is needed if the edema is accompanied by signs of compartment syndrome, such as numbness, tingling, or paralysis.",
+  "follow_up": "Follow-up with the patient within 1-2 weeks to assess the effectiveness of treatment and monitor for any signs of worsening edema or underlying conditions."
+ },
+ "cond|Ebola": {
+  "treatment": "Ebola is typically managed with supportive care, including fluid replacement, nutrition, and symptom management. Referral to an infectious disease specialist or a hospital with Ebola treatment unit is usually necessary for definitive care.",
+  "medications": "Consider antiviral medications such as brincidofovir or ribavirin, and/or experimental treatments like ZMapp or Remdesivir, to manage symptoms and reduce viral load.",
+  "precautions": "Urgent care is required if patients develop severe bleeding, difficulty breathing, or decreased level of consciousness.",
+  "follow_up": "Follow-up should occur daily to monitor vital signs, symptom management, and laboratory results, with adjustments to treatment as needed."
+ },
+ "cond|Acute pulmonary edema": {
+  "treatment": "Usual first-line management for acute pulmonary edema includes oxygen therapy and furosemide to reduce fluid overload. Referral to an intensivist or cardiologist is recommended for patients with cardiogenic pulmonary edema or those who do not respond to initial treatment.",
+  "medications": "Consider administering diuretics such as furosemide to reduce fluid overload, and vasodilators like nitroglycerin to decrease pulmonary artery pressure.",
+  "precautions": "Monitor for signs of worsening respiratory failure, such as increasing oxygen requirements, worsening dyspnea, or decreased mental status, which require urgent care.",
+  "follow_up": "Follow-up with the primary care provider within 1-2 weeks to reassess symptoms and adjust treatment as needed."
+ },
+ "cond|Chagas": {
+  "treatment": "Typically, treatment for Chagas disease involves antiparasitic medications, such as benznidazole or nifurtimox, in the early stages of the disease. Refer to an infectious disease specialist for further evaluation and treatment if symptoms persist or worsen.",
+  "medications": "Consider benzimidazole or nifurtimox, which are used to eliminate the parasite from the body and prevent further damage.",
+  "precautions": "Monitor patients for signs of cardiac complications, such as palpitations, chest pain, or shortness of breath, which require urgent medical attention.",
+  "follow_up": "Schedule follow-up appointments every 3-6 months to monitor for signs of cardiac or gastrointestinal complications, and adjust treatment as needed."
+ },
+ "cond|Anaphylaxis": {
+  "treatment": "First-line management typically involves administering epinephrine via an EpiPen or other auto-injector device, followed by calling emergency services. Refer to a hospital emergency department or an allergist for further evaluation and treatment.",
+  "medications": "Consider administering epinephrine via an EpiPen or other auto-injector device, and consider antihistamines such as diphenhydramine for symptom relief.",
+  "precautions": "Monitor for signs of worsening anaphylaxis, such as difficulty breathing, rapid heartbeat, or a drop in blood pressure, which require urgent medical attention.",
+  "follow_up": "Follow up with a primary care provider or allergist within 24-48 hours after the episode to discuss further treatment and prevention strategies."
+ },
+ "cond|Acute COPD exacerbation / infection": {
+  "treatment": "Provide oxygen therapy, bronchodilators, and corticosteroids as needed to manage symptoms and reduce inflammation. Refer to a pulmonologist or hospitalist if the patient's condition worsens or does not improve with treatment.",
+  "medications": "Consider inhaled bronchodilators such as albuterol and ipratropium, and corticosteroids such as fluticasone, to help manage bronchospasm and inflammation.",
+  "precautions": "Monitor for signs of respiratory failure, such as increased respiratory rate, decreased oxygen saturation, and decreased lung sounds, which require urgent care.",
+  "follow_up": "Schedule a follow-up appointment within 1-2 weeks to assess the patient's response to treatment and adjust therapy as needed."
+ },
+ "cond|GERD": {
+  "treatment": "Typically, GERD is managed with lifestyle modifications such as dietary changes and elevating the head of the bed. Referral to a gastroenterologist may be necessary if symptoms persist or worsen despite treatment.",
+  "medications": "Consider proton pump inhibitors (PPIs) such as omeprazole or lansoprazole to reduce acid production, or histamine-2 (H2) receptor antagonists like ranitidine to reduce acid secretion.",
+  "precautions": "Watch for signs of complications such as difficulty swallowing, persistent chest pain, or worsening symptoms, which require urgent care.",
+  "follow_up": "Follow up with the patient in 1-2 weeks to assess symptom resolution and adjust treatment as needed."
+ },
+ "cond|Myocarditis": {
+  "treatment": "Usual first-line management includes supportive care with rest, fluids, and medication to manage symptoms. Refer to a cardiologist if there are signs of cardiac instability or significant symptoms.",
+  "medications": "Consider corticosteroids, such as prednisone, to reduce inflammation and immunosuppressive therapy, such as mycophenolate, to prevent further inflammation and tissue damage.",
+  "precautions": "Monitor for signs of cardiac decompensation, such as worsening shortness of breath, chest pain, or decreased cardiac output, which require urgent care.",
+  "follow_up": "Follow up with a cardiologist within 1-2 weeks to monitor cardiac function and adjust treatment as needed."
+ },
+ "cond|PSVT": {
+  "treatment": "Usual first-line management of PSVT includes vagal maneuvers, adenosine, and cardioversion. Refer to a cardiologist for further evaluation and management if the condition is recurrent or persistent.",
+  "medications": "Consider calcium channel blockers, such as diltiazem, to slow the heart rate and reduce symptoms, or beta blockers, such as metoprolol, to reduce the heart rate and alleviate symptoms.",
+  "precautions": "Monitor patients with PSVT for signs of worsening symptoms, such as increasing frequency or duration of episodes, or development of atrial fibrillation, which may require urgent care.",
+  "follow_up": "Schedule a follow-up appointment within 1-2 weeks to assess the frequency and severity of PSVT episodes and adjust treatment as necessary."
+ },
+ "cond|Possible NSTEMI / STEMI": {
+  "treatment": "Initial management includes rest, oxygen, and nitroglycerin as needed. Patients with suspected NSTEMI/STEMI should be referred to a cardiologist or emergency department for further evaluation and treatment.",
+  "medications": "Consider beta blockers, such as metoprolol, to reduce cardiac workload and aspirin to prevent platelet aggregation.",
+  "precautions": "Patients with suspected NSTEMI/STEMI should be closely monitored for signs of cardiogenic shock, including hypotension, tachycardia, and decreased cardiac output.",
+  "follow_up": "Follow-up with a cardiologist or primary care provider within 1-2 days to discuss further management and treatment options."
+ },
+ "cond|URTI": {
+  "treatment": "Usual first-line management for URTI includes rest, hydration, and over-the-counter pain relievers and decongestants. Refer to a specialist or hospital if symptoms worsen or do not improve within 7-10 days.",
+  "medications": "Consider antihistamines and decongestants, such as diphenhydramine and pseudoephedrine, to relieve symptoms like congestion and sneezing.",
+  "precautions": "Monitor for signs of complications such as increased difficulty breathing, severe headache, or high fever, which require urgent medical attention.",
+  "follow_up": "Schedule a follow-up appointment within 7-10 days to reassess symptoms and adjust treatment as needed."
+ },
+ "cond|SLE": {
+  "treatment": "Usual first-line management includes corticosteroids to reduce inflammation and prevent organ damage. Referral to a rheumatologist or nephrologist may be necessary for severe or complex cases.",
+  "medications": "Consider corticosteroids such as prednisone, immunosuppressants such as azathioprine, and antimalarials such as hydroxychloroquine to manage symptoms and prevent organ damage.",
+  "precautions": "Monitor for signs of severe disease such as severe headache, confusion, or seizures, which require urgent medical attention.",
+  "follow_up": "Follow up with the patient within 1-2 weeks to monitor disease activity and adjust treatment as needed."
+ },
+ "cond|Acute rhinosinusitis": {
+  "treatment": "Typically managed with antibiotics and nasal decongestants, with referral to an otolaryngologist if symptoms persist or worsen.",
+  "medications": "Consider amoxicillin or azithromycin for bacterial infections, and pseudoephedrine or oxymetazoline for nasal congestion.",
+  "precautions": "Seek immediate medical attention if symptoms worsen, or if there is severe headache, facial pain, or difficulty breathing.",
+  "follow_up": "Follow up with the patient in 7-10 days to assess symptom resolution and adjust treatment as needed."
+ },
+ "cond|Acute otitis media": {
+  "treatment": "Initial management typically involves watchful waiting with pain relief and antibiotic therapy, with referral to an otolaryngologist if symptoms persist or worsen.",
+  "medications": "Consider amoxicillin or cefdinir for empiric treatment, aiming to cover Streptococcus pneumoniae and Haemophilus influenzae.",
+  "precautions": "Seek immediate medical attention if there is severe headache, stiff neck, or difficulty speaking.",
+  "follow_up": "Follow up with the patient in 2-3 days to assess response to treatment and adjust therapy as needed."
+ },
+ "cond|Inguinal hernia": {
+  "treatment": "Surgical repair is usually the first-line management for inguinal hernias, and referral to a general surgeon is typically necessary.",
+  "medications": "Consider pain management with acetaminophen or ibuprofen to alleviate discomfort, and antibiotics if there is a suspicion of infection.",
+  "precautions": "Monitor for signs of strangulation, such as severe pain, swelling, or difficulty breathing, which require urgent medical attention.",
+  "follow_up": "Schedule a follow-up appointment with the patient within 1-2 weeks after surgery to assess wound healing and monitor for any complications."
+ },
+ "cond|Bronchitis": {
+  "treatment": "Bronchitis is typically managed with antibiotics and bronchodilators. Refer to a pulmonologist if symptoms worsen or persist.",
+  "medications": "Consider using macrolides such as azithromycin or clarithromycin to treat bacterial bronchitis, or inhaled bronchodilators like albuterol to relieve symptoms.",
+  "precautions": "Monitor for signs of worsening respiratory failure, such as increased respiratory rate, decreased oxygen saturation, or severe chest pain.",
+  "follow_up": "Follow up with the patient in 7-10 days to assess symptom resolution and adjust treatment as needed."
+ },
+ "cond|Croup": {
+  "treatment": "Initial management typically involves humidified oxygen, misting with saline, and rest. Referral to a pediatrician or emergency department is recommended for severe cases or those with respiratory distress.",
+  "medications": "Consider administering dexamethasone to reduce inflammation and improve symptoms, and racemic epinephrine to help relieve stridor.",
+  "precautions": "Monitor for signs of respiratory distress, such as stridor, retractions, or decreased oxygen saturation, which require urgent or emergency care.",
+  "follow_up": "Follow up with a pediatrician within 24-48 hours to reassess symptoms and adjust treatment as needed."
+ },
+ "cond|Boerhaave": {
+  "treatment": "Initial management involves fluid resuscitation, nasogastric suction, and antibiotics. Referral to a surgical team is necessary for definitive treatment.",
+  "medications": "Consider administering broad-spectrum antibiotics such as metronidazole and fluoroquinolones to prevent sepsis and promote wound healing.",
+  "precautions": "Monitor for signs of sepsis, such as fever, tachycardia, and altered mental status, which require urgent medical attention.",
+  "follow_up": "Patients typically require close monitoring in an intensive care setting for several days to weeks, with regular assessments of wound healing and organ function."
+ },
+ "cond|Panic attack": {
+  "treatment": "Initial treatment involves reassurance, relaxation techniques, and breathing exercises. Refer to a mental health professional for further management and therapy.",
+  "medications": "Consider benzodiazepines such as alprazolam or clonazepam for acute anxiety relief, or antidepressants like selective serotonin reuptake inhibitors (SSRIs) for long-term management.",
+  "precautions": "Monitor for signs of suicidal ideation, self-harm, or worsening symptoms, which require urgent medical attention.",
+  "follow_up": "Schedule a follow-up appointment within 1-2 weeks to reassess symptoms and adjust treatment as needed."
+ },
+ "cond|Pulmonary neoplasm": {
+  "treatment": "Initial management typically involves surgical resection, radiation therapy, or chemotherapy, and referral to a pulmonologist or oncologist is often necessary.",
+  "medications": "Consider corticosteroids to reduce inflammation and symptoms, and consider chemotherapy agents such as cisplatin or carboplatin to treat malignant tumors.",
+  "precautions": "Patients with pulmonary neoplasms may require urgent or emergency care if they experience severe coughing, chest pain, or difficulty breathing.",
+  "follow_up": "Patients with pulmonary neoplasms typically require regular follow-up appointments with their healthcare provider to monitor disease progression and adjust treatment as needed."
+ },
+ "cond|Acute laryngitis": {
+  "treatment": "Rest the voice, avoid talking or shouting, and use a humidifier to relieve symptoms. Refer to an otolaryngologist if symptoms persist or worsen.",
+  "medications": "Consider using corticosteroids, such as prednisone, to reduce inflammation and relieve symptoms, or antihistamines, such as diphenhydramine, to alleviate itching and discomfort.",
+  "precautions": "Seek immediate medical attention if difficulty breathing, severe throat pain, or stridor occurs.",
+  "follow_up": "Follow up with the patient in 7-10 days to assess resolution of symptoms and provide guidance on returning to normal vocal activities."
+ },
+ "cond|Allergic sinusitis": {
+  "treatment": "Typically managed with nasal decongestants and antihistamines, with referral to an allergist or ENT specialist if symptoms persist or worsen.",
+  "medications": "Consider antihistamines such as diphenhydramine or loratadine to relieve nasal congestion and itching, and nasal decongestants like oxymetazoline to reduce nasal swelling.",
+  "precautions": "Seek immediate medical attention if symptoms worsen, or if there is difficulty breathing, facial swelling, or severe headache.",
+  "follow_up": "Follow up with the patient in 7-10 days to assess symptom resolution and adjust treatment as needed."
+ },
+ "cond|Pericarditis": {
+  "treatment": "Initial management typically involves rest, analgesia, and anti-inflammatory medication. Refer to a cardiologist if symptoms worsen or persist.",
+  "medications": "Consider nonsteroidal anti-inflammatory drugs (NSAIDs) such as ibuprofen or aspirin to reduce inflammation and relieve pain, or colchicine to reduce inflammation and prevent recurrence.",
+  "precautions": "Seek immediate medical attention if symptoms worsen, new chest pain or shortness of breath develops, or if there is a history of cardiac tamponade.",
+  "follow_up": "Follow up with a primary care provider or cardiologist in 1-2 weeks to reassess symptoms and adjust treatment as needed."
+ },
+ "cond|Epiglottitis": {
+  "treatment": "Epiglottitis is typically treated with hospitalization and airway management, including intubation if necessary, and antibiotics to cover Streptococcus pneumoniae and Haemophilus influenzae.",
+  "medications": "Consider administering ceftriaxone and vancomycin to cover common pathogens, with the goal of reducing airway inflammation and preventing complications.",
+  "precautions": "Monitor for signs of airway compromise, such as stridor, hoarseness, or difficulty breathing, which require urgent or emergency care.",
+  "follow_up": "Patients with epiglottitis typically require close monitoring in the hospital for several days to ensure resolution of symptoms and prevent complications."
+ },
+ "cond|Chronic rhinosinusitis": {
+  "treatment": "Initial management typically involves nasal saline irrigation, humidification, and oral antibiotics. Referral to an ear, nose, and throat (ENT) specialist may be necessary for persistent or severe cases.",
+  "medications": "Consider oral antibiotics such as amoxicillin or azithromycin to target bacterial infections, and nasal corticosteroids like fluticasone to reduce inflammation.",
+  "precautions": "Patients with chronic rhinosinusitis should seek urgent care if they experience severe headache, facial pain, or difficulty breathing.",
+  "follow_up": "Patients should be followed up with their primary care provider or an ENT specialist within 2-4 weeks to assess treatment response and adjust therapy as needed."
+ },
+ "cond|Larygospasm": {
+  "treatment": "Initial treatment typically involves manual back blows, chest thrusts, and abdominal thrusts to dislodge the object. Referral to an ear, nose, and throat (ENT) specialist is recommended if the spasms persist or worsen.",
+  "medications": "Consider administering benzodiazepines, such as midazolam, to help relax the vocal cords and alleviate spasms.",
+  "precautions": "Monitor for signs of respiratory distress, such as stridor, wheezing, or cyanosis, which require urgent medical attention.",
+  "follow_up": "Schedule a follow-up appointment with the patient within 24-48 hours to assess the resolution of symptoms and provide guidance on prevention measures."
+ },
+ "cond|Acute dystonic reactions": {
+  "treatment": "Administer benzodiazepines, such as diazepam or lorazepam, to control symptoms. Refer to an emergency department if the reaction is severe or does not respond to treatment.",
+  "medications": "Consider anticholinergics, such as diphenhydramine, to help manage symptoms, or dopamine receptor antagonists, such as haloperidol, to treat tardive dyskinesia.",
+  "precautions": "Monitor for signs of respiratory distress, such as stridor or wheezing, and seek emergency care if they occur.",
+  "follow_up": "Schedule a follow-up appointment within 24-48 hours to assess for resolution of symptoms and potential long-term effects."
+ },
+ "cond|Spontaneous rib fracture": {
+  "treatment": "Initial management includes pain control with opioids and nonsteroidal anti-inflammatory drugs, and respiratory support if necessary. Refer to a specialist if the patient has multiple fractures or significant respiratory compromise.",
+  "medications": "Consider prescribing opioids such as hydrocodone or oxycodone for pain management, and nonsteroidal anti-inflammatory drugs like ibuprofen or naproxen for pain and inflammation.",
+  "precautions": "Monitor for signs of respiratory distress, such as increased respiratory rate, use of accessory muscles, or decreased oxygen saturation, which require urgent medical attention.",
+  "follow_up": "Schedule a follow-up appointment within 1-2 weeks to assess the patient's pain control, respiratory status, and overall recovery."
+ },
+ "cond|Scombroid food poisoning": {
+  "treatment": "Initial treatment typically involves supportive care, such as antihistamines for symptoms like hives and itching, and corticosteroids for severe allergic reactions. Refer to a healthcare provider if symptoms worsen or persist.",
+  "medications": "Consider antihistamines, such as diphenhydramine, and corticosteroids, such as prednisone, to alleviate symptoms.",
+  "precautions": "Monitor patients for signs of anaphylaxis, such as difficulty breathing, rapid heartbeat, and a drop in blood pressure, which require immediate medical attention.",
+  "follow_up": "Follow up with patients within 24-48 hours to ensure symptoms have resolved and to provide guidance on preventing future episodes."
+ },
+ "cond|Spontaneous pneumothorax": {
+  "treatment": "Initial management typically involves oxygen therapy and placement of a chest tube to reexpand the lung. Refer to a pulmonologist or thoracic surgeon if the patient is not improving or has a large or tension pneumothorax.",
+  "medications": "Consider inhaled bronchodilators, such as albuterol, to help relieve bronchospasm and improve lung function.",
+  "precautions": "Monitor for signs of respiratory distress, such as increased respiratory rate, decreased oxygen saturation, or decreased lung sounds, which may require urgent or emergency care.",
+  "follow_up": "Follow up with a primary care provider or pulmonologist within 1-2 weeks to assess lung function and monitor for any complications."
+ },
+ "cond|Guillain-Barr\u00e9 syndrome": {
+  "treatment": "Initial management typically involves supportive care, including mechanical ventilation if necessary, and plasma exchange or intravenous immunoglobulin to reduce the severity of symptoms. Referral to a neurologist or intensivist may be necessary for further management.",
+  "medications": "Consider intravenous immunoglobulin (IVIG) or plasma exchange to reduce the severity of symptoms and prevent long-term disability.",
+  "precautions": "Warning signs that require urgent or emergency care include rapid decline in respiratory or cardiac function, severe respiratory failure, or signs of autonomic dysfunction.",
+  "follow_up": "Follow-up with a neurologist or primary care provider is typically necessary within 1-2 weeks after discharge to monitor for ongoing symptoms and adjust treatment as needed."
+ },
+ "cond|Pancreatic neoplasm": {
+  "treatment": "Surgical resection is the primary treatment for pancreatic neoplasms, with chemotherapy and radiation therapy used as adjuncts. Referral to a specialist is necessary for diagnosis and treatment planning.",
+  "medications": "Consider chemotherapy regimens such as FOLFIRINOX or gemcitabine-based combinations for advanced disease, and consider somatostatin analogs for symptoms of pancreatic insufficiency.",
+  "precautions": "Patients with pancreatic neoplasms are at risk for severe abdominal pain, nausea, and vomiting, which require urgent medical attention.",
+  "follow_up": "Patients with pancreatic neoplasms typically require follow-up with a specialist every 3-6 months for monitoring of disease progression and treatment response."
+ },
+ "cond|Cluster headache": {
+  "treatment": "Cluster headaches are typically treated with triptans, such as sumatriptan, or ergotamines, such as ergotamine, to abort or relieve symptoms. Referral to a neurologist or headache specialist may be necessary for refractory cases.",
+  "medications": "Consider triptans, such as sumatriptan, or ergotamines, such as ergotamine, to abort or relieve symptoms.",
+  "precautions": "Patients with cluster headaches may require urgent or emergency care if they experience severe or worsening symptoms, including severe headache, facial pain, or neurological deficits.",
+  "follow_up": "Follow up with patients within 1-2 weeks of diagnosis to assess response to treatment and adjust therapy as needed."
+ },
+ "cond|Pneumonia": {
+  "treatment": "Initial management typically involves antibiotics and oxygen therapy, with hospitalization often necessary for severe cases; referral to a pulmonologist or intensivist may be necessary for complex cases.",
+  "medications": "Consider beta-lactam antibiotics such as ampicillin or ceftriaxone, or macrolides such as azithromycin, to cover common pathogens and treat the infection.",
+  "precautions": "Warning signs that require urgent or emergency care include severe respiratory distress, hypoxia, or signs of sepsis such as altered mental status or decreased urine output.",
+  "follow_up": "Follow-up with the patient within 1-2 weeks of discharge to monitor for resolution of symptoms and adjust treatment as needed."
+ },
+ "cond|Influenza": {
+  "treatment": "Antiviral medications such as oseltamivir (Tamiflu) or zanamivir (Relenza) may be prescribed for high-risk patients or those with severe symptoms. Refer to a specialist for patients with pneumonia or other complications.",
+  "medications": "Consider antiviral medications such as oseltamivir (Tamiflu) or zanamivir (Relenza) to reduce symptoms and duration of illness.",
+  "precautions": "Monitor for signs of pneumonia, such as worsening cough, fever, or chest pain, which may require urgent or emergency care.",
+  "follow_up": "Follow up with patients in 7-10 days to ensure resolution of symptoms and to provide guidance on preventing future infections."
+ },
+ "cond|Sarcoidosis": {
+  "treatment": "Treatment for sarcoidosis is often supportive, with corticosteroids and immunosuppressive medications used to manage symptoms and prevent complications. Referral to a pulmonologist or rheumatologist may be necessary for complex cases.",
+  "medications": "Consider corticosteroids, such as prednisone, to reduce inflammation and improve symptoms, and immunosuppressive medications, such as methotrexate, to prevent organ damage.",
+  "precautions": "Monitor for signs of respiratory failure, such as shortness of breath, chest pain, or blue-tinged skin, which require urgent medical attention.",
+  "follow_up": "Follow up with the patient in 1-2 weeks to assess response to treatment and adjust medication as needed."
+ },
+ "cond|Myasthenia gravis": {
+  "treatment": "Initial management typically involves anticholinesterase medications to increase acetylcholine levels, and immunosuppressive therapy to reduce antibody production. Referral to a neurologist or specialist may be necessary for further evaluation and treatment.",
+  "medications": "Consider pyridostigmine (Mestinon) or neostigmine (Prostigmin) to increase acetylcholine levels, and prednisone or azathioprine to reduce antibody production.",
+  "precautions": "Monitor for signs of respiratory failure, such as rapid shallow breathing, and seek immediate medical attention if these symptoms occur.",
+  "follow_up": "Follow up with a healthcare provider within 1-2 weeks to assess response to treatment and adjust medication as needed."
+ },
+ "cond|Bronchiolitis": {
+  "treatment": "Bronchiolitis is typically managed with supportive care, including oxygen therapy, hydration, and chest physiotherapy. Refer to a pediatrician or pulmonologist if the patient's condition worsens or if there are signs of respiratory failure.",
+  "medications": "Consider bronchodilators such as albuterol to help relieve wheezing and coughing, and consider dexamethasone to reduce inflammation.",
+  "precautions": "Monitor for signs of respiratory distress, such as tachypnea, retractions, and grunting, which may require urgent or emergency care.",
+  "follow_up": "Follow up with the patient's primary care provider in 1-2 weeks to assess for resolution of symptoms and to discuss any further management or testing."
+ },
+ "cond|Anemia": {
+  "treatment": "Initial management typically involves addressing underlying causes, such as iron deficiency, and treating with iron supplements or blood transfusions as needed. Refer to a hematologist for further evaluation and management if anemia is severe or persistent.",
+  "medications": "Consider prescribing iron supplements, such as ferrous sulfate or ferrous gluconate, to treat iron deficiency anemia, or epoetin alfa to stimulate red blood cell production.",
+  "precautions": "Monitor for signs of severe anemia, such as rapid heart rate, shortness of breath, or pale or yellowish skin, which may require urgent medical attention.",
+  "follow_up": "Schedule follow-up appointments with patients to monitor anemia treatment response and adjust therapy as needed, typically within 2-4 weeks of initiating treatment."
+ },
+ "cond|Bronchospasm / acute asthma exacerbation": {
+  "treatment": "Administer bronchodilators, such as albuterol, and consider corticosteroids, such as prednisone, to relieve symptoms. Refer to a pulmonologist or emergency department if symptoms worsen or do not improve with treatment.",
+  "medications": "Consider bronchodilators, such as albuterol or levalbuterol, and corticosteroids, such as prednisone, to relieve bronchospasm and reduce inflammation.",
+  "precautions": "Monitor for signs of respiratory failure, such as severe wheezing, chest tightness, or decreased oxygen saturation, which require urgent or emergency care.",
+  "follow_up": "Schedule a follow-up appointment within 1-2 weeks to reassess lung function and adjust treatment as needed."
+ },
+ "cond|Atrial fibrillation": {
+  "treatment": "Initial management typically involves rate control with beta blockers or calcium channel blockers to reduce heart rate, and anticoagulation therapy to prevent stroke. Referral to a cardiologist or electrophysiologist may be necessary for further management.",
+  "medications": "Consider beta blockers such as metoprolol or carvedilol to control heart rate, and anticoagulants like warfarin or dabigatran to prevent stroke.",
+  "precautions": "Patients with atrial fibrillation who experience chest pain, shortness of breath, or sudden onset of weakness or paralysis require urgent medical attention.",
+  "follow_up": "Patients with newly diagnosed atrial fibrillation should be followed up with a cardiologist or electrophysiologist within 1-2 weeks to determine the underlying cause and develop a treatment plan."
+ },
+ "cond|HIV (initial infection)": {
+  "treatment": "Initial treatment typically involves antiretroviral therapy (ART) with a combination of medications to suppress viral replication. Refer to an infectious disease specialist or HIV specialist for further management.",
+  "medications": "Consider initiating a regimen with a combination of nucleoside reverse transcriptase inhibitors (NRTIs), non-nucleoside reverse transcriptase inhibitors (NNRTIs), or integrase strand transfer inhibitors (INSTIs) such as zidovudine, lamivudine, and efavirenz.",
+  "precautions": "Monitor for signs of opportunistic infections, such as fever, cough, or diarrhea, and seek urgent care if symptoms worsen or new symptoms develop.",
+  "follow_up": "Schedule follow-up appointments with the patient within 1-2 weeks to monitor viral load and CD4 count, and adjust treatment as needed."
+ },
+ "cond|Bronchiectasis": {
+  "treatment": "Bronchiectasis is typically managed with antibiotics for acute exacerbations, and chest physical therapy, bronchodilators, and mucolytics for chronic symptoms. Referral to a pulmonologist or respiratory therapist may be necessary for complex cases.",
+  "medications": "Consider inhaled bronchodilators such as albuterol and ipratropium to help relieve bronchospasm and improve lung function, and mucolytics like dornase alfa to help break down mucus.",
+  "precautions": "Patients with bronchiectasis are at risk for respiratory failure and should seek urgent care if they experience severe shortness of breath, chest pain, or coughing up blood.",
+  "follow_up": "Patients with bronchiectasis should be followed up with a healthcare provider every 6-12 months to monitor lung function, adjust treatment as needed, and address any complications."
+ },
+ "cond|Pulmonary embolism": {
+  "treatment": "Initial management typically involves anticoagulation therapy with heparin or low-molecular-weight heparin, and subsequent transition to warfarin or direct oral anticoagulants. Referral to a pulmonologist or intensivist may be necessary for further management.",
+  "medications": "Consider initiating heparin or low-molecular-weight heparin to prevent further clot propagation, and warfarin or direct oral anticoagulants for long-term anticoagulation.",
+  "precautions": "Patients with pulmonary embolism may require urgent or emergency care if they develop signs of respiratory distress, such as severe chest pain, tachypnea, or hypoxia.",
+  "follow_up": "Patients with pulmonary embolism typically require follow-up within 1-2 weeks to monitor for signs of recurrent clotting or bleeding, and to adjust anticoagulation therapy as needed."
+ },
+ "cond|Stable angina": {
+  "treatment": "Manage with lifestyle modifications, such as smoking cessation, regular exercise, and stress reduction. Refer to a cardiologist for further evaluation and consideration of revascularization.",
+  "medications": "Consider beta blockers, calcium channel blockers, or nitrates to reduce anginal frequency and severity.",
+  "precautions": "Monitor for worsening symptoms, such as increased frequency or severity of angina, and seek emergency care if symptoms persist or worsen.",
+  "follow_up": "Schedule follow-up appointments with the patient within 1-2 weeks to assess response to treatment and adjust medication as needed."
+ },
+ "cond|Viral pharyngitis": {
+  "treatment": "Typically managed with supportive care, such as rest, hydration, and pain relief. Refer to a specialist if symptoms worsen or persist.",
+  "medications": "Consider antipyretics and analgesics, such as acetaminophen or ibuprofen, to manage fever and pain.",
+  "precautions": "Monitor for signs of complications, such as difficulty breathing, severe headache, or stiff neck, which require urgent medical attention.",
+  "follow_up": "Follow up with the patient in 7-10 days to ensure symptoms have resolved and to rule out secondary bacterial infections."
+ },
+ "cond|Unstable angina": {
+  "treatment": "Administer aspirin 325mg and nitroglycerin as needed for symptom relief. Refer to a cardiologist or emergency department for further management and possible angioplasty.",
+  "medications": "Consider beta blockers, such as metoprolol, to reduce myocardial oxygen demand and calcium channel blockers, such as diltiazem, to reduce cardiac workload.",
+  "precautions": "Monitor for signs of cardiogenic shock, including decreased blood pressure, increased heart rate, and decreased urine output.",
+  "follow_up": "Schedule a follow-up appointment with the patient within 24-48 hours to reassess symptoms and adjust treatment as needed."
+ },
+ "cond|Whooping cough": {
+  "treatment": "Treatment is usually supportive, with antibiotics only indicated for patients under 1 year old or those with severe symptoms. Referral to a specialist may be necessary for patients with severe or prolonged symptoms.",
+  "medications": "Consider antibiotics such as erythromycin or azithromycin for patients under 1 year old or those with severe symptoms, to help reduce the duration and severity of the illness.",
+  "precautions": "Patients with whooping cough may require urgent care if they experience severe coughing fits, difficulty breathing, or signs of dehydration.",
+  "follow_up": "Follow-up with the patient within 1-2 weeks of diagnosis to monitor symptoms and ensure that the cough has resolved."
+ },
+ "cond|Tuberculosis": {
+  "treatment": "Initial treatment typically involves a combination of antibiotics, such as isoniazid, rifampicin, and pyrazinamide, for a minimum of 6 months. Refer to an infectious disease specialist if there is resistance to treatment or if the patient is not responding to treatment.",
+  "medications": "Consider a combination of first-line antibiotics, including isoniazid, rifampicin, and pyrazinamide, to treat active tuberculosis.",
+  "precautions": "Monitor for signs of treatment failure, such as worsening symptoms or lack of improvement, and seek urgent care if there is a sudden onset of severe symptoms.",
+  "follow_up": "Schedule follow-up appointments every 2-4 weeks during the initial treatment phase to monitor for treatment response and adjust medication as needed."
+ }
+}

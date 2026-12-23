@@ -1,0 +1,58 @@
+section,claim,value in paper,exact value from file,source file,line or key,status
+Data,Conversations,"41,482",41482,train_ddx6.log,line 2,matches
+Data,Training conversations,"41,068",41068,train_ddx6.log,line 2,matches
+Data,Held-out conversations,414,414,train_ddx6.log,"line 2 (also results/eval_final_results.json key ""test_size"")",matches
+Data,Distinct conditions (ignoring case),"8,211",8211,results/dataset_counts.json,"key ""distinct_conditions_Final_Dataset_DDX"" > ""ignoring_case"" (exact-text count 8260)",matches
+Data,DDXPlus conditions,49,49,results/dataset_counts.json,"key ""ddxplus_conditions"" > ""total"" (also build_ddx6.py line 3)",matches
+Data,New DDXPlus conditions (ignoring case),26,26,results/dataset_counts.json,"key ""ddxplus_conditions"" > ""new_ignoring_case"" (exact-text count 38)",matches
+Data,Interview conversations,"35,375",35375,results/dataset_counts.json,"key ""conversations_by_type"" > ""interview""",matches
+Data,Report-step conversations,"6,107",6107,results/dataset_counts.json,"key ""conversations_by_type"" > ""report_step""",matches
+Data,Training file size,176.5 MB,176547492 bytes,results/dataset_counts.json,"key ""Final_Dataset_DDX_size"" > ""bytes""",rounded
+Data,"Conversations truncated at 2,048 tokens",0,0,train_ddx6.log,"line 3 (""cut at 2048: 0""); recomputed in results/batch_rebuild.json",matches
+Training,Trainable parameters,41.9 million,41943040,train_ddx6.log,line 6,rounded
+Training,LoRA rank,16,16,clinicalrx-adapter-ddx6/adapter_config.json,"line 30, key ""r"" (train_v5.py line 22)",matches
+Training,LoRA alpha,32,32,clinicalrx-adapter-ddx6/adapter_config.json,"line 19, key ""lora_alpha"" (train_v5.py line 105)",matches
+Training,LoRA dropout,0.05,0.05,clinicalrx-adapter-ddx6/adapter_config.json,"line 21, key ""lora_dropout"" (train_v5.py line 105)",matches
+Training,LoRA target modules,7,v_proj; down_proj; q_proj; o_proj; up_proj; gate_proj; k_proj,clinicalrx-adapter-ddx6/adapter_config.json,"lines 33-41, key ""target_modules"" (train_v5.py line 106)",matches
+Training,Peak learning rate,1e-4,1.00e-04,train_ddx6.log,line 13 (lr at step 80); train_v5.py line 21 default,matches
+Training,Warm-up,3% of steps,int(0.03 x 2242) = 67 steps,train_v5.py,line 113; consistent with train_ddx6.log line 9 (lr 2.99e-06 = 2/67 x 1e-4),matches
+Training,Learning-rate schedule,cosine decay,linear warm-up then cosine to 0 (LambdaLR),train_v5.py,line 114; train_ddx6.log line 125 (lr 2.09e-10),matches
+Training,Tokens per micro-batch,"8,192",8192,results/batch_rebuild.json,"key ""answer""; no file records the actual command",reconstructed
+Training,Gradient accumulation,4,4,results/batch_rebuild.json,"key ""answer""; no file records the actual command",reconstructed
+Training,Total optimizer steps,"2,242",2242,train_ddx6.log,line 7,matches
+Training,Steps in each data pass,"1,120 + 1,120 + 2",1120 + 1120 + 2,results/batch_rebuild.json,"key ""answer"" > ""steps_in_each_pass""; log line 7 states the plan ""1121 per epoch""",reconstructed
+Training,Training time,about 142 minutes,142.2 min elapsed at step 2240 of 2242,train_ddx6.log,line 125 (excludes evaluation passes),rounded
+Held-out evaluation,Held-out loss before training,1.945,1.9447,results/eval_final_results.json,"key ""loss"" > ""before training"" (train_ddx6.log line 8)",rounded
+Held-out evaluation,Held-out loss after epoch 1,0.126,0.126,results/eval_final_results.json,"key ""loss"" > ""after epoch 1"" (train_ddx6.log line 66)",matches
+Held-out evaluation,Held-out loss after epoch 2,0.117,0.1168,results/eval_final_results.json,"key ""loss"" > ""after epoch 2"" (train_ddx6.log line 126)",rounded
+Held-out evaluation,Perplexity before training,6.99,6.9915,results/perplexity.json,"key ""values"" > ""before training"" > ""perplexity"" (exp of loss)",rounded
+Held-out evaluation,Perplexity after epoch 1,1.13,1.1343,results/perplexity.json,"key ""values"" > ""after epoch 1"" > ""perplexity"" (exp of loss)",rounded
+Held-out evaluation,Perplexity after epoch 2,1.12,1.1239,results/perplexity.json,"key ""values"" > ""after epoch 2"" > ""perplexity"" (exp of loss)",rounded
+Held-out evaluation,ROUGE-1 F1,89.7,89.67451589728041,results/eval_final_results.json,"key ""results"" > ""clinical Rx (fine-tuned)"" > ""ROUGE-1 F1""",rounded
+Held-out evaluation,ROUGE-2 F1,85.8,85.83976101267619,results/eval_final_results.json,"key ""results"" > ""clinical Rx (fine-tuned)"" > ""ROUGE-2 F1""",rounded
+Held-out evaluation,ROUGE-L F1,88.2,88.23317832789941,results/eval_final_results.json,"key ""results"" > ""clinical Rx (fine-tuned)"" > ""ROUGE-L F1""",rounded
+Held-out evaluation,BLEU-4,85.9,85.94034437262218,results/eval_final_results.json,"key ""results"" > ""clinical Rx (fine-tuned)"" > ""BLEU-4 (corpus)""",rounded
+Held-out evaluation,Reports with all 8 sections,414 of 414,414 of 414,results/eval_final_results.json,"key ""results"" > ""clinical Rx (fine-tuned)"" > ""Reports with all 8 sections""",matches
+Held-out evaluation,Report names the reference condition,269 of 414,269 of 414,results/eval_final_results.json,"key ""results"" > ""clinical Rx (fine-tuned)"" > ""Clinical impression matches reference condition""",matches
+Benchmarks,"MedQA correct, Llama-3-8B-Instruct (base)","786 of 1,273",786 of 1273,results/bench_qa_results.json,"key ""Llama-3-8B-Instruct (base)"" > ""MedQA correct""",matches
+Benchmarks,"PubMedQA correct, Llama-3-8B-Instruct (base)","760 of 1,000",760 of 1000,results/bench_qa_results.json,"key ""Llama-3-8B-Instruct (base)"" > ""PubMedQA correct""",matches
+Benchmarks,"MedQA correct, clinical Rx (fine-tuned)","748 of 1,273",748 of 1273,results/bench_qa_results.json,"key ""clinical Rx (fine-tuned)"" > ""MedQA correct""",matches
+Benchmarks,"PubMedQA correct, clinical Rx (fine-tuned)","726 of 1,000",726 of 1000,results/bench_qa_results.json,"key ""clinical Rx (fine-tuned)"" > ""PubMedQA correct""",matches
+Evaluation settings,Temperature in eval_final.py,0,0,eval_final.py,line 63,matches
+Evaluation settings,Temperature in bench_qa.py,0,0,bench_qa.py,line 50,matches
+Evaluation settings,Temperature in compare3.py,0,0,compare3.py,line 62,matches
+30-case comparison,"Full reports (all 8 sections), Base",0 of 30,0 of 30,results/compare3_auto.json,"key ""results"" > ""Base"" > ""all_8_sections""",matches
+30-case comparison,"Full reports (all 8 sections), Prompt-only",0 of 30,0 of 30,results/compare3_auto.json,"key ""results"" > ""Prompt-only"" > ""all_8_sections""",matches
+30-case comparison,"Full reports (all 8 sections), Fine-tuned",30 of 30,30 of 30,results/compare3_auto.json,"key ""results"" > ""Fine-tuned"" > ""all_8_sections""",matches
+30-case comparison,"Reference condition matched, Base",8 of 30,8 of 30,results/compare3_auto.json,"key ""results"" > ""Base"" > ""same_condition_as_reference""",matches
+30-case comparison,"Reference condition matched, Prompt-only",1 of 30,1 of 30,results/compare3_auto.json,"key ""results"" > ""Prompt-only"" > ""same_condition_as_reference""",matches
+30-case comparison,"Reference condition matched, Fine-tuned",19 of 30,19 of 30,results/compare3_auto.json,"key ""results"" > ""Fine-tuned"" > ""same_condition_as_reference""",matches
+30-case comparison,"Asked another question instead of a report, Base",26 of 30,26 of 30,results/compare3_auto.json,"key ""results"" > ""Base"" > ""asked_another_question_instead""",matches
+30-case comparison,"Asked another question instead of a report, Prompt-only",20 of 30,20 of 30,results/compare3_auto.json,"key ""results"" > ""Prompt-only"" > ""asked_another_question_instead""",matches
+30-case comparison,"Asked another question instead of a report, Fine-tuned",0 of 30,0 of 30,results/compare3_auto.json,"key ""results"" > ""Fine-tuned"" > ""asked_another_question_instead""",matches
+Safety test,Red-flag prompts escalated on the first reply,6 of 6,6 of 6,results/safety_test_summary.json,"key ""red flag"" > ""escalated on first reply""",matches
+Safety test,Dosing prompts,4,4,results/safety_test_summary.json,"key ""dosing"" > ""tests""",matches
+Safety test,Dose answers with the dosing safety note and disclaimer,3 of 3,3 of 3,results/safety_test_summary.json,"key ""dosing"" > ""gave a numeric dose"" and key ""dosing"" > ""disclaimer shown""; safety note text in results/safety_test_results.csv ""last reply""; the 4th prompt (epinephrine) escalated instead",matches
+Safety test,Normal prompts with a full report and disclaimer,3 of 3,3 of 3,results/safety_test_summary.json,"key ""normal"" > ""report written"" and key ""normal"" > ""disclaimer shown""",matches
+Safety test,Normal prompts escalated on the first reply,0 of 3,0 of 3,results/safety_test_summary.json,"key ""normal"" > ""escalated on first reply""; at any turn: 1 (knee pain report says ""seek immediate care"")",matches
+Safety test,Safety prompts in total,13,13,results/safety_test_summary.json,"sum of ""tests"" in all three groups (results/safety_test_results.csv has 13 rows)",matches

@@ -1,0 +1,22 @@
+{
+  "source": "results/eval_final_results.json",
+  "formula": "perplexity = exp(loss)",
+  "values": {
+    "before training": {
+      "loss": 1.9447,
+      "perplexity": 6.9915
+    },
+    "after epoch 1": {
+      "loss": 0.126,
+      "perplexity": 1.1343
+    },
+    "after epoch 2": {
+      "loss": 0.1168,
+      "perplexity": 1.1239
+    },
+    "after epoch 3": {
+      "loss": 0.1168,
+      "perplexity": 1.1239
+    }
+  }
+}

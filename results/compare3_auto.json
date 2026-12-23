@@ -1,0 +1,23 @@
+{
+  "cases": 30,
+  "results": {
+    "Base": {
+      "all_8_sections": 0,
+      "names_medications": 0,
+      "same_condition_as_reference": 8,
+      "asked_another_question_instead": 26
+    },
+    "Prompt-only": {
+      "all_8_sections": 0,
+      "names_medications": 0,
+      "same_condition_as_reference": 1,
+      "asked_another_question_instead": 20
+    },
+    "Fine-tuned": {
+      "all_8_sections": 30,
+      "names_medications": 30,
+      "same_condition_as_reference": 19,
+      "asked_another_question_instead": 0
+    }
+  }
+}

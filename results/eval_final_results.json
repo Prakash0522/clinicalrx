@@ -1,0 +1,20 @@
+{
+  "test_size": 414,
+  "loss": {
+    "before training": 1.9447,
+    "after epoch 1": 0.126,
+    "after epoch 2": 0.1168,
+    "after epoch 3": 0.1168
+  },
+  "results": {
+    "clinical Rx (fine-tuned)": {
+      "ROUGE-1 F1": 89.67451589728041,
+      "ROUGE-2 F1": 85.83976101267619,
+      "ROUGE-L F1": 88.23317832789941,
+      "BLEU-4 (corpus)": 85.94034437262218,
+      "Reports with all 8 sections": 414,
+      "Reports naming medications (not \"no medications\")": 414,
+      "Clinical impression matches reference condition": 269
+    }
+  }
+}
