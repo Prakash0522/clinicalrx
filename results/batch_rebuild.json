@@ -57,7 +57,7 @@
       "same": true
     }
   },
-  "defaults_in_train_v5.py (16384 / 2)": {
+  "defaults_in_train.py (16384 / 2)": {
     "tokens_per_batch": 16384,
     "accum": 2,
     "micro_batches_per_pass": 2180,
@@ -373,9 +373,9 @@
   ],
   "how": [
     "Data: Final_Dataset_DDX.jsonl (41,482 conversations; reproduces the 414 held-out references used in evaluation).",
-    "Tokenizer: the Meta-Llama-3-8B-Instruct tokenizer and chat template from the local HF cache (snapshot 8afb486c), as train_v5.py loads it.",
-    "Each conversation encoded as in train_v5.py encode() (lines 38-50), cut at 2,048 tokens; trained tokens = tokens inside assistant replies.",
-    "random.seed(42) then random.shuffle of the encoded list (train_v5.py lines 30 and 57); first max(100, n//100) = 414 held out (lines 60-61).",
+    "Tokenizer: the Meta-Llama-3-8B-Instruct tokenizer and chat template from the local HF cache (snapshot 8afb486c), as train.py loads it.",
+    "Each conversation encoded as in train.py encode() (lines 38-50), cut at 2,048 tokens; trained tokens = tokens inside assistant replies.",
+    "random.seed(42) then random.shuffle of the encoded list (train.py lines 30 and 57); first max(100, n//100) = 414 held out (lines 60-61).",
     "Micro-batches counted with the same greedy rule as batches() (lines 76-87): sort by length, start a new batch when max length x batch size would exceed tokens_per_batch.",
     "steps_per_epoch = ceil(micro-batches / accum), total = int(steps_per_epoch x 2.0) (lines 111-112); each data pass gives floor(micro-batches / accum) optimizer steps (line 141), so passes continue until the total is reached (line 134).",
     "This is a reconstruction: no file records the actual command; a match shows the setting is consistent with the log, not that it was the command used."

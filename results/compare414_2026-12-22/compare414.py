@@ -32,7 +32,7 @@ for f in (OUT, SUM):
 def sha(p):
     h = hashlib.sha256(); h.update(open(p, 'rb').read()); return h.hexdigest()
 
-# ---- same held-out split as train_v5.py / compare3.py
+# ---- same held-out split as train.py / compare3.py
 rows = [json.loads(l)['messages'] for l in open(DATA, encoding='utf-8') if l.strip()]
 random.seed(SEED); order = list(range(len(rows))); random.shuffle(order)
 held_idx = order[:max(100, len(rows) // 100)]

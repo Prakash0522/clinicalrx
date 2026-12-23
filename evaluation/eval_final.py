@@ -1,5 +1,5 @@
 """clinical Rx - evaluation of the final model on its held-out test set (run while vLLM serves it on port 8012).
-  * Rebuilds the exact held-out conversations that train_v5.py set aside (same seed 42).
+  * Rebuilds the exact held-out conversations that train.py set aside (same seed 42).
   * Reports held-out loss and perplexity from train_v5.log.
   * For each held-out conversation, gives the model the whole dialogue up to the final report,
     lets it write the report, and compares it with the reference report: ROUGE-1/2/L and BLEU-4.
@@ -14,7 +14,7 @@ MODELS = {'clinical Rx (fine-tuned)': 'clinical-rx-ddx6'}
 DRY = '--dry' in sys.argv
 if len(sys.argv) > 1 and not sys.argv[1].startswith('--'): DATA = sys.argv[1]
 
-# ---- same split as train_v5.py: shuffle with seed 42, first 1% (min 100) is held out ----
+# ---- same split as train.py: shuffle with seed 42, first 1% (min 100) is held out ----
 rows = [json.loads(l)['messages'] for l in open(DATA) if l.strip()]
 random.seed(SEED)
 order = list(range(len(rows)))

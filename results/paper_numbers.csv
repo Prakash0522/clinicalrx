@@ -10,13 +10,13 @@ Data,Report-step conversations,"6,107",6107,results/dataset_counts.json,"key ""c
 Data,Training file size,176.5 MB,176547492 bytes,results/dataset_counts.json,"key ""Final_Dataset_DDX_size"" > ""bytes""",rounded
 Data,"Conversations truncated at 2,048 tokens",0,0,train_ddx6.log,"line 3 (""cut at 2048: 0""); recomputed in results/batch_rebuild.json",matches
 Training,Trainable parameters,41.9 million,41943040,train_ddx6.log,line 6,rounded
-Training,LoRA rank,16,16,clinicalrx-adapter-ddx6/adapter_config.json,"line 30, key ""r"" (train_v5.py line 22)",matches
-Training,LoRA alpha,32,32,clinicalrx-adapter-ddx6/adapter_config.json,"line 19, key ""lora_alpha"" (train_v5.py line 105)",matches
-Training,LoRA dropout,0.05,0.05,clinicalrx-adapter-ddx6/adapter_config.json,"line 21, key ""lora_dropout"" (train_v5.py line 105)",matches
-Training,LoRA target modules,7,v_proj; down_proj; q_proj; o_proj; up_proj; gate_proj; k_proj,clinicalrx-adapter-ddx6/adapter_config.json,"lines 33-41, key ""target_modules"" (train_v5.py line 106)",matches
-Training,Peak learning rate,1e-4,1.00e-04,train_ddx6.log,line 13 (lr at step 80); train_v5.py line 21 default,matches
-Training,Warm-up,3% of steps,int(0.03 x 2242) = 67 steps,train_v5.py,line 113; consistent with train_ddx6.log line 9 (lr 2.99e-06 = 2/67 x 1e-4),matches
-Training,Learning-rate schedule,cosine decay,linear warm-up then cosine to 0 (LambdaLR),train_v5.py,line 114; train_ddx6.log line 125 (lr 2.09e-10),matches
+Training,LoRA rank,16,16,clinicalrx-adapter-ddx6/adapter_config.json,"line 30, key ""r"" (train.py line 22)",matches
+Training,LoRA alpha,32,32,clinicalrx-adapter-ddx6/adapter_config.json,"line 19, key ""lora_alpha"" (train.py line 105)",matches
+Training,LoRA dropout,0.05,0.05,clinicalrx-adapter-ddx6/adapter_config.json,"line 21, key ""lora_dropout"" (train.py line 105)",matches
+Training,LoRA target modules,7,v_proj; down_proj; q_proj; o_proj; up_proj; gate_proj; k_proj,clinicalrx-adapter-ddx6/adapter_config.json,"lines 33-41, key ""target_modules"" (train.py line 106)",matches
+Training,Peak learning rate,1e-4,1.00e-04,train_ddx6.log,line 13 (lr at step 80); train.py line 21 default,matches
+Training,Warm-up,3% of steps,int(0.03 x 2242) = 67 steps,train.py,line 113; consistent with train_ddx6.log line 9 (lr 2.99e-06 = 2/67 x 1e-4),matches
+Training,Learning-rate schedule,cosine decay,linear warm-up then cosine to 0 (LambdaLR),train.py,line 114; train_ddx6.log line 125 (lr 2.09e-10),matches
 Training,Tokens per micro-batch,"8,192",8192,results/batch_rebuild.json,"key ""answer""; no file records the actual command",reconstructed
 Training,Gradient accumulation,4,4,results/batch_rebuild.json,"key ""answer""; no file records the actual command",reconstructed
 Training,Total optimizer steps,"2,242",2242,train_ddx6.log,line 7,matches

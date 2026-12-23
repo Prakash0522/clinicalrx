@@ -39,7 +39,7 @@
   },
   "examples_truncated_at_2048_tokens": {
     "count": 0,
-    "how": "read from train_ddx6.log line 'Tokens: ... | cut at 2048: N' (train_v5.py counts conversations longer than max_len=2048 tokens); not recomputed here"
+    "how": "read from train_ddx6.log line 'Tokens: ... | cut at 2048: N' (train.py counts conversations longer than max_len=2048 tokens); not recomputed here"
   },
   "note": "Final_Dataset_DDX.jsonl is taken to be the training file the scripts call Final_Dataset_combined6.jsonl: its seed-42 1% split reproduces all 414 held-out references in results/eval_final_outputs.jsonl"
 }

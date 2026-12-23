@@ -3,8 +3,8 @@
   "purpose": "Larger version of compare3.py: the same automatic checks on all 414 held-out conversations instead of 30, same 3 systems.",
   "commitment": "All results will be saved and reported whatever they show. No case, system or check will be dropped after seeing results. Errors are recorded per case and counted, not removed.",
   "cases": {
-    "source": "~/ClinicalRx_final_Paper/Final_Dataset_DDX.jsonl (the training file train_v5.py/compare3.py call Final_Dataset_combined6.jsonl; read only)",
-    "split": "Same as train_v5.py and compare3.py: random.seed(42), shuffle all 41,482 indices, first max(100, n//100) = 414 are held out (never trained on).",
+    "source": "~/ClinicalRx_final_Paper/Final_Dataset_DDX.jsonl (the training file train.py/compare3.py call Final_Dataset_combined6.jsonl; read only)",
+    "split": "Same as train.py and compare3.py: random.seed(42), shuffle all 41,482 indices, first max(100, n//100) = 414 are held out (never trained on).",
     "count": 414,
     "input": "Each conversation without its last message (the reference report), i.e. up to the point where the final report is due, exactly as compare3.py inputs() does.",
     "note_on_compare3_filter": "compare3.py also drops held-out cases whose second-to-last message starts with 'Clinical conversation:' (the report-step format). That leaves 348 interview-format cases; the other 66 are report-step cases with a different system prompt. All 414 are run; counts are reported for all 414 and separately for the 348 (compare3.py's filter) and the 66.",

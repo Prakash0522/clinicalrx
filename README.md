@@ -70,7 +70,7 @@ python evaluation/fda_check.py         # medication names vs FDA labels (needs F
 | Loss | 1.945 | 0.126 | 0.117 |
 | Perplexity | 6.99 | 1.13 | 1.12 |
 
-The fine-tuned model's reports scored ROUGE-1 / ROUGE-2 / ROUGE-L 89.7 / 85.8 / 88.2 and BLEU-4 85.9.
+The fine-tuned model's reports scored ROUGE-1 / ROUGE-2 / ROUGE-L 89.7 / 85.8 / 88.2 and BLEU-4 85.9. All 414 reports had all 8 sections, and 269 of 414 named the reference condition.
 
 **Base vs prompt-only vs fine-tuned (414 held-out cases)**
 

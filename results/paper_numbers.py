@@ -9,7 +9,7 @@ def kp(*keys): return 'key ' + ' > '.join(f'"{k}"' for k in keys)
 
 EV, BQ, CM, SF, DC, PP, BR = ('results/eval_final_results.json', 'results/bench_qa_results.json', 'results/compare3_auto.json',
     'results/safety_test_summary.json', 'results/dataset_counts.json', 'results/perplexity.json', 'results/batch_rebuild.json')
-LOG, TR, AC = 'train_ddx6.log', 'train_v5.py', 'clinicalrx-adapter-ddx6/adapter_config.json'
+LOG, TR, AC = 'train_ddx6.log', 'train.py', 'clinicalrx-adapter-ddx6/adapter_config.json'
 M, R, X = 'matches', 'rounded', 'reconstructed'
 rm8 = 'results/batch_rebuild.json'
 match8 = j(BR, 'answer')[0]
@@ -32,11 +32,11 @@ add('Data', 'Conversations truncated at 2,048 tokens', '0', 0, LOG, 'line 3 ("cu
 
 # ---- Training
 add('Training', 'Trainable parameters', '41.9 million', 41943040, LOG, 'line 6', R)
-add('Training', 'LoRA rank', '16', j(AC, 'r'), AC, 'line 30, key "r" (train_v5.py line 22)', M)
-add('Training', 'LoRA alpha', '32', j(AC, 'lora_alpha'), AC, 'line 19, key "lora_alpha" (train_v5.py line 105)', M)
-add('Training', 'LoRA dropout', '0.05', j(AC, 'lora_dropout'), AC, 'line 21, key "lora_dropout" (train_v5.py line 105)', M)
-add('Training', 'LoRA target modules', '7', '; '.join(j(AC, 'target_modules')), AC, 'lines 33-41, key "target_modules" (train_v5.py line 106)', M)
-add('Training', 'Peak learning rate', '1e-4', '1.00e-04', LOG, 'line 13 (lr at step 80); train_v5.py line 21 default', M)
+add('Training', 'LoRA rank', '16', j(AC, 'r'), AC, 'line 30, key "r" (train.py line 22)', M)
+add('Training', 'LoRA alpha', '32', j(AC, 'lora_alpha'), AC, 'line 19, key "lora_alpha" (train.py line 105)', M)
+add('Training', 'LoRA dropout', '0.05', j(AC, 'lora_dropout'), AC, 'line 21, key "lora_dropout" (train.py line 105)', M)
+add('Training', 'LoRA target modules', '7', '; '.join(j(AC, 'target_modules')), AC, 'lines 33-41, key "target_modules" (train.py line 106)', M)
+add('Training', 'Peak learning rate', '1e-4', '1.00e-04', LOG, 'line 13 (lr at step 80); train.py line 21 default', M)
 add('Training', 'Warm-up', '3% of steps', 'int(0.03 x 2242) = 67 steps', TR, 'line 113; consistent with train_ddx6.log line 9 (lr 2.99e-06 = 2/67 x 1e-4)', M)
 add('Training', 'Learning-rate schedule', 'cosine decay', 'linear warm-up then cosine to 0 (LambdaLR)', TR, 'line 114; train_ddx6.log line 125 (lr 2.09e-10)', M)
 add('Training', 'Tokens per micro-batch', '8,192', match8['tokens_per_batch'], BR, 'key "answer"; no file records the actual command', X)

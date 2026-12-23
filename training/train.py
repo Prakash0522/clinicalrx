@@ -3,8 +3,8 @@ Base model : meta-llama/Meta-Llama-3-8B-Instruct (from ~/dr_ai/hf_cache)
 Data       : Final_Dataset_v5.jsonl (chat format, loss only on the bot's replies)
 Output     : clinicalrx-adapter-v5/  (LoRA adapter that vLLM can load)
 
-  Check first (no training, ~1-2 min):  python train_v5.py --check
-  Train:                                python train_v5.py --epochs 2
+  Check first (no training, ~1-2 min):  python train.py --check
+  Train:                                python train.py --epochs 2
 """
 import os, sys, json, math, time, random, argparse
 os.environ.setdefault('HF_HOME', os.path.expanduser('~/dr_ai/hf_cache'))
@@ -69,7 +69,7 @@ if a.check:
     ids, lab = data[0]
     shown = tok.decode([t for t in lab if t != -100])
     print('\n--- example: text the model LEARNS from (bot replies only) ---\n' + shown[:1500])
-    print('\nCheck OK. Start training with:  python train_v5.py --epochs 2')
+    print('\nCheck OK. Start training with:  python train.py --epochs 2')
     sys.exit()
 
 def batches(ds, shuffle):
